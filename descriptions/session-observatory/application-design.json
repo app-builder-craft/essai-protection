@@ -1,0 +1,2023 @@
+{
+  "schema_version": "1.4.0",
+  "kind": "application-design",
+  "design": {
+    "id": "observatory",
+    "title": "Fixture observatory",
+    "version": "1.0.0",
+    "status": "approved",
+    "problem": "A synthetic operator needs a declared session.",
+    "primary_outcome": "The declared catalogue can be opened after ordered steps.",
+    "description": "Citizen reporting experience.",
+    "evidence": [
+      {
+        "source_id": "observatory-brief",
+        "locator": "validated-project-sheet"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "observatory-brief",
+      "kind": "project-brief",
+      "snapshot_uri": "descriptions/session-observatory/brief.md",
+      "sha256": "da25f776fc2a78c4167be1f45145f77a32b424f2ba8c7ec958c097a0357bb43e"
+    }
+  ],
+  "backend_contracts": [
+    {
+      "id": "observatory-api",
+      "role": "target",
+      "snapshot_uri": "descriptions/session-observatory/backend.json"
+    }
+  ],
+  "audiences": [
+    {
+      "id": "citizen",
+      "title": "Citizen",
+      "description": "Resident or passer-by.",
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    }
+  ],
+  "experiences": [
+    {
+      "id": "citizen-web",
+      "title": "Citizen web experience",
+      "description": "Installable citizen web application.",
+      "channel": "web",
+      "audience_ids": [
+        "citizen"
+      ],
+      "entry_page_id": "page_c2e42ac0a73b5db1",
+      "page_ids": [
+        "page_c2e42ac0a73b5db1",
+        "page_1211fe2b352feadb",
+        "page_22fc70d0f7ccab66",
+        "page_db82390051ad327d",
+        "page_145498414439dc94",
+        "page_15a5663879d7332a",
+        "page_bb20e72358232758",
+        "page_766056fafb4b4664",
+        "page_5c00569274d183f4",
+        "page_f0839e259af84d47",
+        "page_15ae385da63550fb",
+        "page_9065dcd141175501",
+        "page_468dc5870ea0942b",
+        "page_c8ebd89319ba1abd",
+        "page_646488491b2eb8ca",
+        "page_e44e80b80ba66bfe",
+        "page_0ffd67250f4a1ead",
+        "page_efcb70d26f758f94",
+        "page_e69d36aace3fb186",
+        "page_f1ddae4cb8754333"
+      ],
+      "offline_policy": "none",
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ],
+      "session": {
+        "protocol_ref": {
+          "snapshot_uri": "descriptions/session-observatory/session.protocol.json"
+        },
+        "producer": {
+          "page_id": "page_c2e42ac0a73b5db1",
+          "action_id": "enter"
+        },
+        "stages": [
+          {
+            "id": "review",
+            "page_id": "page_1211fe2b352feadb",
+            "completion": {
+              "page_id": "page_1211fe2b352feadb",
+              "action_id": "agree"
+            }
+          },
+          {
+            "id": "renew",
+            "page_id": "page_22fc70d0f7ccab66",
+            "completion": {
+              "page_id": "page_22fc70d0f7ccab66",
+              "action_id": "rotate"
+            }
+          }
+        ],
+        "landing_page_id": "page_db82390051ad327d",
+        "reconnect_page_id": "page_c2e42ac0a73b5db1",
+        "logout_label": "Se déconnecter"
+      }
+    }
+  ],
+  "pages": [
+    {
+      "id": "page_c2e42ac0a73b5db1",
+      "title": "observatory enter",
+      "purpose": "Declared fixture page.",
+      "path": "/enter",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [
+        {
+          "id": "identity",
+          "kind": "text",
+          "label": "identity",
+          "description": "Fixture input.",
+          "required": true
+        },
+        {
+          "id": "passphrase",
+          "kind": "password",
+          "label": "passphrase",
+          "description": "Fixture input.",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "id": "enter",
+          "kind": "backend",
+          "label": "Submit report",
+          "description": "Send the report to the target API.",
+          "authorization": {
+            "mode": "none"
+          },
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [
+            {
+              "control_id": "identity",
+              "target_kind": "body-field",
+              "target_name": "identity"
+            },
+            {
+              "control_id": "passphrase",
+              "target_kind": "body-field",
+              "target_name": "passphrase"
+            }
+          ],
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-enter"
+          },
+          "success_state_id": "submitted",
+          "error_state_id": "failed"
+        }
+      ],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory enter",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "form",
+              "kind": "form",
+              "accessible_name": "Fixture controls",
+              "content": "Declared controls",
+              "control_ids": [
+                "identity",
+                "passphrase"
+              ],
+              "action_ids": [
+                "enter"
+              ],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_1211fe2b352feadb",
+      "title": "observatory agree",
+      "purpose": "Declared fixture page.",
+      "path": "/agree",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authenticated",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [
+        {
+          "id": "agree",
+          "kind": "backend",
+          "label": "Submit report",
+          "description": "Send the report to the target API.",
+          "authorization": {
+            "mode": "none"
+          },
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-agree"
+          },
+          "success_state_id": "submitted",
+          "error_state_id": "failed"
+        }
+      ],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory agree",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "form",
+              "kind": "form",
+              "accessible_name": "Fixture controls",
+              "content": "Declared controls",
+              "control_ids": [],
+              "action_ids": [
+                "agree"
+              ],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_22fc70d0f7ccab66",
+      "title": "observatory rotate",
+      "purpose": "Declared fixture page.",
+      "path": "/rotate",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authenticated",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [
+        {
+          "id": "current_secret",
+          "kind": "password",
+          "label": "current_secret",
+          "description": "Fixture input.",
+          "required": true
+        },
+        {
+          "id": "next_secret",
+          "kind": "password",
+          "label": "next_secret",
+          "description": "Fixture input.",
+          "required": true
+        },
+        {
+          "id": "confirmation",
+          "kind": "password",
+          "label": "confirmation",
+          "description": "Fixture input.",
+          "required": true
+        }
+      ],
+      "actions": [
+        {
+          "id": "rotate",
+          "kind": "backend",
+          "label": "Submit report",
+          "description": "Send the report to the target API.",
+          "authorization": {
+            "mode": "none"
+          },
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [
+            {
+              "control_id": "current_secret",
+              "target_kind": "body-field",
+              "target_name": "current_secret"
+            },
+            {
+              "control_id": "next_secret",
+              "target_kind": "body-field",
+              "target_name": "next_secret"
+            },
+            {
+              "control_id": "confirmation",
+              "target_kind": "body-field",
+              "target_name": "confirmation"
+            }
+          ],
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-rotate"
+          },
+          "success_state_id": "submitted",
+          "error_state_id": "failed"
+        }
+      ],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory rotate",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "form",
+              "kind": "form",
+              "accessible_name": "Fixture controls",
+              "content": "Declared controls",
+              "control_ids": [
+                "current_secret",
+                "next_secret",
+                "confirmation"
+              ],
+              "action_ids": [
+                "rotate"
+              ],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_db82390051ad327d",
+      "title": "observatory dashboard",
+      "purpose": "Declared fixture page.",
+      "path": "/dashboard",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authenticated",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [
+        {
+          "id": "open-catalogue",
+          "kind": "navigate",
+          "label": "catalogue",
+          "description": "Fixture navigation.",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_145498414439dc94"
+        },
+        {
+          "id": "open-restricted",
+          "kind": "navigate",
+          "label": "restricted",
+          "description": "Fixture navigation.",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_15a5663879d7332a"
+        },
+        {
+          "id": "ouvrir-information",
+          "kind": "navigate",
+          "label": "Information information",
+          "description": "Information information",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_766056fafb4b4664"
+        },
+        {
+          "id": "ouvrir-faq",
+          "kind": "navigate",
+          "label": "Questions fréquentes",
+          "description": "Questions fréquentes",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_5c00569274d183f4"
+        },
+        {
+          "id": "ouvrir-notice-1",
+          "kind": "navigate",
+          "label": "Information notice-1",
+          "description": "Information notice-1",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_f0839e259af84d47"
+        },
+        {
+          "id": "ouvrir-notice-2",
+          "kind": "navigate",
+          "label": "Information notice-2",
+          "description": "Information notice-2",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_15ae385da63550fb"
+        },
+        {
+          "id": "ouvrir-notice-3",
+          "kind": "navigate",
+          "label": "Information notice-3",
+          "description": "Information notice-3",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_9065dcd141175501"
+        },
+        {
+          "id": "ouvrir-notice-4",
+          "kind": "navigate",
+          "label": "Information notice-4",
+          "description": "Information notice-4",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_468dc5870ea0942b"
+        },
+        {
+          "id": "ouvrir-notice-5",
+          "kind": "navigate",
+          "label": "Information notice-5",
+          "description": "Information notice-5",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_c8ebd89319ba1abd"
+        },
+        {
+          "id": "ouvrir-notice-6",
+          "kind": "navigate",
+          "label": "Information notice-6",
+          "description": "Information notice-6",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_646488491b2eb8ca"
+        },
+        {
+          "id": "ouvrir-notice-7",
+          "kind": "navigate",
+          "label": "Information notice-7",
+          "description": "Information notice-7",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_e44e80b80ba66bfe"
+        },
+        {
+          "id": "ouvrir-notice-8",
+          "kind": "navigate",
+          "label": "Information notice-8",
+          "description": "Information notice-8",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_0ffd67250f4a1ead"
+        },
+        {
+          "id": "ouvrir-notice-9",
+          "kind": "navigate",
+          "label": "Information notice-9",
+          "description": "Information notice-9",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_efcb70d26f758f94"
+        },
+        {
+          "id": "ouvrir-notice-10",
+          "kind": "navigate",
+          "label": "Information notice-10",
+          "description": "Information notice-10",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_e69d36aace3fb186"
+        },
+        {
+          "id": "ouvrir-notice-11",
+          "kind": "navigate",
+          "label": "Information notice-11",
+          "description": "Information notice-11",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_f1ddae4cb8754333"
+        }
+      ],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory dashboard",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "action-group",
+              "kind": "action-group",
+              "accessible_name": "Fixture controls",
+              "content": "Declared controls",
+              "control_ids": [],
+              "action_ids": [
+                "open-catalogue",
+                "open-restricted",
+                "ouvrir-information",
+                "ouvrir-faq",
+                "ouvrir-notice-1",
+                "ouvrir-notice-2",
+                "ouvrir-notice-3",
+                "ouvrir-notice-4",
+                "ouvrir-notice-5",
+                "ouvrir-notice-6",
+                "ouvrir-notice-7",
+                "ouvrir-notice-8",
+                "ouvrir-notice-9",
+                "ouvrir-notice-10",
+                "ouvrir-notice-11"
+              ],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_145498414439dc94",
+      "title": "observatory catalogue",
+      "purpose": "Declared fixture page.",
+      "path": "/catalogue",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authenticated",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        },
+        {
+          "id": "loading",
+          "kind": "loading",
+          "description": "Loading fixture.",
+          "announcement": "Loading."
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "description": "Catalogue vide.",
+          "announcement": "Aucun objet."
+        }
+      ],
+      "controls": [],
+      "actions": [
+        {
+          "id": "open-detail",
+          "kind": "navigate",
+          "label": "detail",
+          "description": "Fixture navigation.",
+          "available_in_state_ids": [
+            "ready"
+          ],
+          "input_bindings": [],
+          "authorization": {
+            "mode": "none"
+          },
+          "destination_page_id": "page_bb20e72358232758"
+        }
+      ],
+      "loads": [
+        {
+          "id": "catalogue",
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-catalogue"
+          },
+          "parameter_bindings": [],
+          "loading_state_id": "loading",
+          "success_state_id": "ready",
+          "error_state_id": "failed",
+          "empty_state_id": "empty"
+        }
+      ],
+      "data_bindings": [
+        {
+          "id": "catalogue-rows",
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-catalogue"
+          },
+          "response_status": 200,
+          "model_id": "observatory-item",
+          "source_path": [
+            "items"
+          ],
+          "field_names": [],
+          "visible_in_state_ids": [
+            "ready"
+          ],
+          "absent_text": "Sans nom"
+        }
+      ],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory catalogue",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "detail-link",
+              "kind": "action-group",
+              "accessible_name": "Detail link",
+              "content": "Open detail",
+              "control_ids": [],
+              "action_ids": [
+                "open-detail"
+              ],
+              "data_binding_ids": []
+            },
+            {
+              "id": "catalogue-list",
+              "kind": "list",
+              "accessible_name": "Catalogue",
+              "content": "Catalogue rows",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": [
+                "catalogue-rows"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_15a5663879d7332a",
+      "title": "observatory restricted",
+      "purpose": "Declared fixture page.",
+      "path": "/restricted",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authorized",
+        "permissions": [
+          "override"
+        ]
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "observatory restricted",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_bb20e72358232758",
+      "title": "observatory detail",
+      "purpose": "Declared fixture page.",
+      "path": "/instruments/:instrumentId",
+      "parameters": [
+        {
+          "name": "instrumentId",
+          "type": "uuid"
+        }
+      ],
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "authenticated",
+        "permissions": [],
+        "path_from_page_id": "page_145498414439dc94"
+      },
+      "initial_state_id": "loading",
+      "states": [
+        {
+          "id": "loading",
+          "kind": "loading",
+          "description": "Declared fixture state.",
+          "announcement": "Fixture state."
+        },
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "Declared fixture state.",
+          "announcement": "Fixture state."
+        },
+        {
+          "id": "empty",
+          "kind": "empty",
+          "description": "Declared fixture state.",
+          "announcement": "Fixture state."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "Declared fixture state.",
+          "announcement": "Fixture state."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [
+        {
+          "id": "record",
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-inspect"
+          },
+          "parameter_bindings": [
+            {
+              "parameter_name": "instrument_id",
+              "parameter_in": "path",
+              "source_kind": "route",
+              "source_ref": "instrumentId"
+            }
+          ],
+          "loading_state_id": "loading",
+          "success_state_id": "ready",
+          "empty_state_id": "empty",
+          "error_state_id": "failed"
+        }
+      ],
+      "data_bindings": [
+        {
+          "id": "record-fields",
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-inspect"
+          },
+          "response_status": 200,
+          "model_id": "observatory-instrument-sheet",
+          "field_names": [],
+          "visible_in_state_ids": [
+            "ready"
+          ],
+          "absent_text": "Non renseigné"
+        }
+      ],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Detail",
+          "elements": [
+            {
+              "id": "detail-heading",
+              "kind": "heading",
+              "accessible_name": "Detail heading",
+              "content": "observatory detail",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            },
+            {
+              "id": "detail-fields",
+              "kind": "text",
+              "accessible_name": "Detail fields",
+              "content": "Declared fields",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": [
+                "record-fields"
+              ]
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_766056fafb4b4664",
+      "title": "Information information",
+      "purpose": "Declared fixture page.",
+      "path": "/information",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information information",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_5c00569274d183f4",
+      "title": "Questions fréquentes",
+      "purpose": "Declared fixture page.",
+      "path": "/faq",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Questions fréquentes",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_f0839e259af84d47",
+      "title": "Information notice-1",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-1",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-1",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_15ae385da63550fb",
+      "title": "Information notice-2",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-2",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-2",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_9065dcd141175501",
+      "title": "Information notice-3",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-3",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-3",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_468dc5870ea0942b",
+      "title": "Information notice-4",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-4",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-4",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_c8ebd89319ba1abd",
+      "title": "Information notice-5",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-5",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-5",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_646488491b2eb8ca",
+      "title": "Information notice-6",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-6",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-6",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_e44e80b80ba66bfe",
+      "title": "Information notice-7",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-7",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-7",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_0ffd67250f4a1ead",
+      "title": "Information notice-8",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-8",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-8",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_efcb70d26f758f94",
+      "title": "Information notice-9",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-9",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-9",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_e69d36aace3fb186",
+      "title": "Information notice-10",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-10",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-10",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    },
+    {
+      "id": "page_f1ddae4cb8754333",
+      "title": "Information notice-11",
+      "purpose": "Declared fixture page.",
+      "path": "/notice-11",
+      "experience_ids": [
+        "citizen-web"
+      ],
+      "access": {
+        "mode": "public",
+        "permissions": []
+      },
+      "initial_state_id": "ready",
+      "states": [
+        {
+          "id": "ready",
+          "kind": "ready",
+          "description": "The form is ready.",
+          "announcement": "Report form ready."
+        },
+        {
+          "id": "submitted",
+          "kind": "success",
+          "description": "The report is stored.",
+          "announcement": "Report submitted."
+        },
+        {
+          "id": "failed",
+          "kind": "error",
+          "description": "The report failed.",
+          "announcement": "Submission failed."
+        },
+        {
+          "id": "offline",
+          "kind": "offline",
+          "description": "Network access is unavailable.",
+          "announcement": "You are offline."
+        }
+      ],
+      "controls": [],
+      "actions": [],
+      "loads": [],
+      "data_bindings": [],
+      "regions": [
+        {
+          "id": "main",
+          "role": "main",
+          "accessible_name": "Report form",
+          "elements": [
+            {
+              "id": "report-heading",
+              "kind": "heading",
+              "accessible_name": "Report heading",
+              "content": "Information notice-11",
+              "control_ids": [],
+              "action_ids": [],
+              "data_binding_ids": []
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-brief",
+          "locator": "validated-project-sheet"
+        }
+      ]
+    }
+  ],
+  "unknowns": [],
+  "texts": {
+    "catalog_uri": "descriptions/texts/observatory/catalog.json",
+    "glossary_uri": "descriptions/texts/observatory/glossary.json"
+  },
+  "theme": {
+    "resolver_uri": "descriptions/theme/observatory/theme.resolver.json"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.1.0",
+  "session": {
+    "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b",
+    "effects": []
+  },
+  "kind": "page-execution-plan",
+  "plan_id": "plan_5ad3a51954a107ed",
+  "source": {
+    "page_contract": {
+      "uri": "apps/session-observatory/.atelier/pages/page_bb20e72358232758.json",
+      "sha256": "b13efef6056e1581e560fc8f59a38e049600bbd5e2696474ecec40f6f79c6b45",
+      "design_id": "observatory",
+      "design_version": "1.0.0",
+      "page_id": "page_bb20e72358232758"
+    }
+  },
+  "page": {
+    "id": "page_bb20e72358232758",
+    "access": {
+      "mode": "authenticated",
+      "permissions": [],
+      "path_from_page_id": "page_145498414439dc94"
+    },
+    "state_mode": "independent-nodes"
+  },
+  "required_capabilities": [
+    "composition.independent-node-state@1",
+    "composition.producer-node-binding@1",
+    "host.authentication.bearer@1",
+    "query.cache.bypass@1",
+    "query.cancellation.on-destroy@1",
+    "query.cancellation.on-superseded@1",
+    "query.concurrency.latest-wins@1",
+    "query.retry.none@1",
+    "query.stale-data.reload-preserve.error-clear@1",
+    "session.decoded-producer@1",
+    "session.epoch@1",
+    "session.tab@1"
+  ],
+  "query_nodes": [
+    {
+      "id": "record",
+      "primitive_ref": {
+        "uri": "libs/session-observatory-socle/src/queries/observatory-inspect/execution-model.json",
+        "sha256": "4d9ea5a596df0440f3974579f8009235234e1dbb5e15ff32cadb115006f92952",
+        "kind": "list-query-execution-model",
+        "schema_version": "1.2.0",
+        "model_id": "observatory-inspect-feature-list-query-execution",
+        "operation_id": "observatory-inspect"
+      },
+      "operation_ref": {
+        "contract_id": "observatory-api",
+        "operation_id": "observatory-inspect"
+      },
+      "read": "record",
+      "scope": "page",
+      "trigger": "page-enter",
+      "input_bindings": [
+        {
+          "input_field": "instrumentId",
+          "source": {
+            "kind": "route",
+            "ref": "instrumentId"
+          },
+          "target": {
+            "kind": "backend-parameter",
+            "in": "path",
+            "name": "instrument_id"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "uuid"
+          }
+        }
+      ],
+      "state": {
+        "initial": "idle",
+        "values": ["idle", "loading", "success", "empty", "error", "reloading"]
+      },
+      "presentation": {
+        "loading_state_id": "loading",
+        "success_state_id": "ready",
+        "empty_state_id": "empty",
+        "error_state_id": "failed"
+      },
+      "capabilities": [
+        "host.authentication.bearer@1",
+        "query.cache.bypass@1",
+        "query.cancellation.on-destroy@1",
+        "query.cancellation.on-superseded@1",
+        "query.concurrency.latest-wins@1",
+        "query.retry.none@1",
+        "query.stale-data.reload-preserve.error-clear@1"
+      ]
+    }
+  ],
+  "command_nodes": [],
+  "output_bindings": [
+    {
+      "id": "record-fields",
+      "producer_node_id": "record",
+      "output": {
+        "kind": "record",
+        "model_id": "observatory-inspect-projection",
+        "fields": [
+          "activeRead",
+          "apertureRead",
+          "calibratedOnRead",
+          "commissionedAtRead",
+          "idRead",
+          "labelRead",
+          "legacyRead",
+          "modeRead",
+          "settingsRead"
+        ]
+      },
+      "presentation_state_ids": ["ready"],
+      "absent_text": "Non renseigné"
+    }
+  ]
+}

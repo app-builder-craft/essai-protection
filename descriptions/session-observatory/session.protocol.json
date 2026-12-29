@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "session-protocol",
+  "storage": "tab",
+  "producer": {
+    "operation_ref": {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-enter"
+    },
+    "response_status": 200,
+    "result_model_id": "observatory-session-result"
+  },
+  "projection": {
+    "token_pointer": "/credential/value",
+    "subject_pointer": "/member",
+    "menu_pointer": "/member/sections",
+    "allowed_paths_pointer": "/member/paths",
+    "permissions_pointer": "/member/grants"
+  },
+  "menu": {
+    "label_pointer": "/caption",
+    "path_pointer": "/href",
+    "children_pointer": "/entries"
+  },
+  "stages": [
+    {
+      "id": "review",
+      "predicate": {
+        "pointer": "/member/consent/accepted_at",
+        "operator": "is-null"
+      },
+      "completion": {
+        "producer": {
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-agree"
+          },
+          "response_status": 200,
+          "result_model_id": "observatory-command-result"
+        },
+        "effect": "acknowledge",
+        "result_condition": {
+          "pointer": "/error",
+          "equals": false
+        }
+      }
+    },
+    {
+      "id": "renew",
+      "predicate": {
+        "pointer": "/member/must_rotate",
+        "operator": "is-true"
+      },
+      "completion": {
+        "producer": {
+          "operation_ref": {
+            "contract_id": "observatory-api",
+            "operation_id": "observatory-rotate"
+          },
+          "response_status": 200,
+          "result_model_id": "observatory-command-result"
+        },
+        "effect": "clear-and-reconnect",
+        "result_condition": {
+          "pointer": "/error",
+          "equals": false
+        }
+      }
+    }
+  ],
+  "protected_operations": [
+    {
+      "contract_id": "observatory-api",
+      "service_id": "observatory-service",
+      "operation_id": "observatory-agree",
+      "method": "POST",
+      "path": "/consents",
+      "security_scheme_id": "observatory-bearer"
+    },
+    {
+      "contract_id": "observatory-api",
+      "service_id": "observatory-service",
+      "operation_id": "observatory-rotate",
+      "method": "PATCH",
+      "path": "/credentials",
+      "security_scheme_id": "observatory-bearer"
+    },
+    {
+      "contract_id": "observatory-api",
+      "service_id": "observatory-service",
+      "operation_id": "observatory-catalogue",
+      "method": "GET",
+      "path": "/items",
+      "security_scheme_id": "observatory-bearer"
+    },
+    {
+      "contract_id": "observatory-api",
+      "service_id": "observatory-service",
+      "operation_id": "observatory-inspect",
+      "method": "GET",
+      "path": "/instruments/{instrument_id}",
+      "security_scheme_id": "observatory-bearer"
+    },
+    {
+      "contract_id": "observatory-api",
+      "service_id": "observatory-service",
+      "operation_id": "observatory-change",
+      "method": "POST",
+      "path": "/changes",
+      "security_scheme_id": "observatory-bearer"
+    }
+  ]
+}

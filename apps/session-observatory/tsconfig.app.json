@@ -1,0 +1,20 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "outDir": "../../dist/out-tsc/session-observatory/app",
+    "types": ["@angular/localize"],
+    "paths": {
+      "@socle/*": ["../../libs/*-socle/src/index.ts"],
+      "@interface/*": ["../../libs/*-interface/src/index.ts"],
+      "@socle-coque/session-observatory": [
+        "../../libs/session-observatory-socle/src/coque.ts"
+      ],
+      "@socle-client/session-observatory/*": [
+        "../../libs/session-observatory-socle/src/client/*"
+      ]
+    },
+    "rootDir": "../.."
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": ["src/**/*.spec.ts", "src/**/*.test.ts"]
+}

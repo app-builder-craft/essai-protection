@@ -1,0 +1,148 @@
+<a class="cadre-evitement" [href]="frame.anchor(frame.contentId)" i18n="Lien d’évitement@@socle.navigation.skip"
+    >Aller au contenu</a
+>
+<header>
+    <span class="cadre-titre">{{ frame.title }}</span>
+    @if (frame.connected()) {
+        <button appFrameMenuButton class="cadre-bouton-menu" i18n="Bouton du menu de navigation@@socle.navigation.open">
+            Navigation
+        </button>
+        <button
+            type="button"
+            [attr.aria-disabled]="frame.signingOut()"
+            (click)="frame.signOut()"
+            i18n="Bouton de déconnexion@@app.logout"
+        >
+            Se déconnecter
+        </button>
+    }
+    @if (frame.languages().length > 1) {
+        <nav class="cadre-langues" aria-label="Langue" i18n-aria-label="Choix de la langue@@socle.language.label">
+            @for (language of frame.languages(); track language.code) {
+                <a
+                    [href]="language.href"
+                    [attr.hreflang]="language.code"
+                    [attr.lang]="language.code"
+                    [attr.aria-current]="language.current ? 'page' : null"
+                    >{{ language.label }}</a
+                >
+            }
+        </nav>
+    }
+    <div class="cadre-apparence">
+        <button
+            type="button"
+            #displayButton
+            aria-label="Affichage"
+            i18n-aria-label="Bouton des réglages@@socle.display.label"
+            [attr.aria-expanded]="displayOpen()"
+            aria-controls="cadre-affichage"
+            (click)="displayOpen.set(!displayOpen())"
+        >
+            <span aria-hidden="true" class="cadre-icone"></span>
+        </button>
+        <div id="cadre-affichage" class="cadre-panneau" [hidden]="!displayOpen()">
+            <fieldset>
+                <legend i18n="Choix du schéma@@socle.color-scheme.label">Couleurs</legend>
+                <label
+                    ><input
+                        type="radio"
+                        name="cadre-scheme"
+                        value="system"
+                        [checked]="frame.scheme() === 'system'"
+                        (change)="frame.setScheme('system')"
+                    /><span i18n="Schéma du système@@socle.color-scheme.system">Automatique</span></label
+                >
+                <label
+                    ><input
+                        type="radio"
+                        name="cadre-scheme"
+                        value="light"
+                        [checked]="frame.scheme() === 'light'"
+                        (change)="frame.setScheme('light')"
+                    /><span i18n="Schéma clair@@socle.color-scheme.light">Clair</span></label
+                >
+                <label
+                    ><input
+                        type="radio"
+                        name="cadre-scheme"
+                        value="dark"
+                        [checked]="frame.scheme() === 'dark'"
+                        (change)="frame.setScheme('dark')"
+                    /><span i18n="Schéma sombre@@socle.color-scheme.dark">Sombre</span></label
+                >
+            </fieldset>
+            <fieldset class="cadre-espacement">
+                <legend i18n="Choix de l’espacement@@socle.spacing.label">Espacement</legend>
+                <label
+                    ><input
+                        type="radio"
+                        name="cadre-spacing"
+                        value="comfortable"
+                        [checked]="frame.spacing() === 'comfortable'"
+                        (change)="frame.setSpacing('comfortable')"
+                    /><span i18n="Espacement courant@@socle.spacing.comfortable">Confortable</span></label
+                >
+                <label
+                    ><input
+                        type="radio"
+                        name="cadre-spacing"
+                        value="compact"
+                        [checked]="frame.spacing() === 'compact'"
+                        (change)="frame.setSpacing('compact')"
+                    /><span i18n="Espacement réduit@@socle.spacing.compact">Compact</span></label
+                >
+            </fieldset>
+        </div>
+    </div>
+</header>
+<div class="cadre-corps" [attr.data-connecte]="frame.connected()">
+    @if (frame.connected()) {
+        <nav
+            [id]="frame.menuId"
+            aria-label="Navigation principale"
+            i18n-aria-label="Nom de la navigation@@socle.navigation.label"
+            class="cadre-menu"
+            [attr.data-ouvert]="frame.menuOpen()"
+        >
+            <ng-container [ngTemplateOutlet]="menu" [ngTemplateOutletContext]="{ $implicit: frame.menu() }" />
+        </nav>
+    }
+    <main appFrameContent>
+        <p class="cadre-avis" [attr.data-dit]="frame.notice() !== ''" role="status">{{ frame.notice() }}</p>
+        <ng-content />
+    </main>
+</div>
+
+<ng-template #menu let-items>
+    <ul>
+        @for (item of items; track item.id) {
+            <li>
+                @if (item.children.length) {
+                    <button
+                        type="button"
+                        [attr.aria-expanded]="item.open"
+                        [attr.aria-controls]="'cadre-menu-' + item.id"
+                        (click)="frame.toggleGroup(item.id)"
+                    >
+                        {{ item.label }}
+                    </button>
+                    <div [id]="'cadre-menu-' + item.id" [hidden]="!item.open">
+                        <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
+                        <ng-container
+                            [ngTemplateOutlet]="menu"
+                            [ngTemplateOutletContext]="{ $implicit: item.children }"
+                        />
+                    </div>
+                } @else {
+                    <ng-container [ngTemplateOutlet]="entry" [ngTemplateOutletContext]="{ $implicit: item }" />
+                }
+            </li>
+        }
+    </ul>
+</ng-template>
+<ng-template #entry let-item>
+    @if (item.path) {
+        <a [routerLink]="item.path" [attr.aria-current]="item.current">{{ item.label }}</a>
+    }
+</ng-template>

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.1.0",
+  "generator": {
+    "name": "atelier-generator-platform",
+    "version": "1.2.0"
+  },
+  "input": {
+    "model_id": "observatory-inspect-feature-list-query-execution",
+    "sha256": "218fabd0ea339f8fdff4ddb421e9ccad6db67deda9f7c54583c98aaa72cbda72"
+  },
+  "plan": {
+    "plan_id": "observatory-inspect-feature-list-query-execution:artifacts",
+    "sha256": "6ab37f29a22c3e4841286a8f4b3424ade951696e6122cd2d3a4cc1f8564913ca"
+  },
+  "target": {
+    "profile_id": "angular-nx",
+    "profile_version": "1.0.0",
+    "profile_sha256": "59c4a50ab91ac1eaee73c11833dfb1a0eba11082542e5b1ef7371cdb17d3c2e6"
+  },
+  "files": [
+    {
+      "path": "src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 165,
+      "sha256": "e7a51406d4c895e287585644c3ca7dadaa7e053077ccb6676290413a5e419983"
+    },
+    {
+      "path": "src/models.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 968,
+      "sha256": "30563be7cc6d4153fbdd79c79919a4a8aea47b50898fa6743780bbdc3c12f0b2"
+    },
+    {
+      "path": "src/observatory-inspect.decoder.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 7579,
+      "sha256": "ab647496786befb0e895ae5422c2084b9ce7dc435c47d101606cabcc64f2e117"
+    },
+    {
+      "path": "src/observatory-inspect.facade.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 4941,
+      "sha256": "ae18025a5df3f652197cdc685004c57fc3dd81c1c277898db8e218467dba6fd8"
+    },
+    {
+      "path": "src/observatory-inspect.source.ts",
+      "artifact_id": "integration-client",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3334,
+      "sha256": "096400c3363303b937b660998df141f917f790cd0d239514d05cfc6667543946"
+    }
+  ],
+  "tree_sha256": "6daf5155ed8a5d682607a71b225daefec6c0bb10e9324dfe4377f373ef1a7473"
+}

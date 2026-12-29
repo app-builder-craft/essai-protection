@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "socle-client-report",
+  "contract_operations": 8,
+  "rendered": 6,
+  "refused": 2,
+  "operations": [
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-agree",
+      "client_id": "observatory-agree",
+      "module": "consents/observatory-agree",
+      "verb": "command",
+      "status": "rendered"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-browse",
+      "client_id": "observatory-browse",
+      "status": "refused",
+      "reason": "CLIENT_SESSION_COVERAGE: observatory-browse is protected and absent from session.protected_operations"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-catalogue",
+      "client_id": "observatory-catalogue",
+      "module": "items/observatory-catalogue",
+      "verb": "read",
+      "status": "rendered",
+      "unread_fields": ["/current_page", "/last_page", "/per_page", "/total"]
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-change",
+      "client_id": "observatory-change",
+      "module": "changes/observatory-change",
+      "verb": "command",
+      "status": "rendered"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-enter",
+      "client_id": "observatory-enter",
+      "module": "access/observatory-enter",
+      "verb": "command",
+      "status": "rendered"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-history",
+      "client_id": "observatory-history",
+      "status": "refused",
+      "reason": "CLIENT_SESSION_COVERAGE: observatory-history is protected and absent from session.protected_operations"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-inspect",
+      "client_id": "observatory-inspect",
+      "module": "instruments/observatory-inspect",
+      "verb": "read",
+      "status": "rendered"
+    },
+    {
+      "contract_id": "observatory-api",
+      "operation_id": "observatory-rotate",
+      "client_id": "observatory-rotate",
+      "module": "credentials/observatory-rotate",
+      "verb": "command",
+      "status": "rendered"
+    }
+  ]
+}

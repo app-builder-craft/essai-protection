@@ -1,0 +1,31 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "noPropertyAccessFromIndexSignature": true,
+    "isolatedModules": true,
+    "emitDecoratorMetadata": false,
+    "paths": {
+      "@socle/*": ["../../libs/*-socle/src/index.ts"],
+      "@interface/*": ["../../libs/*-interface/src/index.ts"],
+      "@socle-client/session-observatory/*": [
+        "../../libs/session-observatory-socle/src/client/*"
+      ]
+    }
+  },
+  "angularCompilerOptions": {
+    "enableI18nLegacyMessageIdFormat": false,
+    "strictInjectionParameters": true,
+    "strictInputAccessModifiers": true,
+    "strictTemplates": true
+  },
+  "files": [],
+  "include": [],
+  "references": [
+    {
+      "path": "./tsconfig.lib.json"
+    },
+    {
+      "path": "../../tsconfig.e2e.json"
+    }
+  ]
+}

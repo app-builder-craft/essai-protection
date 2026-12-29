@@ -1,0 +1,19 @@
+# Généré par la coque extérieure (X4-config), possédé et scellé.
+# Sourcé par l'entrypoint officiel de nginx avant le rendu des gabarits.
+# N'écrit jamais une valeur : seulement le nom de la variable en défaut.
+ns_fail() {
+    echo "$1" >&2
+    exit 1
+}
+[ "${NGINX_ENVSUBST_FILTER-}" = '^NS_' ] || ns_fail NS_ENVSUBST_FILTER_INVALID
+ns_check() {
+    eval "ns_state=\${$1+set}"
+    [ "$ns_state" = set ] || ns_fail "$1_MISSING"
+    eval "ns_value=\${$1}"
+    [ -n "$ns_value" ] || ns_fail "$1_EMPTY"
+    [ "$(printf '%s' "$ns_value" | wc -l)" -eq 0 ] || ns_fail "$1_INVALID"
+    printf '%s' "$ns_value" | grep -Eqx '^http://[a-z0-9.-]+(:[0-9]{1,5})?(/[A-Za-z0-9._~-]+)*/$' || ns_fail "$1_INVALID"
+}
+ns_check NS_UPSTREAM_OBSERVATORY_SERVICE
+unset ns_state ns_value
+export NS_UPSTREAMS_VALIDATED=1

@@ -1,0 +1,26 @@
+<section>
+    <h1 i18n="Témoin@@page_145498414439dc94.title">observatory catalogue</h1>
+    @switch (feed.state()) {
+        @case ('loading') {
+            <p role="status" i18n="Témoin@@pages.fixture.wait">Chargement du catalogue</p>
+        }
+        @case ('empty') {
+            <p role="status" i18n="Témoin@@pages.fixture.empty">Aucun objet</p>
+        }
+        @case ('error') {
+            @if (feed.error() === 404) {
+                <p role="status" i18n="Témoin@@pages.fixture.empty">Aucun objet</p>
+            } @else {
+                <p role="alert" i18n="Témoin@@pages.fixture.error">Lecture en panne</p>
+            }
+        }
+        @case ('success') {
+            <p>
+                @for (row of feed.items(); track row.id) {
+                    <span>{{ row.label }}</span>
+                }
+            </p>
+        }
+    }
+    <button type="button" (click)="choose()" i18n="Témoin@@pages.fixture.choose">Choisir le catalogue</button>
+</section>

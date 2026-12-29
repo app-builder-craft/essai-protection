@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.2.0",
+  "kind": "list-query-execution-model",
+  "model_id": "observatory-inspect-feature-list-query-execution",
+  "domain": {
+    "id": "observatory-inspect-feature",
+    "name": "Fixture entity read",
+    "description": "Synthetic fixture, not a live API."
+  },
+  "backend_contract": {
+    "uri": "descriptions/session-observatory/backend.json",
+    "id": "observatory-api",
+    "version": "1.0.0",
+    "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+  },
+  "queries": [
+    {
+      "id": "observatory-inspect",
+      "description": "Declared fixture read.",
+      "port": {
+        "input": {
+          "kind": "object",
+          "fields": [
+            {
+              "name": "instrumentId",
+              "type": {
+                "kind": "primitive",
+                "name": "uuid"
+              },
+              "required": true
+            }
+          ]
+        },
+        "output": {
+          "kind": "object",
+          "item_model_id": "observatory-inspect-projection"
+        }
+      },
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": ["observatory-bearer"],
+        "permissions": []
+      },
+      "request_policy": {
+        "authentication": {
+          "mode": "host",
+          "schemes": [
+            {
+              "id": "observatory-bearer",
+              "kind": "bearer"
+            }
+          ]
+        },
+        "cache": {
+          "mode": "bypass"
+        }
+      },
+      "transport": {
+        "operation_id": "observatory-inspect",
+        "service_id": "observatory-service",
+        "method": "GET",
+        "path": "/instruments/{instrument_id}",
+        "success_response_status": 200,
+        "media_type": "application/json",
+        "collection_model_id": "observatory-instrument-sheet",
+        "envelope": {
+          "kind": "none"
+        },
+        "parameters": [
+          {
+            "name": "instrument_id",
+            "in": "path",
+            "source_field": "instrumentId",
+            "type": {
+              "kind": "primitive",
+              "name": "uuid"
+            },
+            "required": true
+          }
+        ],
+        "result": {
+          "kind": "object"
+        }
+      },
+      "wire_model": {
+        "id": "observatory-instrument-sheet",
+        "unknown_fields": "ignore",
+        "fields": [
+          {
+            "name": "id",
+            "type": {
+              "kind": "primitive",
+              "name": "uuid"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "label",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false,
+            "constraints": {
+              "min_length": 1,
+              "max_length": 64
+            }
+          },
+          {
+            "name": "aperture",
+            "type": {
+              "kind": "primitive",
+              "name": "number"
+            },
+            "required": true,
+            "nullable": false,
+            "constraints": {
+              "minimum": 0,
+              "maximum": 1000
+            }
+          },
+          {
+            "name": "mode",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false,
+            "allowed_values": ["survey", "tracking"]
+          },
+          {
+            "name": "calibrated_on",
+            "type": {
+              "kind": "primitive",
+              "name": "date"
+            },
+            "required": true,
+            "nullable": true
+          },
+          {
+            "name": "commissioned_at",
+            "type": {
+              "kind": "primitive",
+              "name": "datetime"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "active",
+            "type": {
+              "kind": "primitive",
+              "name": "boolean"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "settings",
+            "type": {
+              "kind": "primitive",
+              "name": "json"
+            },
+            "required": false,
+            "nullable": false
+          },
+          {
+            "name": "legacy",
+            "type": {
+              "kind": "primitive",
+              "name": "null"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "read_model": {
+        "id": "observatory-inspect-projection",
+        "description": "Decoded fixture read.",
+        "fields": [
+          {
+            "name": "idRead",
+            "source_field": "id",
+            "type": {
+              "kind": "primitive",
+              "name": "uuid"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "labelRead",
+            "source_field": "label",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "apertureRead",
+            "source_field": "aperture",
+            "type": {
+              "kind": "primitive",
+              "name": "number"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "modeRead",
+            "source_field": "mode",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "calibratedOnRead",
+            "source_field": "calibrated_on",
+            "type": {
+              "kind": "primitive",
+              "name": "date"
+            },
+            "required": true,
+            "nullable": true
+          },
+          {
+            "name": "commissionedAtRead",
+            "source_field": "commissioned_at",
+            "type": {
+              "kind": "primitive",
+              "name": "datetime"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "activeRead",
+            "source_field": "active",
+            "type": {
+              "kind": "primitive",
+              "name": "boolean"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "settingsRead",
+            "source_field": "settings",
+            "type": {
+              "kind": "primitive",
+              "name": "json"
+            },
+            "required": false,
+            "nullable": false
+          },
+          {
+            "name": "legacyRead",
+            "source_field": "legacy",
+            "type": {
+              "kind": "primitive",
+              "name": "null"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "controller": {
+        "initial_state": "idle",
+        "states": ["idle", "loading", "success", "empty", "error", "reloading"],
+        "commands": ["load", "reload"],
+        "state_rules": {
+          "load": "loading",
+          "reload": "reloading",
+          "non_empty_result": "success",
+          "empty_result": "empty",
+          "failure": "error"
+        },
+        "execution": {
+          "cache": {
+            "mode": "bypass"
+          },
+          "concurrency": "latest-wins",
+          "cancellation": {
+            "on_superseded": true,
+            "on_destroy": true
+          },
+          "retry": {
+            "mode": "none"
+          },
+          "stale_data": {
+            "on_reload": "preserve",
+            "on_error": "clear"
+          }
+        }
+      },
+      "failures": {
+        "invalid_payload": "invalid-payload",
+        "backend_declared": {
+          "kind": "none"
+        },
+        "http_responses": [
+          {
+            "status": 401,
+            "body_model_id": "observatory-unauthenticated",
+            "body_model_kind": "object"
+          },
+          {
+            "status": 404,
+            "body_model_id": null,
+            "body_model_kind": null
+          }
+        ],
+        "transport": "host-propagated"
+      }
+    }
+  ]
+}

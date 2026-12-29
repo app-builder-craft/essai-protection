@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.1.0",
+  "session": {
+    "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b",
+    "effects": [
+      {
+        "node_id": "enter",
+        "kind": "establish",
+        "stage_id": null,
+        "producer": {
+          "page_id": "page_c2e42ac0a73b5db1",
+          "action_id": "enter",
+          "response_status": 200,
+          "result_model_id": "observatory-session-result"
+        },
+        "canonical_fields": [
+          {
+            "name": "credential",
+            "source_field": "credential"
+          },
+          {
+            "name": "member",
+            "source_field": "member"
+          },
+          {
+            "name": "challenge",
+            "source_field": "challenge"
+          }
+        ]
+      }
+    ]
+  },
+  "kind": "page-execution-plan",
+  "plan_id": "plan_1a10837af23fcd74",
+  "source": {
+    "page_contract": {
+      "uri": "apps/session-observatory/.atelier/pages/page_c2e42ac0a73b5db1.json",
+      "sha256": "3f1beea299d2dafceed713c3c55b84cba4fb6c0111b51f20c5a3a8828eeaf096",
+      "design_id": "observatory",
+      "design_version": "1.0.0",
+      "page_id": "page_c2e42ac0a73b5db1"
+    }
+  },
+  "page": {
+    "id": "page_c2e42ac0a73b5db1",
+    "access": {
+      "mode": "public",
+      "permissions": []
+    },
+    "state_mode": "independent-nodes"
+  },
+  "required_capabilities": [
+    "action.concurrency.reject-while-pending@1",
+    "action.declared-errors@1",
+    "action.idempotency.none@1",
+    "action.invalidation.none@1",
+    "action.post-success.none@1",
+    "action.retry.none@1",
+    "action.typed-result@1",
+    "composition.independent-node-state@1",
+    "composition.producer-node-binding@1",
+    "host.authentication.omit@1",
+    "session.decoded-producer@1",
+    "session.epoch@1",
+    "session.tab@1"
+  ],
+  "query_nodes": [],
+  "command_nodes": [
+    {
+      "id": "enter",
+      "primitive_ref": {
+        "uri": "libs/session-observatory-socle/src/actions/observatory-enter/execution-model.json",
+        "sha256": "6d9ac6ea46356fb2d60bcc17c2913f0d41e6ccfbd4c702bfb047ee2dff0555ec",
+        "kind": "action-request-execution-model",
+        "schema_version": "1.1.0",
+        "model_id": "observatory-enter-feature-action-request-execution",
+        "operation_id": "observatory-enter"
+      },
+      "operation_ref": {
+        "contract_id": "observatory-api",
+        "operation_id": "observatory-enter"
+      },
+      "scope": "page",
+      "trigger": "user",
+      "input_bindings": [
+        {
+          "input_field": "identity",
+          "source": {
+            "kind": "control",
+            "ref": "identity"
+          },
+          "target": {
+            "kind": "body-field",
+            "name": "identity"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          }
+        },
+        {
+          "input_field": "passphrase",
+          "source": {
+            "kind": "control",
+            "ref": "passphrase"
+          },
+          "target": {
+            "kind": "body-field",
+            "name": "passphrase"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          }
+        }
+      ],
+      "state": {
+        "initial": "idle",
+        "values": [
+          "idle",
+          "submitting",
+          "applying-post-success",
+          "success",
+          "error",
+          "committed-with-local-error"
+        ]
+      },
+      "presentation": {
+        "available_in_state_ids": ["ready"],
+        "success_state_id": "submitted",
+        "error_state_id": "failed"
+      },
+      "authorization": {
+        "mode": "none"
+      },
+      "invalidates": [],
+      "capabilities": [
+        "action.concurrency.reject-while-pending@1",
+        "action.declared-errors@1",
+        "action.idempotency.none@1",
+        "action.invalidation.none@1",
+        "action.post-success.none@1",
+        "action.retry.none@1",
+        "action.typed-result@1",
+        "host.authentication.omit@1"
+      ]
+    }
+  ],
+  "output_bindings": []
+}

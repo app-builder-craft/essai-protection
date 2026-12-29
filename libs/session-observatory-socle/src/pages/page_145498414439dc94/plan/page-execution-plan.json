@@ -1,0 +1,93 @@
+{
+  "schema_version": "1.1.0",
+  "session": {
+    "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b",
+    "effects": []
+  },
+  "kind": "page-execution-plan",
+  "plan_id": "plan_960435d40700be7a",
+  "source": {
+    "page_contract": {
+      "uri": "apps/session-observatory/.atelier/pages/page_145498414439dc94.json",
+      "sha256": "d49c4e5bf3f207c5586960643eb36b99f1bf0fefd0655fa51314ef5610bd89e7",
+      "design_id": "observatory",
+      "design_version": "1.0.0",
+      "page_id": "page_145498414439dc94"
+    }
+  },
+  "page": {
+    "id": "page_145498414439dc94",
+    "access": {
+      "mode": "authenticated",
+      "permissions": []
+    },
+    "state_mode": "independent-nodes"
+  },
+  "required_capabilities": [
+    "composition.independent-node-state@1",
+    "composition.producer-node-binding@1",
+    "host.authentication.bearer@1",
+    "query.cache.bypass@1",
+    "query.cancellation.on-destroy@1",
+    "query.cancellation.on-superseded@1",
+    "query.concurrency.latest-wins@1",
+    "query.retry.none@1",
+    "query.stale-data.reload-preserve.error-clear@1",
+    "session.decoded-producer@1",
+    "session.epoch@1",
+    "session.tab@1"
+  ],
+  "query_nodes": [
+    {
+      "id": "catalogue",
+      "primitive_ref": {
+        "uri": "libs/session-observatory-socle/src/queries/observatory-catalogue/execution-model.json",
+        "sha256": "22d93ae26c49539994c316dd65c8be2531cd7beaadbc63e1e7df6b3c5d3738b8",
+        "kind": "list-query-execution-model",
+        "schema_version": "1.2.0",
+        "model_id": "observatory-catalogue-feature-list-query-execution",
+        "operation_id": "observatory-catalogue"
+      },
+      "operation_ref": {
+        "contract_id": "observatory-api",
+        "operation_id": "observatory-catalogue"
+      },
+      "scope": "page",
+      "trigger": "page-enter",
+      "input_bindings": [],
+      "state": {
+        "initial": "idle",
+        "values": ["idle", "loading", "success", "empty", "error", "reloading"]
+      },
+      "presentation": {
+        "loading_state_id": "loading",
+        "success_state_id": "ready",
+        "empty_state_id": "empty",
+        "error_state_id": "failed"
+      },
+      "capabilities": [
+        "host.authentication.bearer@1",
+        "query.cache.bypass@1",
+        "query.cancellation.on-destroy@1",
+        "query.cancellation.on-superseded@1",
+        "query.concurrency.latest-wins@1",
+        "query.retry.none@1",
+        "query.stale-data.reload-preserve.error-clear@1"
+      ]
+    }
+  ],
+  "command_nodes": [],
+  "output_bindings": [
+    {
+      "id": "catalogue-rows",
+      "producer_node_id": "catalogue",
+      "output": {
+        "kind": "list",
+        "model_id": "observatory-item-projection",
+        "fields": ["id", "label"]
+      },
+      "presentation_state_ids": ["ready"],
+      "absent_text": "Sans nom"
+    }
+  ]
+}

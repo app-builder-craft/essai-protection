@@ -1,0 +1,2135 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "application-shell-manifest",
+  "app_name": "session-observatory",
+  "profile": "angular-pwa",
+  "design_ref": {
+    "path": "descriptions/session-observatory/application-design.json",
+    "sha256": "a14534a8e81a8de4a8d9ece05e66c1592a396ae78b0711a84f42779875a3166d"
+  },
+  "sources": [
+    {
+      "genre": "design",
+      "path": "descriptions/session-observatory/application-design.json",
+      "sha256": "a14534a8e81a8de4a8d9ece05e66c1592a396ae78b0711a84f42779875a3166d",
+      "bytes": 53983
+    },
+    {
+      "genre": "contract",
+      "path": "descriptions/session-observatory/backend.json",
+      "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032",
+      "bytes": 63416
+    },
+    {
+      "genre": "design",
+      "path": "descriptions/session-observatory/brief.md",
+      "sha256": "da25f776fc2a78c4167be1f45145f77a32b424f2ba8c7ec958c097a0357bb43e",
+      "bytes": 62
+    },
+    {
+      "genre": "contract",
+      "path": "descriptions/session-observatory/declared.json",
+      "sha256": "179bf17d867ddf7c9459dce5b55e1429832de5af8e272c65a80d0accd7873d46",
+      "bytes": 21601
+    },
+    {
+      "genre": "protocol",
+      "path": "descriptions/session-observatory/session.protocol.json",
+      "sha256": "bcb658952ca4157838837f7788e5f1856abfe5305367850b625918dfe94da282",
+      "bytes": 3040
+    },
+    {
+      "genre": "texts",
+      "path": "descriptions/texts/observatory/catalog.session-observatory.json",
+      "sha256": "d5194a2e54c1f13509cb348212d22b081ea1dab92d140050f442770dbb81b04b",
+      "bytes": 29161
+    },
+    {
+      "genre": "texts",
+      "path": "descriptions/texts/observatory/glossary.json",
+      "sha256": "1e6740bb2bd8a957a1d5dda9a438c74dc4c60ad2f7829ac764e1ae4c02f882e9",
+      "bytes": 93
+    },
+    {
+      "genre": "theme",
+      "path": "descriptions/theme/observatory/base.tokens.json",
+      "sha256": "97c571c5f700c31abaf75232fa54c04cafffa730eedef58227641af91190aa9a",
+      "bytes": 10666
+    },
+    {
+      "genre": "theme",
+      "path": "descriptions/theme/observatory/dark.tokens.json",
+      "sha256": "92b3089a6e60ae733297d935f43083a1b459a1e54bf255adf8658267e4f5d84e",
+      "bytes": 13583
+    },
+    {
+      "genre": "theme",
+      "path": "descriptions/theme/observatory/light.tokens.json",
+      "sha256": "7e905c1797a60693a96d8475e19255dbf60085cbb8215488656c7897f6d48892",
+      "bytes": 13251
+    },
+    {
+      "genre": "theme",
+      "path": "descriptions/theme/observatory/theme.resolver.json",
+      "sha256": "71c5045947a42406650e5a20bbc5e6f756bd29046726b6d2f479e0ca567c2b9d",
+      "bytes": 638
+    }
+  ],
+  "experience_id": "citizen-web",
+  "generated_files": [
+    {
+      "path": "apps/session-observatory/.atelier/libraries.json",
+      "bytes": 110,
+      "sha256": "cda5c67b852885ad3f90d4a3f57dc792337c6a5dc45715ac351978cbe2587dd5"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_0ffd67250f4a1ead.json",
+      "bytes": 2510,
+      "sha256": "9710be31f8dc05882eeae3380ed51b1cad6603261b5883dd50297045b900a2ad"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_1211fe2b352feadb.json",
+      "bytes": 3293,
+      "sha256": "e2343600af7c35ef8c1f7c20140296fc2bbccd994848003d20039dd932c5fda3"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_145498414439dc94.json",
+      "bytes": 4485,
+      "sha256": "d49c4e5bf3f207c5586960643eb36b99f1bf0fefd0655fa51314ef5610bd89e7"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_15a5663879d7332a.json",
+      "bytes": 2530,
+      "sha256": "c5179b6f45ea9dcd208b2a4bb33382d4be4289b54533c21b49d91b74cb795c67"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_15ae385da63550fb.json",
+      "bytes": 2510,
+      "sha256": "161fad5a0f33ff03ee54e1d514077a613efa37fc6c653583d6d6306f7a4ce5c2"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_22fc70d0f7ccab66.json",
+      "bytes": 4334,
+      "sha256": "5536622ab4fede89e9c0f86677e14af666cf42a864d41abbc94f8ca2b40a8181"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_468dc5870ea0942b.json",
+      "bytes": 2510,
+      "sha256": "2053d6d0002327faa67b8c82064e9955166ad5fb2a0ec6e1f1f8780d5edb8169"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_5c00569274d183f4.json",
+      "bytes": 2507,
+      "sha256": "169eaabbdc13456b2361b6b2f28d7390a7058f877e61d1d692ad94e89a1f71b6"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_646488491b2eb8ca.json",
+      "bytes": 2510,
+      "sha256": "49e0101d51d205341b5fe7db25827f2fab7b47db3d7c8f80c45eee0291935048"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_766056fafb4b4664.json",
+      "bytes": 2519,
+      "sha256": "8fb8e0ed3196200c3a797b802e13978ad0a258b7bcf4b622f2e0cfe1e226529f"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_9065dcd141175501.json",
+      "bytes": 2510,
+      "sha256": "f3b4bfc8e16c288926269b7d24e2950db43dbc1bbda60390723dd7a3bb9a8c09"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_bb20e72358232758.json",
+      "bytes": 3876,
+      "sha256": "b13efef6056e1581e560fc8f59a38e049600bbd5e2696474ecec40f6f79c6b45"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_c2e42ac0a73b5db1.json",
+      "bytes": 3942,
+      "sha256": "3f1beea299d2dafceed713c3c55b84cba4fb6c0111b51f20c5a3a8828eeaf096"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_c8ebd89319ba1abd.json",
+      "bytes": 2510,
+      "sha256": "0e7070c5854612eebc058cc1a24234b98a934ed0062920ed4de75d1633982bf9"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_db82390051ad327d.json",
+      "bytes": 8689,
+      "sha256": "6b4f350435c0bfd96189e15cd5ab9bbe3a0eb7b4a78d3c9f86441e12462f6c32"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_e44e80b80ba66bfe.json",
+      "bytes": 2510,
+      "sha256": "386585b7a00c2dcf58bb8ab47c42ad4d00230f513a9f3670b9d66a52d4195372"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_e69d36aace3fb186.json",
+      "bytes": 2513,
+      "sha256": "5945bfea3910bf4299c32efb1db6b645a993c18b83de0d377bf98f4c664e65ef"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_efcb70d26f758f94.json",
+      "bytes": 2510,
+      "sha256": "6b6204817e6b2255fa8e3769320b175d0a2a80301dbcab3fa1ff1f955612efad"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_f0839e259af84d47.json",
+      "bytes": 2510,
+      "sha256": "b5bb16bf32216300955fe256b6df1c6adf834d05b3eeb38c5748d403de52d2a9"
+    },
+    {
+      "path": "apps/session-observatory/.atelier/pages/page_f1ddae4cb8754333.json",
+      "bytes": 2513,
+      "sha256": "cdadf4d4752e9a1c404679cf377797fe75e0f55176ff1406422ece75e01809c1"
+    },
+    {
+      "path": "apps/session-observatory/deploy/content-security-policy.conf",
+      "bytes": 938,
+      "sha256": "b3205beb35f847de197a8d24e0c527eb779af4d837106c3d0a0f9f0a7966391b"
+    },
+    {
+      "path": "apps/session-observatory/deploy/nginx/docker-entrypoint.d/15-ns-upstreams.envsh",
+      "bytes": 805,
+      "sha256": "dc1a004d770778d3f53ef983b6be1cf2dda730d80c6f4f74c715762a069c2591"
+    },
+    {
+      "path": "apps/session-observatory/deploy/nginx/templates/default.conf.template",
+      "bytes": 2423,
+      "sha256": "1b02b7189f0ad1074b11abe46ac375425c5b92762ef4f1415cd588ba8ee3268c"
+    },
+    {
+      "path": "apps/session-observatory/deploy/README.md",
+      "bytes": 2274,
+      "sha256": "e22f171a3817384c80aaad93b5dc0f0d493406246617ad6cacb7bf0e900572ba"
+    },
+    {
+      "path": "apps/session-observatory/deploy/security-headers.conf",
+      "bytes": 502,
+      "sha256": "103ef88f9e2e62e5e3c1018c462848e1dd9af43b066012d0c2043c68cd4f8373"
+    },
+    {
+      "path": "apps/session-observatory/eslint.config.mjs",
+      "bytes": 7163,
+      "sha256": "dc03875a522aa6843a9e02aca5cab9818853fea048bae7d84aa6c7342dab349f"
+    },
+    {
+      "path": "apps/session-observatory/project.json",
+      "bytes": 4268,
+      "sha256": "492640f6567bd968f46e61122fc6cc4b6473f93678c560a7fff945a7d88b7b2f"
+    },
+    {
+      "path": "apps/session-observatory/proxy.conf.mjs",
+      "bytes": 2426,
+      "sha256": "225e3f87fabc0b6b3b725ee8c78084271af7a57cb5744bb9c0568d54626ca7d4"
+    },
+    {
+      "path": "apps/session-observatory/proxy.local.example.json",
+      "bytes": 54,
+      "sha256": "4d4c76c6258a07276a1b80250d1d5a637320487e00d7474a05f0d70d0acc7026"
+    },
+    {
+      "path": "apps/session-observatory/public/icon.svg",
+      "bytes": 273,
+      "sha256": "6169b70afd7002ca51a7bc319894b8adf2476fa6f65103e5e11a568958bf4d22"
+    },
+    {
+      "path": "apps/session-observatory/public/manifest.webmanifest",
+      "bytes": 324,
+      "sha256": "d2230d9e0513c940c1166eb0cab3e6b7b512388e42deb25f1c14cd7c66309d62"
+    },
+    {
+      "path": "apps/session-observatory/public/sw.js",
+      "bytes": 827,
+      "sha256": "1e22cccf9d5ae5789d42bdf268356119edbb863427a3901a666a91a0a2ab8357"
+    },
+    {
+      "path": "apps/session-observatory/src/app/app.config.ts",
+      "bytes": 688,
+      "sha256": "fb9444dcd8b2b2741c0e502c32ec22e3fd47f71a854361b923d956bb6fdf9fc1"
+    },
+    {
+      "path": "apps/session-observatory/src/app/app.routes.ts",
+      "bytes": 8377,
+      "sha256": "3a87990d9dd8d3f6d798ccedf8c61806301bdf9ba4040c08c40fe08339bdc2b2"
+    },
+    {
+      "path": "apps/session-observatory/src/app/app.ts",
+      "bytes": 3353,
+      "sha256": "cac569cfa012682b20fe1a021223bdff6633bb3bf5756f82ebc985f3eb2b52a7"
+    },
+    {
+      "path": "apps/session-observatory/src/app/frame-failure.ts",
+      "bytes": 2062,
+      "sha256": "1a0ff69cb3b2c07778ac9f562024bd68fec7923c84de9c9956be53dedb046d6b"
+    },
+    {
+      "path": "apps/session-observatory/src/app/page-error.ts",
+      "bytes": 1322,
+      "sha256": "24392f27cb7f97f877972ab58970c049746e22c0fb76ed899f4ef706fcc73ef9"
+    },
+    {
+      "path": "apps/session-observatory/src/app/page-failure.ts",
+      "bytes": 1130,
+      "sha256": "bd8a2ec78b25a1c9fe4d96174dd648c60a057fac30b706e8c012100923e2ea6a"
+    },
+    {
+      "path": "apps/session-observatory/src/boot-screen.css",
+      "bytes": 1666,
+      "sha256": "baecd0f32ca0ddb1cfd45b1f7d45dadc03ca4378b742620a8cd167edcad9fff1"
+    },
+    {
+      "path": "apps/session-observatory/src/index.html",
+      "bytes": 1378,
+      "sha256": "e91236a413eedee5212dbba2b747647b7fe3134546f13988f43c9e8500b75d8d"
+    },
+    {
+      "path": "apps/session-observatory/src/main.ts",
+      "bytes": 2036,
+      "sha256": "fdd52ea2827f6c371af4f94c1fe43276aefd80ae46a439133da5df6053f8eea2"
+    },
+    {
+      "path": "apps/session-observatory/src/styles.scss",
+      "bytes": 105,
+      "sha256": "5d564191ae410960b84e9a2de9906bbdc445bc91ea824089790a503e9da8cc3a"
+    },
+    {
+      "path": "apps/session-observatory/tsconfig.app.json",
+      "bytes": 635,
+      "sha256": "e63c1ebf5a8d539ad3480587a6efe252ca192ba47515f772fedc432f8f78f3c3"
+    },
+    {
+      "path": "apps/session-observatory/tsconfig.json",
+      "bytes": 727,
+      "sha256": "1eb08bf33c0d60dbaba33392d9239caf38a3586174feebf3297e3fc56ed1b91c"
+    },
+    {
+      "path": "libs/session-observatory-interface/eslint.advice.config.mjs",
+      "bytes": 2424,
+      "sha256": "ffc21cf6aa0d0c07f8946163941933e0b4db3ad502344df34330a7cfc8ca74b6"
+    },
+    {
+      "path": "libs/session-observatory-interface/eslint.config.mjs",
+      "bytes": 20395,
+      "sha256": "9c32f25d6d0b18f0be27970b14b507a3a38f1e288d0c1e1c702dd793baeb4f2d"
+    },
+    {
+      "path": "libs/session-observatory-interface/lint-advice.mjs",
+      "bytes": 5858,
+      "sha256": "5802e71f3a62c85bca6314c44539b93697cd2c66d1fac41bed430ee9420485f6"
+    },
+    {
+      "path": "libs/session-observatory-interface/project.json",
+      "bytes": 2025,
+      "sha256": "9bf8c5f12c2a90345b8e645344127a287ee763db7149e846e99444fd32d69e2b"
+    },
+    {
+      "path": "libs/session-observatory-interface/src/index.ts",
+      "bytes": 3044,
+      "sha256": "1b301c5400c3c2a3a32ae080d9d633b224c744232359c9cdcd1e88ba54314914"
+    },
+    {
+      "path": "libs/session-observatory-interface/stylelint.advice.config.mjs",
+      "bytes": 792,
+      "sha256": "c4610a47a1deb403d540b3df5a4a273e2832ed7adb9c8f616693e9585afd4443"
+    },
+    {
+      "path": "libs/session-observatory-interface/stylelint.compiled.config.mjs",
+      "bytes": 24834,
+      "sha256": "9430b0ae712578e8e43d271a644aafc49ad4829c39dbe79477b7e78f4dee0830"
+    },
+    {
+      "path": "libs/session-observatory-interface/stylelint.config.mjs",
+      "bytes": 19174,
+      "sha256": "86390f8ed455aec9b5acb1c913c292a62fa4019b2855f5dfa28035c384d21651"
+    },
+    {
+      "path": "libs/session-observatory-interface/tsconfig.json",
+      "bytes": 783,
+      "sha256": "28e119d2859f83b626238bb4616215ba6783ae693c69bb183a085dc7b2bec542"
+    },
+    {
+      "path": "libs/session-observatory-interface/tsconfig.lib.json",
+      "bytes": 299,
+      "sha256": "c48ecdcae1097eb3dc486d4aad297c0f127b0736d3217e7e7f327fbdf8b115de"
+    },
+    {
+      "path": "libs/session-observatory-socle/eslint.config.mjs",
+      "bytes": 2207,
+      "sha256": "6ee4a0a930ceed8b144da4fa8d3b34760cbe041f093b63d97717c9e684526a68"
+    },
+    {
+      "path": "libs/session-observatory-socle/project.json",
+      "bytes": 1364,
+      "sha256": "bbd096b20b91eb629e345c672e8782d5f1aceb4c504af9143d3a34eae3d83252"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/execution-model.json",
+      "bytes": 9009,
+      "sha256": "4cbdef64fa117a69857bec4c12d69060674c8ef1a3afe707c82a5869f49eea38"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/generation-manifest.json",
+      "bytes": 5185,
+      "sha256": "8a8539a6945d1df104aefbc19f83cda340ab680e6cd1f24b8b552741d8d620fe"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/index.ts",
+      "bytes": 189,
+      "sha256": "391896b7b9dfc2bfd6d1c8c26b8275257cb887a62ca564a93680a54bc09b54da"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/models.ts",
+      "bytes": 1026,
+      "sha256": "635d2798cdb9319b3171d8c7ac5f68c4d870166fd223d460ba2825a394c96147"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.decoder.ts",
+      "bytes": 5424,
+      "sha256": "1c7a3e1bb62a5daa259ee5c0211a7015fc9b25e1809c60a78530faaccc7c558e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.facade.ts",
+      "bytes": 3324,
+      "sha256": "c6f18d3bee5209649bd5777ba7cc6cc444936f8d57045bb5ecae08dc65c491b6"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.source.ts",
+      "bytes": 3680,
+      "sha256": "3a52d744edf59026887efb4650f92f52e44fcda6b64cad71b2adacb21ac0aa18"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response-runtime.ts",
+      "bytes": 5241,
+      "sha256": "eb69aed8ba9eb0d40511ddb16df0991491f92c1d11ee30e0f32990f064157b9b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-bad-request.types.ts",
+      "bytes": 135,
+      "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.decoder.ts",
+      "bytes": 1496,
+      "sha256": "553695dc40c39ec1a3109277a0f51d205faa4432c60ce762311058f45957d817"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field0.ts",
+      "bytes": 245,
+      "sha256": "f9ecaca551e0efc11a1e1e3968ae9fd6da4f7c69c7f607fb87fd1f63eaab500a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field1.ts",
+      "bytes": 243,
+      "sha256": "f0b0da3b76e6e6bb2913e8fc080e607b4f3ad3a9753f09d8c244dff99c30f2cb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field2.ts",
+      "bytes": 239,
+      "sha256": "b5ba7edd93fb087710cd3480f49b147be63bbc0aa4d770461196999b0a212313"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.types.ts",
+      "bytes": 130,
+      "sha256": "bd362cb412815f8b30468ec7c3f99ccfee2b800c7c894e05010d4753e1aa7ff0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-field-errors.types.ts",
+      "bytes": 91,
+      "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-unauthenticated.types.ts",
+      "bytes": 78,
+      "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-validation-error.types.ts",
+      "bytes": 179,
+      "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/validation.ts",
+      "bytes": 1471,
+      "sha256": "96665a9f3c72158c7b58329f26df51324d3c4a94893c5560dc70ee7577189940"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/execution-model.json",
+      "bytes": 15734,
+      "sha256": "6d9ac6ea46356fb2d60bcc17c2913f0d41e6ccfbd4c702bfb047ee2dff0555ec"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/generation-manifest.json",
+      "bytes": 6571,
+      "sha256": "a4de2b65e1a17cd235f96b84e9c9f9f0eddd2978b2baea9d29f281ec4d0dbfe8"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/index.ts",
+      "bytes": 189,
+      "sha256": "193fda8862301357be4d215160219957d2ae8854c561aeabadd7abdfc9840a1e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/models.ts",
+      "bytes": 1590,
+      "sha256": "2f969419a215a8f264cfa0e52dbae83eef6e5a43cdb3c8df380b52ee3220ef4c"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.decoder.ts",
+      "bytes": 6513,
+      "sha256": "b9a9f07caaad17f0ddc937272a228e08ad5c8f6ac90fbdc5167184c039aee3a0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.facade.ts",
+      "bytes": 3319,
+      "sha256": "6e6a151a32cf23f1053c64c637260cfece58bbe1929640442e441cbddfb551eb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.source.ts",
+      "bytes": 3545,
+      "sha256": "d8e5ab28ed158ec8e1b8d00515faf2c8ead8a6d854845468f8e6e812d2d6e5dd"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response-runtime.ts",
+      "bytes": 5219,
+      "sha256": "97e8d56943ee51273e7961b2c62e92b01500103cb11260dc019e5bdfdd3c97c9"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-bad-request.types.ts",
+      "bytes": 135,
+      "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-field-errors.types.ts",
+      "bytes": 91,
+      "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-group.types.ts",
+      "bytes": 230,
+      "sha256": "93a0292e0b283d579d855aa68a703bf4feb57477622706071336b7ce633d805f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-leaf.types.ts",
+      "bytes": 124,
+      "sha256": "680c05707c7498c8cc29c94c02e861abbf1fee6e4f66ca1d890bedfb067f39c2"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-privacy.types.ts",
+      "bytes": 81,
+      "sha256": "487bec14a367856a26274ebda1fe8a19c5792c5408b4ac15a4c4fa63e0fe5764"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.decoder.ts",
+      "bytes": 1410,
+      "sha256": "8ae53948cbc042ba84c3f91b8c5aca103486bdbbe3787bc47bcbf85289c5276e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field0.ts",
+      "bytes": 245,
+      "sha256": "28e7fde7994894d44c0640a743110b70796c6752a517eb7b20f5bfc35cb9af6e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field1.ts",
+      "bytes": 245,
+      "sha256": "32d8a27d91405c2014ae39c9788e5b246c21f5c5b43f67847d9d1a5b6af66f1b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field2.ts",
+      "bytes": 245,
+      "sha256": "cf99222bcb23a83ed0e9b0513dd2a5d58a98eda017b256f98a7698ede30ff602"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.types.ts",
+      "bytes": 146,
+      "sha256": "f0d7f22c76e95887ecfe9cdd7d9bd9687dddce81955b91b9836fabdf3e17c2b3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-subject.types.ts",
+      "bytes": 443,
+      "sha256": "248cd95d3469abcb151e757c3141f467b74d738de01297193f75894656e50828"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-token.types.ts",
+      "bytes": 66,
+      "sha256": "6c23bf7441bacffb2a0d60f0491881c6111b09d0110803b4a218b065d590f126"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-unauthenticated.types.ts",
+      "bytes": 78,
+      "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-validation-error.types.ts",
+      "bytes": 179,
+      "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/validation.ts",
+      "bytes": 2260,
+      "sha256": "87cfebb1a47f649d42818de047ce333fb4be3df6779258443b2be28c9d7a45fb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/execution-model.json",
+      "bytes": 10993,
+      "sha256": "8bfc6c970335b3c290339e05c27388946efc9cb38e80e9ad9352f047265432da"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/generation-manifest.json",
+      "bytes": 5190,
+      "sha256": "cf21fe6877cddeac2a4504ac425ae872dc46f541d072d43f2f06f3f4708e6157"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/index.ts",
+      "bytes": 192,
+      "sha256": "e5fb15f02bf4bbb26d4adcb2ca49548dbf2163b2ac1455ec875dc5178bab82da"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/models.ts",
+      "bytes": 1270,
+      "sha256": "f2acd6a710cef3824bf93ca6f017d9c5d2efdc7e89ada0d20685aa5b2cb19737"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.decoder.ts",
+      "bytes": 5590,
+      "sha256": "2e5461bec71e77dc93f32057a7887ca8850c4257556f5b914f77ce492708475a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.facade.ts",
+      "bytes": 3331,
+      "sha256": "3df3dd1a3344b1368335300cfaa8318e4de8b4b846fff3c9f16f84ba16f61123"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.source.ts",
+      "bytes": 4102,
+      "sha256": "cf5ad7dad9f11d000e141e5cc85fea96c240fe6d1d0d2e9b3ecbdb2773f1c7c7"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response-runtime.ts",
+      "bytes": 5241,
+      "sha256": "eb69aed8ba9eb0d40511ddb16df0991491f92c1d11ee30e0f32990f064157b9b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-bad-request.types.ts",
+      "bytes": 135,
+      "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.decoder.ts",
+      "bytes": 1496,
+      "sha256": "553695dc40c39ec1a3109277a0f51d205faa4432c60ce762311058f45957d817"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field0.ts",
+      "bytes": 245,
+      "sha256": "f9ecaca551e0efc11a1e1e3968ae9fd6da4f7c69c7f607fb87fd1f63eaab500a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field1.ts",
+      "bytes": 243,
+      "sha256": "f0b0da3b76e6e6bb2913e8fc080e607b4f3ad3a9753f09d8c244dff99c30f2cb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field2.ts",
+      "bytes": 239,
+      "sha256": "b5ba7edd93fb087710cd3480f49b147be63bbc0aa4d770461196999b0a212313"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.types.ts",
+      "bytes": 130,
+      "sha256": "bd362cb412815f8b30468ec7c3f99ccfee2b800c7c894e05010d4753e1aa7ff0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-field-errors.types.ts",
+      "bytes": 91,
+      "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-unauthenticated.types.ts",
+      "bytes": 78,
+      "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-validation-error.types.ts",
+      "bytes": 179,
+      "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/validation.ts",
+      "bytes": 2705,
+      "sha256": "174594e2f599ab94363c331191e6d5c33ead7b44253910969f5bd3c52ee616ba"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/cadre/frame.ts",
+      "bytes": 9800,
+      "sha256": "107ea95d05c008d7b8259580d05a5b9d685cbc1e3a91ae5edaec80ea24c98534"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/access/index.ts",
+      "bytes": 57,
+      "sha256": "5b1e866c9c0b04556215ba17fc147d409e27e3305406ff79621c9b617201abac"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/access/observatory-enter.contract.spec.ts",
+      "bytes": 304,
+      "sha256": "4f88dfd00c457d9a6c853c669af89b351db64d5e2dae8fadba3f89e28e33c48b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/access/observatory-enter.ts",
+      "bytes": 14894,
+      "sha256": "b166a37e83b1a02886fc3690680b7838370c8b49377a740cba6cb9f7b85a1f25"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/changes/index.ts",
+      "bytes": 59,
+      "sha256": "b0fab954bdb19e03e43c4c53738148d78360ced4d652e5d614aee145a92b491f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/changes/observatory-change.contract.spec.ts",
+      "bytes": 308,
+      "sha256": "8568e18b512c29e8b16d87da53bdcdc0c3dfe050004128d6b57bd5027f22f53d"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/changes/observatory-change.ts",
+      "bytes": 12689,
+      "sha256": "4ef9a9f0867b1bf5c5554985b7c3470abc57c8ba23aba094f9405c6219abe17b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/client-report.json",
+      "bytes": 2222,
+      "sha256": "bca1482228134cfd080923c2f74dc173c3e524f65bba029753cd6f7564c054eb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/consents/index.ts",
+      "bytes": 57,
+      "sha256": "0ae2e13bcf753cbadbdba94b6a922ff0c52d9b6a7f22f0a458aa3b91434aa8fd"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/consents/observatory-agree.contract.spec.ts",
+      "bytes": 304,
+      "sha256": "b4c85cf048206b4df45f55c1beef3f35789b1babaf6153222de2423c7d36a7af"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/consents/observatory-agree.ts",
+      "bytes": 12668,
+      "sha256": "a5a4303e2a407afc6c37d3938b371da6a061cdfa650332b09dfe8a039bf14a5a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/credentials/index.ts",
+      "bytes": 59,
+      "sha256": "79a76569d81582a0fa25d109cb26735b3c9f0a4086956758b6e67362f66ca965"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/credentials/observatory-rotate.contract.spec.ts",
+      "bytes": 308,
+      "sha256": "23a5d76a9a4ea6a88b669ef9d12fc93fa6f6d9f63f1c588d40140424c4d89338"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/credentials/observatory-rotate.ts",
+      "bytes": 14499,
+      "sha256": "232ded0e0cbf07d9fb26d801575a29200bf6fb1fd69f5f41aec3801bedbd2ba0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/instruments/index.ts",
+      "bytes": 61,
+      "sha256": "c00ce187351a464587018699b98f8a24f167ada1eebc3d4c52ec92f82234dfec"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/instruments/observatory-inspect.contract.spec.ts",
+      "bytes": 3338,
+      "sha256": "b648fb4ed0ae1cf2f4e5174f6b6db37ff1879e69921deb6cb7ccb987408e1ecc"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/instruments/observatory-inspect.ts",
+      "bytes": 8331,
+      "sha256": "e56eb9da9179c798a309106b1eebbc48fe681d636fbbeeccc4811ae130366c3b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/items/index.ts",
+      "bytes": 65,
+      "sha256": "3fcf8d3a4625feb2dbb3025a1aaa99de04235a6b107a4bd5a2f914645f0e6fd5"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/items/observatory-catalogue.contract.spec.ts",
+      "bytes": 2848,
+      "sha256": "3936b511d9f0eca09bf0e74a6861072e8429dc220025beffcddb77af7fdc613d"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/items/observatory-catalogue.ts",
+      "bytes": 8651,
+      "sha256": "e28e38617ba8e03b86f97209e2c9a4e891f256d87159d73571ebc8e946b2faf3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/_runtime.ts",
+      "bytes": 6318,
+      "sha256": "2f02f45c23e2f6e7431d630cf50e0a591f71a5713a6b05ea96cc2702be3ada42"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-bad-request.ts",
+      "bytes": 1843,
+      "sha256": "f68d7462805dd3fb8f88bd88f009b4f14e96d19677ef458c077613b8a90f8352"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-command-result.ts",
+      "bytes": 1839,
+      "sha256": "cac0be6f6a2818efa6732d6ef44a5058d585c5e5a977c6599648183684f996f5"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-field-errors.ts",
+      "bytes": 1021,
+      "sha256": "da0f9a69760dfba3af6c5e3b5f8c8cb163f5a84ac229da61c8fc153769396fa4"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-group.ts",
+      "bytes": 2494,
+      "sha256": "e18c93c71d62d9de085bdad347e2e68e07f05f6f08197a2096d263950825c934"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-instrument-sheet.ts",
+      "bytes": 8483,
+      "sha256": "672fc5e6b11d5f321d5578d0174b2e7b82b2de946e8280f5c4b7026ada3e71d0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-item.ts",
+      "bytes": 1712,
+      "sha256": "ae0df72e6f55dca55427ba9fa7278f04b485be74553846a8e9436cd1d62a9599"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-leaf.ts",
+      "bytes": 1768,
+      "sha256": "b22abf0667251f2eb22f0867b0535383b89a3f07e3520af693b869ab925e05bc"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-privacy.ts",
+      "bytes": 1078,
+      "sha256": "a9db51afa29f1a9c2c9d5cd1691cf4d07c2603b96563d43a4c66dc48c0f74c68"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-session-result.ts",
+      "bytes": 2219,
+      "sha256": "3d239da84114873906009cc3fc4b270b13bbc97930cf5a4a3369920f6326e60d"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-subject.ts",
+      "bytes": 5110,
+      "sha256": "19e3546232285c69d4e6a43161270c814c65b846a02f65446eb49cf154bed215"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-token.ts",
+      "bytes": 946,
+      "sha256": "05410943a495933838d5c9288eb2b17f8cf1d0f8291643f78de0257a427bdd72"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-unauthenticated.ts",
+      "bytes": 1004,
+      "sha256": "aae365faa2009e36e56e94377cb8ed7f00f294e667f39fc172adc0875a15ab9f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/client/models/observatory-api/observatory-validation-error.ts",
+      "bytes": 1600,
+      "sha256": "ec8a991a34d5d33fe47f62bb653d207a6a7c5688a7bcb7d315ec5e8a4a48bff7"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/coque.ts",
+      "bytes": 1312,
+      "sha256": "d7849ed506a6e12c714e01aebc65d3aa8ebb464aabd5e137d8f60b45962894c0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/i18n/document-title.json",
+      "bytes": 57,
+      "sha256": "0d927c4773534041224ee631bc95d3e5492503a8a2626df9691e181349f26d67"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/i18n/messages.en.json",
+      "bytes": 5397,
+      "sha256": "8bc3bc0f00a198171d35171e98f4e0b08e1ac2fab748f73b41b2ca12d6ed05f4"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/i18n/texts.state.json",
+      "bytes": 32700,
+      "sha256": "6e3ec39d570e2c956d495af1a09482b936b0271451dbb759438ff5071d67ff1b"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/index.ts",
+      "bytes": 2134,
+      "sha256": "24fabc9ee8e3fe6a6f8e3f53b52a7b60badd17e5f30c4258508ad1d7b008a2dd"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/journal.ts",
+      "bytes": 628,
+      "sha256": "7f5e8755c06e2319797851232e89db2375750cadca21003692e0e582edc19ba5"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_0ffd67250f4a1ead/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/generation-manifest.json",
+      "bytes": 7094,
+      "sha256": "1a3ccecfa96b17e9dff4a48241bd38673da85d9809ddf15bea23b27f32739e13"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/index.ts",
+      "bytes": 160,
+      "sha256": "655cf287d039be4e9675aa8fe8913253cd103a735c5d916ab71f1ef821bf6c8e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.api.ts",
+      "bytes": 3097,
+      "sha256": "f45beafb60db612ba44cdf899db6629b35ddb8f080e7423400aa5daeb0c5311a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.contract.spec.ts",
+      "bytes": 11674,
+      "sha256": "8fef712d9cbdcf0114b66ef1830d57d0ef16e06f031d5b542d4f08a74975088a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.providers.ts",
+      "bytes": 490,
+      "sha256": "af09f90ea4026605263ed0aa399893a7bb3ba40d520735586c015a39aa59b1d1"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.ts",
+      "bytes": 5188,
+      "sha256": "3857e81a76cb1170ef36efd6d8d3566473a6185ac98d4e4a26f7f78e8574ed67"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/plan/page-execution-plan.json",
+      "bytes": 3416,
+      "sha256": "c6e69d8e0b2f6348e1938f783cf004f856f161e2241e0194e499b0196511ebb0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/generation-manifest.json",
+      "bytes": 3721,
+      "sha256": "27419fec7943f8cffedfc2de526b5cc2ff1267b3f60ac8ebc1b2f462f87ac493"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/index.ts",
+      "bytes": 168,
+      "sha256": "868831f8edc1c3abe28ed3188f5a3698ce420f0f1aeda7fac700c0db12abb023"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.api.ts",
+      "bytes": 3256,
+      "sha256": "6d8fd902dff3e729cefe37c28c46aceee365b23e39011257aed112435022e118"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.providers.ts",
+      "bytes": 530,
+      "sha256": "857dc0cb30111cf800eb727e10eb8f1c1c2e0297b17e8db6393d8de5ad8118b0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.queries.spec.ts",
+      "bytes": 16658,
+      "sha256": "7951ceb921b5464d78f8b42031b2294b680472a89d6986c21c65af9207acb4a9"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.ts",
+      "bytes": 2033,
+      "sha256": "4b881249a6db1829b421fd10118bf000bfe4ba1d9aa6f1133ffba2746c893c62"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/plan/page-execution-plan.json",
+      "bytes": 2862,
+      "sha256": "45539cbbc3a62eeb61381484e74f25a1013abf8fbce0885dd6cd215ba8c4a6f5"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_15a5663879d7332a/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_15ae385da63550fb/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/generation-manifest.json",
+      "bytes": 7113,
+      "sha256": "e91bc44eb47277fd3677d3aed07e0f647ab1196d7a29c95fe044e7a15feb9799"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/index.ts",
+      "bytes": 162,
+      "sha256": "aee7b70cd8c01b014c4b7ae3b981c33caa7734fc05455b54020b439e7babbe58"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.api.ts",
+      "bytes": 3127,
+      "sha256": "ee20fc53a48189b3446f4e8938ff1885eb9811656e7cbaf73b48b5c9be0b44c3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.contract.spec.ts",
+      "bytes": 11862,
+      "sha256": "dbcfe0cc053f7d5910f414cd299059ac3e3f95ec341bbe68cea9a7543265e5d3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.providers.ts",
+      "bytes": 500,
+      "sha256": "e778509c5faef48b90ef8600b03825e35cecf6a102e3bcee006f1f9f029f30c5"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.ts",
+      "bytes": 5210,
+      "sha256": "f07c491f6755dfa40f18b19261ad513e31122b5972ef2e51b67d9d9d9ae35e81"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/plan/page-execution-plan.json",
+      "bytes": 4463,
+      "sha256": "897ee6b79a97ed323b97595db4efb7e8a8e066fc471f6e503b126e5c3b9d8b53"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_468dc5870ea0942b/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_5c00569274d183f4/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_646488491b2eb8ca/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_766056fafb4b4664/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_9065dcd141175501/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/generation-manifest.json",
+      "bytes": 3705,
+      "sha256": "8a0d58affb732ad332ee27e80dbdfa20895e8b76521189b73ebae4c2dbaa034e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/index.ts",
+      "bytes": 163,
+      "sha256": "02a9f06e25c440524ca479fa208105aed97380944b173d8156c97fc6fe80700f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.api.ts",
+      "bytes": 3293,
+      "sha256": "e35c61ecc6009d7be1f26c03f2f892b60e4e9812343b7f2c89ed5f34c8ce339e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.providers.ts",
+      "bytes": 506,
+      "sha256": "163c2564606ad81e6b64631aac40c14e8721c10feb228762f98bd3f64a05275d"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.queries.spec.ts",
+      "bytes": 16815,
+      "sha256": "40f57394961efd68ceb1a3eb410f131ee55844268eb17a6f7ef50aad1bd5a69f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.ts",
+      "bytes": 3368,
+      "sha256": "b568cf0bed8169aa822b879beb510b317891062a1b9315b0c408d2dbb4deb18a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/plan/page-execution-plan.json",
+      "bytes": 3552,
+      "sha256": "8fa6fc41a0c6721b43140b3cb2f190f33d40b653f9b5e6c0e05015a8647e808e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/generation-manifest.json",
+      "bytes": 8610,
+      "sha256": "f65c7b83ec7a04fe387fbce1cd5c32324f3660e2255e234cfed361b11fc66db9"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/index.ts",
+      "bytes": 160,
+      "sha256": "fd1641bab249555b24e213fb72f26f451227d8af182e2b7d63ac9b4fb7e67596"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.api.ts",
+      "bytes": 3097,
+      "sha256": "cf9924652f0b000d00c68a54fc6396b29557f62e9643607458835c00e6353829"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.contract.spec.ts",
+      "bytes": 11771,
+      "sha256": "8fd1d85c613a81ff921b7ef0e1cae0cfd8088d057ca5ac0dada0747ad78a0bec"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.providers.ts",
+      "bytes": 490,
+      "sha256": "c2a888cf0d36089e05aa69a21cf808ed0cbb48a180c0dae130e220aa79687c71"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.ts",
+      "bytes": 5178,
+      "sha256": "1aeba604c863cf87db97790b941f5867d2ebedd2372a0c17e70522206c0aa395"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/plan/page-execution-plan.json",
+      "bytes": 4069,
+      "sha256": "07f9066f8bb613d58d85a593c58e8cea4c91149da78121a7543090dc7aefe2ba"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_c8ebd89319ba1abd/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_db82390051ad327d/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_e44e80b80ba66bfe/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_e69d36aace3fb186/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_efcb70d26f758f94/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_f0839e259af84d47/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/pages/page_f1ddae4cb8754333/composition/src/index.ts",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/execution-model.json",
+      "bytes": 5543,
+      "sha256": "22d93ae26c49539994c316dd65c8be2531cd7beaadbc63e1e7df6b3c5d3738b8"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/generation-manifest.json",
+      "bytes": 2079,
+      "sha256": "bba6fad6e4032af3ed485a4b7350f2e86f3e267a00a9ee37f049313020ddc184"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/index.ts",
+      "bytes": 171,
+      "sha256": "e017bf93127df5f834bd06bf71641540108b55289d3a850d8c1f7bd2012d0ce7"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/models.ts",
+      "bytes": 515,
+      "sha256": "97e056ea9e1856e5c1ace135f67dcf539d3e47f1698f63f340d840213744c3ff"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.contract.spec.ts",
+      "bytes": 2344,
+      "sha256": "1d654c19dea1b2bc463bd10436ec0e981019ebaa727af49911c6374727b27c53"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.decoder.ts",
+      "bytes": 3296,
+      "sha256": "fd8b2ccbe78addad4bbfd1f6ae35fe0710a0a227cccd7d7fa4e3871df9de289d"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.facade.ts",
+      "bytes": 5738,
+      "sha256": "c43a43f87411b4db9fa329929ee97f445cd39d725700be5457951f69caaae508"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.source.ts",
+      "bytes": 2728,
+      "sha256": "658c46bcd140fc429cc30ac0ffb73c0b5fc0d5ab42c6f86264f89e767348ccaa"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/execution-model.json",
+      "bytes": 8429,
+      "sha256": "4d9ea5a596df0440f3974579f8009235234e1dbb5e15ff32cadb115006f92952"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/generation-manifest.json",
+      "bytes": 2069,
+      "sha256": "a4706ed6137fe7062edddafa3e39c72c049a6c25777ee08972ea10b150f57fff"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/index.ts",
+      "bytes": 165,
+      "sha256": "e7a51406d4c895e287585644c3ca7dadaa7e053077ccb6676290413a5e419983"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/models.ts",
+      "bytes": 968,
+      "sha256": "30563be7cc6d4153fbdd79c79919a4a8aea47b50898fa6743780bbdc3c12f0b2"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.contract.spec.ts",
+      "bytes": 3345,
+      "sha256": "774a5cd1ae596216975ac62c2c982b0a2896105e6d4c1f53eb8553505a15ac2c"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.decoder.ts",
+      "bytes": 7579,
+      "sha256": "ab647496786befb0e895ae5422c2084b9ce7dc435c47d101606cabcc64f2e117"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.facade.ts",
+      "bytes": 4941,
+      "sha256": "ae18025a5df3f652197cdc685004c57fc3dd81c1c277898db8e218467dba6fd8"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.source.ts",
+      "bytes": 3334,
+      "sha256": "096400c3363303b937b660998df141f917f790cd0d239514d05cfc6667543946"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/action-request-request-context.ts",
+      "bytes": 658,
+      "sha256": "fcef001adf58ca1c04e0b0201ab2e8bde0d7d241f758f161dc4dcaebf06ba557"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/auth-context.token.ts",
+      "bytes": 590,
+      "sha256": "bb165a68b726f8478bf328b325eca8f3e907cd118b6cfab5ee51ec238774a4d0"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/cache-context.token.ts",
+      "bytes": 130,
+      "sha256": "a2915c73d7db0847a790a8d48071d11a2e9e4677c417f158caa4023ed0949f86"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/connectivity.spec.ts",
+      "bytes": 1720,
+      "sha256": "95cd30d1fd6712666c7679467a1df2a877f964a94afa1db5ee4690d8f735b2a3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/connectivity.ts",
+      "bytes": 878,
+      "sha256": "62745e31526718f442dab1ff26c81d4c7e40cbce90072f95f241c4314ed59425"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/index.ts",
+      "bytes": 434,
+      "sha256": "0fae951f5e4f3abc836dc39896b26f83f24b2c3106b7b4721dbe1b1b91f3a63f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/list-query-request-context.ts",
+      "bytes": 1006,
+      "sha256": "c5e8cd4118bc0a6cea0dd16ee4e0a160db74d804dd4c628c61cb07ddb335781f"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/native-errors/domain-error.abstract.ts",
+      "bytes": 622,
+      "sha256": "119f964e2775dd36183bbbc312b0ffde01613925e7f5570db73e64a209e5bed7"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/native-errors/http/invalid-payload.error.ts",
+      "bytes": 494,
+      "sha256": "a6aad1a350c5064393c807be16c15369df30d118e7c6332f7349e041d9fcbdf9"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/native-errors/http/server-response.error.ts",
+      "bytes": 692,
+      "sha256": "6ca474883c379add0827005ee922e8e7575ac3f6c8d1f8b9f79dbc5084b040c3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/operation-access.ts",
+      "bytes": 1363,
+      "sha256": "7780f445d0020b30d24023e02fd367f4aced0e0537cd5ab1f9741a15f2be4a94"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/relay-endpoints.ts",
+      "bytes": 1090,
+      "sha256": "197491b02e0d1135687fd332daaaeaa336e43d0ac440745e4ee2d362d9388d8a"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/response-limits.ts",
+      "bytes": 4229,
+      "sha256": "260b49756274e80ca136522978cfd3fcb0d2ccce7ba55906b1b4a8ed720652bb"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/service-endpoints.ts",
+      "bytes": 1468,
+      "sha256": "78ce310ffc69865082cd042fe82608631452d12b27ac25c213c907f75e3a6dfc"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.guard.spec.ts",
+      "bytes": 1959,
+      "sha256": "f3035834f15dbb05765a506bc8fa8ca6eaa01c2786c28a89957c76ebca368ede"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.guard.ts",
+      "bytes": 567,
+      "sha256": "bbab65bc92877dc1525e2b6f004eb457df39719de7a855d7313c768367c71616"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.interceptor.ts",
+      "bytes": 2284,
+      "sha256": "b6785952784f3ddc69a6ce4eddca108d0a5abdc5184a2e9f019aec29651441dd"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.navigation.spec.ts",
+      "bytes": 4641,
+      "sha256": "6b408d6ac373f43609ea4e187b1bddb078f600684688088fe862025d251fbe00"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.projection.ts",
+      "bytes": 17945,
+      "sha256": "f2f9e27a81f157f80a30ea71b941ff3673edac2ea3e3fccded4c043b7fc42089"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.store.ts",
+      "bytes": 15678,
+      "sha256": "0ca5742f8d18371923bedf8b0627615df53545c4b3bcf8789e75e9e45da2f22e"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/session/session.types.ts",
+      "bytes": 3076,
+      "sha256": "ae8051f3fbd2550cdc7a35e7d92a86d05e1c7e0193a96d8df7b63df88c9e4dee"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/theme/color-scheme.ts",
+      "bytes": 3879,
+      "sha256": "97a578afc7c86c6bd3f9eb24f2110ec902f2b8182b58c386590ac187b9dcf608"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/theme/theme.css",
+      "bytes": 10940,
+      "sha256": "0bc285e9980af1cffa4a6ac2ba1e637ea2422447b5d0fce36a12c5f83e6e12e3"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/theme/theme.material.scss",
+      "bytes": 14523,
+      "sha256": "4f6abf219247bae381864fab0100b2d32b432c7b4bb24a2165579ef1b3c64e74"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/theme/theme.tailwind.css",
+      "bytes": 10911,
+      "sha256": "026599da66b8c6c203c16f562240cb3982c00ded83d41ef83a14084e52268512"
+    },
+    {
+      "path": "libs/session-observatory-socle/src/theme/theme.ts",
+      "bytes": 5015,
+      "sha256": "ab6da14532784434f366324818bd6680c5c0ccf839a73921d6a6a67d20fa5bde"
+    },
+    {
+      "path": "libs/session-observatory-socle/testing/cadre.json",
+      "bytes": 3584,
+      "sha256": "297a0b6a2a8e61354483f65a7f1401944fa2c9e38e48118547e37a06bad2eca6"
+    },
+    {
+      "path": "libs/session-observatory-socle/testing/cadre.pw.ts",
+      "bytes": 512,
+      "sha256": "9fe9cf29648547ce80a66295012268b35d776a0cca4e688b82dae0e4c65fae05"
+    },
+    {
+      "path": "libs/session-observatory-socle/testing/index.ts",
+      "bytes": 1319,
+      "sha256": "426853f0c0dfa31b5ca22cccdda7ba69a4746701bdf8265fa5430440567278f8"
+    },
+    {
+      "path": "libs/session-observatory-socle/testing/pages.pw.ts",
+      "bytes": 1569,
+      "sha256": "ef8108a94d04923bb3abdcb383264902ce2c061543da5eb932872dd57b841a16"
+    },
+    {
+      "path": "libs/session-observatory-socle/tsconfig.json",
+      "bytes": 525,
+      "sha256": "25fb8a236d84063df07c4fb5d8c4d2ca49293f987c53bbbc71ce330fd796a012"
+    },
+    {
+      "path": "libs/session-observatory-socle/tsconfig.lib.json",
+      "bytes": 299,
+      "sha256": "c48ecdcae1097eb3dc486d4aad297c0f127b0736d3217e7e7f327fbdf8b115de"
+    },
+    {
+      "path": "libs/session-observatory-socle/tsconfig.spec.json",
+      "bytes": 228,
+      "sha256": "dd1e26f45ffeb81cf6f2b499025b171105457f25c48d3e32af32605ee0b69465"
+    }
+  ],
+  "tree_sha256": "8f5a6c2186ac71ec3bdfbeaf25a7fe17355b0147d1de7c471d60a0126d657880",
+  "ownership": {
+    "schema_version": "1.0.0",
+    "workspace_id": "52a9f56a3716e430618f185cf12183d86c801d4a567f4afbc0895992e8e7e8b6",
+    "shell_tree_sha256": "778ae81be3997229e2ed49ea7f6dc572abe01b3c4c2e1d6f174c5b14e391850d",
+    "publications": [
+      {
+        "plan_id": "72072a77e531a4746b3e7a1ab0475f0429ea066d22a29aa40c315d4c95b4e0bb",
+        "tool": "generate:action-request",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/execution-model.json",
+            "change": "added",
+            "sha256": "6d9ac6ea46356fb2d60bcc17c2913f0d41e6ccfbd4c702bfb047ee2dff0555ec",
+            "bytes": 15734
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/generation-manifest.json",
+            "change": "added",
+            "sha256": "a4de2b65e1a17cd235f96b84e9c9f9f0eddd2978b2baea9d29f281ec4d0dbfe8",
+            "bytes": 6571
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/index.ts",
+            "change": "added",
+            "sha256": "193fda8862301357be4d215160219957d2ae8854c561aeabadd7abdfc9840a1e",
+            "bytes": 189
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/models.ts",
+            "change": "added",
+            "sha256": "2f969419a215a8f264cfa0e52dbae83eef6e5a43cdb3c8df380b52ee3220ef4c",
+            "bytes": 1590
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.decoder.ts",
+            "change": "added",
+            "sha256": "b9a9f07caaad17f0ddc937272a228e08ad5c8f6ac90fbdc5167184c039aee3a0",
+            "bytes": 6513
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.facade.ts",
+            "change": "added",
+            "sha256": "6e6a151a32cf23f1053c64c637260cfece58bbe1929640442e441cbddfb551eb",
+            "bytes": 3319
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/observatory-enter.source.ts",
+            "change": "added",
+            "sha256": "d8e5ab28ed158ec8e1b8d00515faf2c8ead8a6d854845468f8e6e812d2d6e5dd",
+            "bytes": 3545
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response-runtime.ts",
+            "change": "added",
+            "sha256": "97e8d56943ee51273e7961b2c62e92b01500103cb11260dc019e5bdfdd3c97c9",
+            "bytes": 5219
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-bad-request.types.ts",
+            "change": "added",
+            "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354",
+            "bytes": 135
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-field-errors.types.ts",
+            "change": "added",
+            "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6",
+            "bytes": 91
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-group.types.ts",
+            "change": "added",
+            "sha256": "93a0292e0b283d579d855aa68a703bf4feb57477622706071336b7ce633d805f",
+            "bytes": 230
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-leaf.types.ts",
+            "change": "added",
+            "sha256": "680c05707c7498c8cc29c94c02e861abbf1fee6e4f66ca1d890bedfb067f39c2",
+            "bytes": 124
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-privacy.types.ts",
+            "change": "added",
+            "sha256": "487bec14a367856a26274ebda1fe8a19c5792c5408b4ac15a4c4fa63e0fe5764",
+            "bytes": 81
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.decoder.ts",
+            "change": "added",
+            "sha256": "8ae53948cbc042ba84c3f91b8c5aca103486bdbbe3787bc47bcbf85289c5276e",
+            "bytes": 1410
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field0.ts",
+            "change": "added",
+            "sha256": "28e7fde7994894d44c0640a743110b70796c6752a517eb7b20f5bfc35cb9af6e",
+            "bytes": 245
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field1.ts",
+            "change": "added",
+            "sha256": "32d8a27d91405c2014ae39c9788e5b246c21f5c5b43f67847d9d1a5b6af66f1b",
+            "bytes": 245
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.field2.ts",
+            "change": "added",
+            "sha256": "cf99222bcb23a83ed0e9b0513dd2a5d58a98eda017b256f98a7698ede30ff602",
+            "bytes": 245
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-session-result.types.ts",
+            "change": "added",
+            "sha256": "f0d7f22c76e95887ecfe9cdd7d9bd9687dddce81955b91b9836fabdf3e17c2b3",
+            "bytes": 146
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-subject.types.ts",
+            "change": "added",
+            "sha256": "248cd95d3469abcb151e757c3141f467b74d738de01297193f75894656e50828",
+            "bytes": 443
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-token.types.ts",
+            "change": "added",
+            "sha256": "6c23bf7441bacffb2a0d60f0491881c6111b09d0110803b4a218b065d590f126",
+            "bytes": 66
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-unauthenticated.types.ts",
+            "change": "added",
+            "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86",
+            "bytes": 78
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/response.observatory-validation-error.types.ts",
+            "change": "added",
+            "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68",
+            "bytes": 179
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-enter/src/validation.ts",
+            "change": "added",
+            "sha256": "87cfebb1a47f649d42818de047ce333fb4be3df6779258443b2be28c9d7a45fb",
+            "bytes": 2260
+          }
+        ]
+      },
+      {
+        "plan_id": "1ba9af1c5d8dc259d70d88f9577440c0d505946be66cc8e350bc92bca21159d3",
+        "tool": "generate:action-request",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/execution-model.json",
+            "change": "added",
+            "sha256": "4cbdef64fa117a69857bec4c12d69060674c8ef1a3afe707c82a5869f49eea38",
+            "bytes": 9009
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/generation-manifest.json",
+            "change": "added",
+            "sha256": "8a8539a6945d1df104aefbc19f83cda340ab680e6cd1f24b8b552741d8d620fe",
+            "bytes": 5185
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/index.ts",
+            "change": "added",
+            "sha256": "391896b7b9dfc2bfd6d1c8c26b8275257cb887a62ca564a93680a54bc09b54da",
+            "bytes": 189
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/models.ts",
+            "change": "added",
+            "sha256": "635d2798cdb9319b3171d8c7ac5f68c4d870166fd223d460ba2825a394c96147",
+            "bytes": 1026
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.decoder.ts",
+            "change": "added",
+            "sha256": "1c7a3e1bb62a5daa259ee5c0211a7015fc9b25e1809c60a78530faaccc7c558e",
+            "bytes": 5424
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.facade.ts",
+            "change": "added",
+            "sha256": "c6f18d3bee5209649bd5777ba7cc6cc444936f8d57045bb5ecae08dc65c491b6",
+            "bytes": 3324
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/observatory-agree.source.ts",
+            "change": "added",
+            "sha256": "3a52d744edf59026887efb4650f92f52e44fcda6b64cad71b2adacb21ac0aa18",
+            "bytes": 3680
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response-runtime.ts",
+            "change": "added",
+            "sha256": "eb69aed8ba9eb0d40511ddb16df0991491f92c1d11ee30e0f32990f064157b9b",
+            "bytes": 5241
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-bad-request.types.ts",
+            "change": "added",
+            "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354",
+            "bytes": 135
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.decoder.ts",
+            "change": "added",
+            "sha256": "553695dc40c39ec1a3109277a0f51d205faa4432c60ce762311058f45957d817",
+            "bytes": 1496
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field0.ts",
+            "change": "added",
+            "sha256": "f9ecaca551e0efc11a1e1e3968ae9fd6da4f7c69c7f607fb87fd1f63eaab500a",
+            "bytes": 245
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field1.ts",
+            "change": "added",
+            "sha256": "f0b0da3b76e6e6bb2913e8fc080e607b4f3ad3a9753f09d8c244dff99c30f2cb",
+            "bytes": 243
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.field2.ts",
+            "change": "added",
+            "sha256": "b5ba7edd93fb087710cd3480f49b147be63bbc0aa4d770461196999b0a212313",
+            "bytes": 239
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-command-result.types.ts",
+            "change": "added",
+            "sha256": "bd362cb412815f8b30468ec7c3f99ccfee2b800c7c894e05010d4753e1aa7ff0",
+            "bytes": 130
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-field-errors.types.ts",
+            "change": "added",
+            "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6",
+            "bytes": 91
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-unauthenticated.types.ts",
+            "change": "added",
+            "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86",
+            "bytes": 78
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/response.observatory-validation-error.types.ts",
+            "change": "added",
+            "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68",
+            "bytes": 179
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-agree/src/validation.ts",
+            "change": "added",
+            "sha256": "96665a9f3c72158c7b58329f26df51324d3c4a94893c5560dc70ee7577189940",
+            "bytes": 1471
+          }
+        ]
+      },
+      {
+        "plan_id": "34eff9fb5133ca9e238491bfbde38f155bd9add40966489566e9c642a804cb07",
+        "tool": "generate:action-request",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/execution-model.json",
+            "change": "added",
+            "sha256": "8bfc6c970335b3c290339e05c27388946efc9cb38e80e9ad9352f047265432da",
+            "bytes": 10993
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/generation-manifest.json",
+            "change": "added",
+            "sha256": "cf21fe6877cddeac2a4504ac425ae872dc46f541d072d43f2f06f3f4708e6157",
+            "bytes": 5190
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/index.ts",
+            "change": "added",
+            "sha256": "e5fb15f02bf4bbb26d4adcb2ca49548dbf2163b2ac1455ec875dc5178bab82da",
+            "bytes": 192
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/models.ts",
+            "change": "added",
+            "sha256": "f2acd6a710cef3824bf93ca6f017d9c5d2efdc7e89ada0d20685aa5b2cb19737",
+            "bytes": 1270
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.decoder.ts",
+            "change": "added",
+            "sha256": "2e5461bec71e77dc93f32057a7887ca8850c4257556f5b914f77ce492708475a",
+            "bytes": 5590
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.facade.ts",
+            "change": "added",
+            "sha256": "3df3dd1a3344b1368335300cfaa8318e4de8b4b846fff3c9f16f84ba16f61123",
+            "bytes": 3331
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/observatory-rotate.source.ts",
+            "change": "added",
+            "sha256": "cf5ad7dad9f11d000e141e5cc85fea96c240fe6d1d0d2e9b3ecbdb2773f1c7c7",
+            "bytes": 4102
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response-runtime.ts",
+            "change": "added",
+            "sha256": "eb69aed8ba9eb0d40511ddb16df0991491f92c1d11ee30e0f32990f064157b9b",
+            "bytes": 5241
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-bad-request.types.ts",
+            "change": "added",
+            "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354",
+            "bytes": 135
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.decoder.ts",
+            "change": "added",
+            "sha256": "553695dc40c39ec1a3109277a0f51d205faa4432c60ce762311058f45957d817",
+            "bytes": 1496
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field0.ts",
+            "change": "added",
+            "sha256": "f9ecaca551e0efc11a1e1e3968ae9fd6da4f7c69c7f607fb87fd1f63eaab500a",
+            "bytes": 245
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field1.ts",
+            "change": "added",
+            "sha256": "f0b0da3b76e6e6bb2913e8fc080e607b4f3ad3a9753f09d8c244dff99c30f2cb",
+            "bytes": 243
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.field2.ts",
+            "change": "added",
+            "sha256": "b5ba7edd93fb087710cd3480f49b147be63bbc0aa4d770461196999b0a212313",
+            "bytes": 239
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-command-result.types.ts",
+            "change": "added",
+            "sha256": "bd362cb412815f8b30468ec7c3f99ccfee2b800c7c894e05010d4753e1aa7ff0",
+            "bytes": 130
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-field-errors.types.ts",
+            "change": "added",
+            "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6",
+            "bytes": 91
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-unauthenticated.types.ts",
+            "change": "added",
+            "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86",
+            "bytes": 78
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/response.observatory-validation-error.types.ts",
+            "change": "added",
+            "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68",
+            "bytes": 179
+          },
+          {
+            "path": "libs/session-observatory-socle/src/actions/observatory-rotate/src/validation.ts",
+            "change": "added",
+            "sha256": "174594e2f599ab94363c331191e6d5c33ead7b44253910969f5bd3c52ee616ba",
+            "bytes": 2705
+          }
+        ]
+      },
+      {
+        "plan_id": "9ae122c9855814ca885d8c980492d3e3e775e1ceda78bbb7442f10509b71d4e6",
+        "tool": "generate:list-query",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/execution-model.json",
+            "change": "added",
+            "sha256": "22d93ae26c49539994c316dd65c8be2531cd7beaadbc63e1e7df6b3c5d3738b8",
+            "bytes": 5543
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/generation-manifest.json",
+            "change": "added",
+            "sha256": "bba6fad6e4032af3ed485a4b7350f2e86f3e267a00a9ee37f049313020ddc184",
+            "bytes": 2079
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/index.ts",
+            "change": "added",
+            "sha256": "e017bf93127df5f834bd06bf71641540108b55289d3a850d8c1f7bd2012d0ce7",
+            "bytes": 171
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/models.ts",
+            "change": "added",
+            "sha256": "97e056ea9e1856e5c1ace135f67dcf539d3e47f1698f63f340d840213744c3ff",
+            "bytes": 515
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.contract.spec.ts",
+            "change": "added",
+            "sha256": "1d654c19dea1b2bc463bd10436ec0e981019ebaa727af49911c6374727b27c53",
+            "bytes": 2344
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.decoder.ts",
+            "change": "added",
+            "sha256": "fd8b2ccbe78addad4bbfd1f6ae35fe0710a0a227cccd7d7fa4e3871df9de289d",
+            "bytes": 3296
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.facade.ts",
+            "change": "added",
+            "sha256": "c43a43f87411b4db9fa329929ee97f445cd39d725700be5457951f69caaae508",
+            "bytes": 5738
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-catalogue/src/observatory-catalogue.source.ts",
+            "change": "added",
+            "sha256": "658c46bcd140fc429cc30ac0ffb73c0b5fc0d5ab42c6f86264f89e767348ccaa",
+            "bytes": 2728
+          }
+        ]
+      },
+      {
+        "plan_id": "37e2ca3360d5c36d44a22ca3bd8fc5800cfc3c28cfc7e8e341d3e344655d89fd",
+        "tool": "generate:list-query",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/execution-model.json",
+            "change": "added",
+            "sha256": "4d9ea5a596df0440f3974579f8009235234e1dbb5e15ff32cadb115006f92952",
+            "bytes": 8429
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/generation-manifest.json",
+            "change": "added",
+            "sha256": "a4706ed6137fe7062edddafa3e39c72c049a6c25777ee08972ea10b150f57fff",
+            "bytes": 2069
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/index.ts",
+            "change": "added",
+            "sha256": "e7a51406d4c895e287585644c3ca7dadaa7e053077ccb6676290413a5e419983",
+            "bytes": 165
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/models.ts",
+            "change": "added",
+            "sha256": "30563be7cc6d4153fbdd79c79919a4a8aea47b50898fa6743780bbdc3c12f0b2",
+            "bytes": 968
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.contract.spec.ts",
+            "change": "added",
+            "sha256": "774a5cd1ae596216975ac62c2c982b0a2896105e6d4c1f53eb8553505a15ac2c",
+            "bytes": 3345
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.decoder.ts",
+            "change": "added",
+            "sha256": "ab647496786befb0e895ae5422c2084b9ce7dc435c47d101606cabcc64f2e117",
+            "bytes": 7579
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.facade.ts",
+            "change": "added",
+            "sha256": "ae18025a5df3f652197cdc685004c57fc3dd81c1c277898db8e218467dba6fd8",
+            "bytes": 4941
+          },
+          {
+            "path": "libs/session-observatory-socle/src/queries/observatory-inspect/src/observatory-inspect.source.ts",
+            "change": "added",
+            "sha256": "096400c3363303b937b660998df141f917f790cd0d239514d05cfc6667543946",
+            "bytes": 3334
+          }
+        ]
+      },
+      {
+        "plan_id": "9339f312f0cb5e6fd474e103451acb78d4b36af14206567a3935c68d19ee01b0",
+        "tool": "compile:page-execution-plan",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/plan/page-execution-plan.json",
+            "change": "added",
+            "sha256": "07f9066f8bb613d58d85a593c58e8cea4c91149da78121a7543090dc7aefe2ba",
+            "bytes": 4069
+          }
+        ]
+      },
+      {
+        "plan_id": "383ad2ba5ebf265bdf8689ea90df3f2bf14f7425c30368468c02ff1b4d6aea47",
+        "tool": "generate:page-composition",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/generation-manifest.json",
+            "change": "added",
+            "sha256": "f65c7b83ec7a04fe387fbce1cd5c32324f3660e2255e234cfed361b11fc66db9",
+            "bytes": 8610
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/index.ts",
+            "change": "replaced",
+            "sha256": "fd1641bab249555b24e213fb72f26f451227d8af182e2b7d63ac9b4fb7e67596",
+            "bytes": 160,
+            "before": {
+              "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+              "bytes": 11
+            }
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.api.ts",
+            "change": "added",
+            "sha256": "cf9924652f0b000d00c68a54fc6396b29557f62e9643607458835c00e6353829",
+            "bytes": 3097
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.contract.spec.ts",
+            "change": "added",
+            "sha256": "8fd1d85c613a81ff921b7ef0e1cae0cfd8088d057ca5ac0dada0747ad78a0bec",
+            "bytes": 11771
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.providers.ts",
+            "change": "added",
+            "sha256": "c2a888cf0d36089e05aa69a21cf808ed0cbb48a180c0dae130e220aa79687c71",
+            "bytes": 490
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_c2e42ac0a73b5db1/composition/src/page-composition.ts",
+            "change": "added",
+            "sha256": "1aeba604c863cf87db97790b941f5867d2ebedd2372a0c17e70522206c0aa395",
+            "bytes": 5178
+          }
+        ]
+      },
+      {
+        "plan_id": "6bb6ed391cdee81593fcb15d0fb8d6bab5c8574610e16667a53ae67ce919fdac",
+        "tool": "compile:page-execution-plan",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/plan/page-execution-plan.json",
+            "change": "added",
+            "sha256": "c6e69d8e0b2f6348e1938f783cf004f856f161e2241e0194e499b0196511ebb0",
+            "bytes": 3416
+          }
+        ]
+      },
+      {
+        "plan_id": "8dbadfd683e4c9e878b840a3acc8e6fcd591c6ad4abaa67e2d83d7bab43275b4",
+        "tool": "generate:page-composition",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/generation-manifest.json",
+            "change": "added",
+            "sha256": "1a3ccecfa96b17e9dff4a48241bd38673da85d9809ddf15bea23b27f32739e13",
+            "bytes": 7094
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/index.ts",
+            "change": "replaced",
+            "sha256": "655cf287d039be4e9675aa8fe8913253cd103a735c5d916ab71f1ef821bf6c8e",
+            "bytes": 160,
+            "before": {
+              "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+              "bytes": 11
+            }
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.api.ts",
+            "change": "added",
+            "sha256": "f45beafb60db612ba44cdf899db6629b35ddb8f080e7423400aa5daeb0c5311a",
+            "bytes": 3097
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.contract.spec.ts",
+            "change": "added",
+            "sha256": "8fef712d9cbdcf0114b66ef1830d57d0ef16e06f031d5b542d4f08a74975088a",
+            "bytes": 11674
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.providers.ts",
+            "change": "added",
+            "sha256": "af09f90ea4026605263ed0aa399893a7bb3ba40d520735586c015a39aa59b1d1",
+            "bytes": 490
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_1211fe2b352feadb/composition/src/page-composition.ts",
+            "change": "added",
+            "sha256": "3857e81a76cb1170ef36efd6d8d3566473a6185ac98d4e4a26f7f78e8574ed67",
+            "bytes": 5188
+          }
+        ]
+      },
+      {
+        "plan_id": "cb455ddad94048582abbdf3d0f66951585d857c80a2293f279b40433da815604",
+        "tool": "compile:page-execution-plan",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/plan/page-execution-plan.json",
+            "change": "added",
+            "sha256": "897ee6b79a97ed323b97595db4efb7e8a8e066fc471f6e503b126e5c3b9d8b53",
+            "bytes": 4463
+          }
+        ]
+      },
+      {
+        "plan_id": "8f918861cf0494c78fc56cb34c16d99e286059cfb858984b491d26b13766a489",
+        "tool": "generate:page-composition",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/generation-manifest.json",
+            "change": "added",
+            "sha256": "e91bc44eb47277fd3677d3aed07e0f647ab1196d7a29c95fe044e7a15feb9799",
+            "bytes": 7113
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/index.ts",
+            "change": "replaced",
+            "sha256": "aee7b70cd8c01b014c4b7ae3b981c33caa7734fc05455b54020b439e7babbe58",
+            "bytes": 162,
+            "before": {
+              "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+              "bytes": 11
+            }
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.api.ts",
+            "change": "added",
+            "sha256": "ee20fc53a48189b3446f4e8938ff1885eb9811656e7cbaf73b48b5c9be0b44c3",
+            "bytes": 3127
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.contract.spec.ts",
+            "change": "added",
+            "sha256": "dbcfe0cc053f7d5910f414cd299059ac3e3f95ec341bbe68cea9a7543265e5d3",
+            "bytes": 11862
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.providers.ts",
+            "change": "added",
+            "sha256": "e778509c5faef48b90ef8600b03825e35cecf6a102e3bcee006f1f9f029f30c5",
+            "bytes": 500
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_22fc70d0f7ccab66/composition/src/page-composition.ts",
+            "change": "added",
+            "sha256": "f07c491f6755dfa40f18b19261ad513e31122b5972ef2e51b67d9d9d9ae35e81",
+            "bytes": 5210
+          }
+        ]
+      },
+      {
+        "plan_id": "4167b4a75cabb269e5306c82fb81f7a4001389c4fac94d9ca2916ba8cd6f9763",
+        "tool": "compile:page-execution-plan",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/plan/page-execution-plan.json",
+            "change": "added",
+            "sha256": "45539cbbc3a62eeb61381484e74f25a1013abf8fbce0885dd6cd215ba8c4a6f5",
+            "bytes": 2862
+          }
+        ]
+      },
+      {
+        "plan_id": "49a4eeb2413733b24862e4c5ce16dffa39479721c1ed2d445ffcd6ad2ca0b37a",
+        "tool": "generate:page-composition",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/generation-manifest.json",
+            "change": "added",
+            "sha256": "27419fec7943f8cffedfc2de526b5cc2ff1267b3f60ac8ebc1b2f462f87ac493",
+            "bytes": 3721
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/index.ts",
+            "change": "replaced",
+            "sha256": "868831f8edc1c3abe28ed3188f5a3698ce420f0f1aeda7fac700c0db12abb023",
+            "bytes": 168,
+            "before": {
+              "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+              "bytes": 11
+            }
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.api.ts",
+            "change": "added",
+            "sha256": "6d8fd902dff3e729cefe37c28c46aceee365b23e39011257aed112435022e118",
+            "bytes": 3256
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.providers.ts",
+            "change": "added",
+            "sha256": "857dc0cb30111cf800eb727e10eb8f1c1c2e0297b17e8db6393d8de5ad8118b0",
+            "bytes": 530
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.queries.spec.ts",
+            "change": "added",
+            "sha256": "7951ceb921b5464d78f8b42031b2294b680472a89d6986c21c65af9207acb4a9",
+            "bytes": 16658
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_145498414439dc94/composition/src/page-composition.ts",
+            "change": "added",
+            "sha256": "4b881249a6db1829b421fd10118bf000bfe4ba1d9aa6f1133ffba2746c893c62",
+            "bytes": 2033
+          }
+        ]
+      },
+      {
+        "plan_id": "b4a1cec961780b61e82abda70a8e3833a61f9eedcd86265f62739aa6a71fde39",
+        "tool": "compile:page-execution-plan",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/plan/page-execution-plan.json",
+            "change": "added",
+            "sha256": "8fa6fc41a0c6721b43140b3cb2f190f33d40b653f9b5e6c0e05015a8647e808e",
+            "bytes": 3552
+          }
+        ]
+      },
+      {
+        "plan_id": "9b5eb8a37a9b351c04737458e06129c9df0b4be1a3fb7cf5ce5f36789c2240dc",
+        "tool": "generate:page-composition",
+        "files": [
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/generation-manifest.json",
+            "change": "added",
+            "sha256": "8a0d58affb732ad332ee27e80dbdfa20895e8b76521189b73ebae4c2dbaa034e",
+            "bytes": 3705
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/index.ts",
+            "change": "replaced",
+            "sha256": "02a9f06e25c440524ca479fa208105aed97380944b173d8156c97fc6fe80700f",
+            "bytes": 163,
+            "before": {
+              "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+              "bytes": 11
+            }
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.api.ts",
+            "change": "added",
+            "sha256": "e35c61ecc6009d7be1f26c03f2f892b60e4e9812343b7f2c89ed5f34c8ce339e",
+            "bytes": 3293
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.providers.ts",
+            "change": "added",
+            "sha256": "163c2564606ad81e6b64631aac40c14e8721c10feb228762f98bd3f64a05275d",
+            "bytes": 506
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.queries.spec.ts",
+            "change": "added",
+            "sha256": "40f57394961efd68ceb1a3eb410f131ee55844268eb17a6f7ef50aad1bd5a69f",
+            "bytes": 16815
+          },
+          {
+            "path": "libs/session-observatory-socle/src/pages/page_bb20e72358232758/composition/src/page-composition.ts",
+            "change": "added",
+            "sha256": "b568cf0bed8169aa822b879beb510b317891062a1b9315b0c408d2dbb4deb18a",
+            "bytes": 3368
+          }
+        ]
+      }
+    ],
+    "seal_sha256": "166fd40f34ebe37ef5ca460558cab2b7d42dd531c4c6fb7548052a0472e43f5d"
+  }
+}

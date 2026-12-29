@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+export PATH="$HOME/.bun/bin:$PATH"
+exec node .atelier/support/scan-history.mjs --pre-push

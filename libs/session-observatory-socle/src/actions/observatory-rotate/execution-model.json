@@ -1,0 +1,425 @@
+{
+  "schema_version": "1.1.0",
+  "kind": "action-request-execution-model",
+  "model_id": "observatory-rotate-feature-action-request-execution",
+  "domain": {
+    "id": "observatory-rotate-feature",
+    "name": "Fixture action",
+    "description": "Synthetic fixture, not a live API."
+  },
+  "backend_contract": {
+    "uri": "descriptions/session-observatory/backend.json",
+    "id": "observatory-api",
+    "version": "1.0.0",
+    "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+  },
+  "actions": [
+    {
+      "id": "observatory-rotate",
+      "description": "Declared fixture operation.",
+      "port": {
+        "input": {
+          "kind": "object",
+          "fields": [
+            {
+              "name": "current_secret",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false,
+              "validations": [
+                {
+                  "kind": "required"
+                }
+              ]
+            },
+            {
+              "name": "next_secret",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false,
+              "validations": [
+                {
+                  "kind": "required"
+                }
+              ]
+            },
+            {
+              "name": "confirmation",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false,
+              "validations": [
+                {
+                  "kind": "required"
+                }
+              ]
+            }
+          ]
+        },
+        "output": {
+          "kind": "result",
+          "model_id": "observatory-rotate-projection"
+        }
+      },
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": ["observatory-bearer"],
+        "permissions": []
+      },
+      "request_policy": {
+        "authentication": {
+          "mode": "host",
+          "schemes": [
+            {
+              "id": "observatory-bearer",
+              "kind": "bearer"
+            }
+          ]
+        },
+        "idempotency": {
+          "mode": "none"
+        }
+      },
+      "transport": {
+        "operation_id": "observatory-rotate",
+        "service_id": "observatory-service",
+        "method": "PATCH",
+        "path": "/credentials",
+        "request_media_type": "application/json",
+        "request_model_id": "observatory-rotate-input",
+        "success_response_status": 200,
+        "response_media_type": "application/json",
+        "response_model_id": "observatory-command-result",
+        "envelope": {
+          "kind": "none"
+        }
+      },
+      "request_model": {
+        "id": "observatory-rotate-input",
+        "unknown_fields": "reject",
+        "fields": [
+          {
+            "name": "current_secret",
+            "source_field": "current_secret",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "next_secret",
+            "source_field": "next_secret",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "confirmation",
+            "source_field": "confirmation",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          }
+        ]
+      },
+      "response_wire_model": {
+        "id": "observatory-command-result",
+        "unknown_fields": "ignore",
+        "fields": [
+          {
+            "name": "error",
+            "type": {
+              "kind": "primitive",
+              "name": "boolean"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "message",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "data",
+            "type": {
+              "kind": "primitive",
+              "name": "null"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "result_model": {
+        "id": "observatory-rotate-projection",
+        "description": "Decoded fixture result.",
+        "fields": [
+          {
+            "name": "error",
+            "source_field": "error",
+            "type": {
+              "kind": "primitive",
+              "name": "boolean"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "message",
+            "source_field": "message",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "data",
+            "source_field": "data",
+            "type": {
+              "kind": "primitive",
+              "name": "null"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "controller": {
+        "initial_state": "idle",
+        "states": [
+          "idle",
+          "submitting",
+          "applying-post-success",
+          "success",
+          "error",
+          "committed-with-local-error"
+        ],
+        "commands": ["submit"],
+        "state_rules": {
+          "submit": "submitting",
+          "remote_failure": "error",
+          "remote_success": "success",
+          "post_success_success": "not-applicable",
+          "post_success_failure": "not-applicable",
+          "retry_post_success": "not-applicable"
+        },
+        "commit_boundary": {
+          "event": "remote-success",
+          "retry_remote_after_commit": "forbidden"
+        },
+        "execution": {
+          "concurrency": "reject-while-pending",
+          "retry": {
+            "mode": "none"
+          },
+          "idempotency": {
+            "mode": "none"
+          },
+          "invalidation": {
+            "mode": "none"
+          },
+          "post_success": {
+            "mode": "none"
+          }
+        }
+      },
+      "failures": {
+        "invalid_input": "invalid-input",
+        "invalid_response": "invalid-response",
+        "backend_declared": {
+          "kind": "none"
+        },
+        "http_responses": [
+          {
+            "status": 400,
+            "body_model_id": "observatory-bad-request",
+            "body_model_kind": "object",
+            "envelope": {
+              "kind": "none"
+            }
+          },
+          {
+            "status": 401,
+            "body_model_id": "observatory-unauthenticated",
+            "body_model_kind": "object",
+            "envelope": {
+              "kind": "none"
+            }
+          },
+          {
+            "status": 422,
+            "body_model_id": "observatory-validation-error",
+            "body_model_kind": "object",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        ],
+        "transport": "typed-bounded",
+        "post_success": {
+          "mode": "none"
+        }
+      },
+      "model_graph": [
+        {
+          "id": "observatory-bad-request",
+          "kind": "object",
+          "fields": [
+            {
+              "name": "error",
+              "type": {
+                "kind": "primitive",
+                "name": "boolean"
+              },
+              "required": true,
+              "nullable": false
+            },
+            {
+              "name": "message",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false
+            },
+            {
+              "name": "statusCode",
+              "type": {
+                "kind": "primitive",
+                "name": "integer"
+              },
+              "required": true,
+              "nullable": false
+            }
+          ]
+        },
+        {
+          "id": "observatory-command-result",
+          "kind": "object",
+          "fields": [
+            {
+              "name": "error",
+              "type": {
+                "kind": "primitive",
+                "name": "boolean"
+              },
+              "required": true,
+              "nullable": false
+            },
+            {
+              "name": "message",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false
+            },
+            {
+              "name": "data",
+              "type": {
+                "kind": "primitive",
+                "name": "null"
+              },
+              "required": true,
+              "nullable": true
+            }
+          ]
+        },
+        {
+          "id": "observatory-field-errors",
+          "kind": "object",
+          "fields": [],
+          "additional_properties": {
+            "kind": "array",
+            "items": {
+              "kind": "primitive",
+              "name": "string"
+            }
+          }
+        },
+        {
+          "id": "observatory-unauthenticated",
+          "kind": "object",
+          "fields": [
+            {
+              "name": "message",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false
+            }
+          ]
+        },
+        {
+          "id": "observatory-validation-error",
+          "kind": "object",
+          "fields": [
+            {
+              "name": "message",
+              "type": {
+                "kind": "primitive",
+                "name": "string"
+              },
+              "required": true,
+              "nullable": false
+            },
+            {
+              "name": "errors",
+              "type": {
+                "kind": "model",
+                "model_id": "observatory-field-errors"
+              },
+              "required": true,
+              "nullable": false
+            }
+          ]
+        }
+      ],
+      "error_presentations": [
+        {
+          "status": 400,
+          "message_pointer": "/message",
+          "status_pointer": "/statusCode",
+          "error_flag_pointer": "/error"
+        },
+        {
+          "status": 401,
+          "message_pointer": "/message"
+        },
+        {
+          "status": 422,
+          "message_pointer": "/message",
+          "fields_pointer": "/errors"
+        }
+      ]
+    }
+  ]
+}

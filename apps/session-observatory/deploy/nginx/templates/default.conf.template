@@ -1,0 +1,72 @@
+# Généré par la coque extérieure (X4-config), possédé et scellé.
+# Rendu au démarrage par l'image officielle (/etc/nginx/templates, filtre
+# NGINX_ENVSUBST_FILTER=^NS_) : seules les variables NS_* de l'opérateur
+# sont substituées. Aucune location ne porte d'add_header (un seul niveau).
+map $http_accept_language $ns_locale {
+    default fr;
+    "~*^fr(?:[-,;]|$)" fr;
+    "~*^en(?:[-,;]|$)" en;
+}
+
+map $uri $ns_vary_language {
+    default "Accept-Language";
+    "~^/(?:fr|en)/" "";
+}
+
+map $uri $ns_cache_control {
+    default "no-cache";
+    "~^/(?:fr|en)/(?:index\.html|sw\.js|manifest\.webmanifest)$" "no-cache";
+    /index.html "no-cache";
+    /sw.js "no-cache";
+    /manifest.webmanifest "no-cache";
+    "~^/api/" "";
+    "~*\.(?:js|css|svg|png|woff2)$" "public, max-age=31536000, immutable";
+}
+
+map $http_x_forwarded_proto $ns_forwarded_proto {
+    default $scheme;
+    https https;
+}
+
+server {
+    listen 8080;
+    root /usr/share/nginx/html;
+    server_tokens off;
+    absolute_redirect off;
+    client_max_body_size 10m;
+    # Garde : sans le script de validation, la variable n'est pas substituée et
+    # nginx refuse une variable inconnue. Les noms de variables nginx ignorent
+    # la casse : la cible du set ne doit jamais être ns_upstreams_validated.
+    set $ns_relay_guard "${NS_UPSTREAMS_VALIDATED}";
+
+    include /etc/nginx/ns/content-security-policy.conf;
+    include /etc/nginx/ns/security-headers.conf;
+    add_header Vary $ns_vary_language always;
+    add_header Cache-Control $ns_cache_control always;
+
+    location ^~ /api/observatory-service/ {
+        proxy_pass ${NS_UPSTREAM_OBSERVATORY_SERVICE};
+        proxy_http_version 1.1;
+        proxy_set_header Connection "";
+        proxy_cookie_path / /api/observatory-service/;
+        proxy_set_header Host $proxy_host;
+        proxy_set_header X-Forwarded-Proto $ns_forwarded_proto;
+        proxy_set_header X-Forwarded-Host $host;
+        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
+        proxy_set_header X-Forwarded-Prefix /api/observatory-service;
+        proxy_read_timeout 60s;
+    }
+
+    location ^~ /api/ {
+        return 404;
+    }
+
+    location = /api {
+        return 404;
+    }
+
+    location ~ ^/(fr|en)$ { return 302 /$1/$is_args$args; }
+    location /fr/ { try_files $uri /fr/index.html; }
+    location /en/ { try_files $uri /en/index.html; }
+    location / { return 302 /$ns_locale$request_uri; }
+}

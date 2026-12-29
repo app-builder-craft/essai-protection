@@ -1,0 +1,121 @@
+{
+  "schema_version": "1.1.0",
+  "session": {
+    "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b",
+    "effects": [
+      {
+        "node_id": "agree",
+        "kind": "acknowledge",
+        "stage_id": "review",
+        "producer": {
+          "page_id": "page_1211fe2b352feadb",
+          "action_id": "agree",
+          "response_status": 200,
+          "result_model_id": "observatory-command-result"
+        },
+        "canonical_fields": [
+          {
+            "name": "error",
+            "source_field": "error"
+          },
+          {
+            "name": "message",
+            "source_field": "message"
+          },
+          {
+            "name": "data",
+            "source_field": "data"
+          }
+        ]
+      }
+    ]
+  },
+  "kind": "page-execution-plan",
+  "plan_id": "plan_09803da53c2ffa54",
+  "source": {
+    "page_contract": {
+      "uri": "apps/session-observatory/.atelier/pages/page_1211fe2b352feadb.json",
+      "sha256": "e2343600af7c35ef8c1f7c20140296fc2bbccd994848003d20039dd932c5fda3",
+      "design_id": "observatory",
+      "design_version": "1.0.0",
+      "page_id": "page_1211fe2b352feadb"
+    }
+  },
+  "page": {
+    "id": "page_1211fe2b352feadb",
+    "access": {
+      "mode": "authenticated",
+      "permissions": []
+    },
+    "state_mode": "independent-nodes"
+  },
+  "required_capabilities": [
+    "action.body.none@1",
+    "action.concurrency.reject-while-pending@1",
+    "action.declared-errors@1",
+    "action.idempotency.none@1",
+    "action.invalidation.none@1",
+    "action.post-success.none@1",
+    "action.retry.none@1",
+    "action.typed-result@1",
+    "composition.independent-node-state@1",
+    "composition.producer-node-binding@1",
+    "host.authentication.bearer@1",
+    "session.decoded-producer@1",
+    "session.epoch@1",
+    "session.tab@1"
+  ],
+  "query_nodes": [],
+  "command_nodes": [
+    {
+      "id": "agree",
+      "primitive_ref": {
+        "uri": "libs/session-observatory-socle/src/actions/observatory-agree/execution-model.json",
+        "sha256": "4cbdef64fa117a69857bec4c12d69060674c8ef1a3afe707c82a5869f49eea38",
+        "kind": "action-request-execution-model",
+        "schema_version": "1.1.0",
+        "model_id": "observatory-agree-feature-action-request-execution",
+        "operation_id": "observatory-agree"
+      },
+      "operation_ref": {
+        "contract_id": "observatory-api",
+        "operation_id": "observatory-agree"
+      },
+      "scope": "page",
+      "trigger": "user",
+      "input_bindings": [],
+      "state": {
+        "initial": "idle",
+        "values": [
+          "idle",
+          "submitting",
+          "applying-post-success",
+          "success",
+          "error",
+          "committed-with-local-error"
+        ]
+      },
+      "presentation": {
+        "available_in_state_ids": ["ready"],
+        "success_state_id": "submitted",
+        "error_state_id": "failed"
+      },
+      "authorization": {
+        "mode": "none"
+      },
+      "invalidates": [],
+      "capabilities": [
+        "action.body.none@1",
+        "action.concurrency.reject-while-pending@1",
+        "action.declared-errors@1",
+        "action.idempotency.none@1",
+        "action.invalidation.none@1",
+        "action.post-success.none@1",
+        "action.retry.none@1",
+        "action.typed-result@1",
+        "host.authentication.bearer@1"
+      ]
+    }
+  ],
+  "output_bindings": []
+}

@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.1.0",
+  "generator": {
+    "name": "atelier-generator-platform",
+    "version": "1.2.0"
+  },
+  "input": {
+    "model_id": "observatory-catalogue-feature-list-query-execution",
+    "sha256": "0799234b70f46ab786cbbcd4b0abda4225cf876356eed90e66fda09db301687a"
+  },
+  "plan": {
+    "plan_id": "observatory-catalogue-feature-list-query-execution:artifacts",
+    "sha256": "8fcd5972de4fc3cc447bb54f61aba4faad5ebe6f277ff016aaaa8943767d2d90"
+  },
+  "target": {
+    "profile_id": "angular-nx",
+    "profile_version": "1.0.0",
+    "profile_sha256": "59c4a50ab91ac1eaee73c11833dfb1a0eba11082542e5b1ef7371cdb17d3c2e6"
+  },
+  "files": [
+    {
+      "path": "src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 171,
+      "sha256": "e017bf93127df5f834bd06bf71641540108b55289d3a850d8c1f7bd2012d0ce7"
+    },
+    {
+      "path": "src/models.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 515,
+      "sha256": "97e056ea9e1856e5c1ace135f67dcf539d3e47f1698f63f340d840213744c3ff"
+    },
+    {
+      "path": "src/observatory-catalogue.decoder.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3296,
+      "sha256": "fd8b2ccbe78addad4bbfd1f6ae35fe0710a0a227cccd7d7fa4e3871df9de289d"
+    },
+    {
+      "path": "src/observatory-catalogue.facade.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 5738,
+      "sha256": "c43a43f87411b4db9fa329929ee97f445cd39d725700be5457951f69caaae508"
+    },
+    {
+      "path": "src/observatory-catalogue.source.ts",
+      "artifact_id": "integration-client",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 2728,
+      "sha256": "658c46bcd140fc429cc30ac0ffb73c0b5fc0d5ab42c6f86264f89e767348ccaa"
+    }
+  ],
+  "tree_sha256": "456ed765dfab35eab74e3c027a384ea8fac6ed263157e513227777f1f5607917"
+}

@@ -1,0 +1,23 @@
+{
+  "contrat": "observatory-api",
+  "operation": "observatory-catalogue",
+  "decodeur": "observatory-catalogue",
+  "statut": 200,
+  "corps": {
+    "error": false,
+    "message": "OK",
+    "data": {
+      "items": [
+        {
+          "id": "x",
+          "label": false
+        }
+      ],
+      "current_page": 1,
+      "last_page": 1,
+      "per_page": 1,
+      "total": 1
+    }
+  },
+  "rejet": "$.data.items[0].label"
+}

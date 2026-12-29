@@ -1,0 +1,165 @@
+{
+  "schema_version": "1.1.0",
+  "session": {
+    "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b",
+    "effects": [
+      {
+        "node_id": "rotate",
+        "kind": "clear-and-reconnect",
+        "stage_id": "renew",
+        "producer": {
+          "page_id": "page_22fc70d0f7ccab66",
+          "action_id": "rotate",
+          "response_status": 200,
+          "result_model_id": "observatory-command-result"
+        },
+        "canonical_fields": [
+          {
+            "name": "error",
+            "source_field": "error"
+          },
+          {
+            "name": "message",
+            "source_field": "message"
+          },
+          {
+            "name": "data",
+            "source_field": "data"
+          }
+        ]
+      }
+    ]
+  },
+  "kind": "page-execution-plan",
+  "plan_id": "plan_286ffe1a712dc1ca",
+  "source": {
+    "page_contract": {
+      "uri": "apps/session-observatory/.atelier/pages/page_22fc70d0f7ccab66.json",
+      "sha256": "5536622ab4fede89e9c0f86677e14af666cf42a864d41abbc94f8ca2b40a8181",
+      "design_id": "observatory",
+      "design_version": "1.0.0",
+      "page_id": "page_22fc70d0f7ccab66"
+    }
+  },
+  "page": {
+    "id": "page_22fc70d0f7ccab66",
+    "access": {
+      "mode": "authenticated",
+      "permissions": []
+    },
+    "state_mode": "independent-nodes"
+  },
+  "required_capabilities": [
+    "action.concurrency.reject-while-pending@1",
+    "action.declared-errors@1",
+    "action.idempotency.none@1",
+    "action.invalidation.none@1",
+    "action.post-success.none@1",
+    "action.retry.none@1",
+    "action.typed-result@1",
+    "composition.independent-node-state@1",
+    "composition.producer-node-binding@1",
+    "host.authentication.bearer@1",
+    "session.decoded-producer@1",
+    "session.epoch@1",
+    "session.tab@1"
+  ],
+  "query_nodes": [],
+  "command_nodes": [
+    {
+      "id": "rotate",
+      "primitive_ref": {
+        "uri": "libs/session-observatory-socle/src/actions/observatory-rotate/execution-model.json",
+        "sha256": "8bfc6c970335b3c290339e05c27388946efc9cb38e80e9ad9352f047265432da",
+        "kind": "action-request-execution-model",
+        "schema_version": "1.1.0",
+        "model_id": "observatory-rotate-feature-action-request-execution",
+        "operation_id": "observatory-rotate"
+      },
+      "operation_ref": {
+        "contract_id": "observatory-api",
+        "operation_id": "observatory-rotate"
+      },
+      "scope": "page",
+      "trigger": "user",
+      "input_bindings": [
+        {
+          "input_field": "current_secret",
+          "source": {
+            "kind": "control",
+            "ref": "current_secret"
+          },
+          "target": {
+            "kind": "body-field",
+            "name": "current_secret"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          }
+        },
+        {
+          "input_field": "next_secret",
+          "source": {
+            "kind": "control",
+            "ref": "next_secret"
+          },
+          "target": {
+            "kind": "body-field",
+            "name": "next_secret"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          }
+        },
+        {
+          "input_field": "confirmation",
+          "source": {
+            "kind": "control",
+            "ref": "confirmation"
+          },
+          "target": {
+            "kind": "body-field",
+            "name": "confirmation"
+          },
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          }
+        }
+      ],
+      "state": {
+        "initial": "idle",
+        "values": [
+          "idle",
+          "submitting",
+          "applying-post-success",
+          "success",
+          "error",
+          "committed-with-local-error"
+        ]
+      },
+      "presentation": {
+        "available_in_state_ids": ["ready"],
+        "success_state_id": "submitted",
+        "error_state_id": "failed"
+      },
+      "authorization": {
+        "mode": "none"
+      },
+      "invalidates": [],
+      "capabilities": [
+        "action.concurrency.reject-while-pending@1",
+        "action.declared-errors@1",
+        "action.idempotency.none@1",
+        "action.invalidation.none@1",
+        "action.post-success.none@1",
+        "action.retry.none@1",
+        "action.typed-result@1",
+        "host.authentication.bearer@1"
+      ]
+    }
+  ],
+  "output_bindings": []
+}

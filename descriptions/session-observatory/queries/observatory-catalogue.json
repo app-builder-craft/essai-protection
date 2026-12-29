@@ -1,0 +1,76 @@
+{
+  "schema_version": "2.0.0",
+  "kind": "list-query",
+  "feature": {
+    "id": "observatory-catalogue-feature",
+    "name": "Fixture catalogue",
+    "description": "Synthetic fixture."
+  },
+  "backend_contract": {
+    "uri": "descriptions/session-observatory/backend.json",
+    "id": "observatory-api",
+    "version": "1.0.0",
+    "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+  },
+  "operations": [
+    {
+      "id": "observatory-catalogue",
+      "operation_ref": {
+        "operation_id": "observatory-catalogue"
+      },
+      "success_response_status": 200,
+      "read_model": {
+        "id": "observatory-item-projection",
+        "description": "Fixture row.",
+        "fields": [
+          {
+            "name": "id",
+            "source_field": "id"
+          },
+          {
+            "name": "label",
+            "source_field": "label"
+          }
+        ]
+      },
+      "execution": {
+        "cache": {
+          "mode": "bypass"
+        },
+        "concurrency": "latest-wins",
+        "cancellation": {
+          "on_superseded": true,
+          "on_destroy": true
+        },
+        "retry": {
+          "mode": "none"
+        },
+        "stale_data": {
+          "on_reload": "preserve",
+          "on_error": "clear"
+        }
+      },
+      "input": {
+        "fields": [
+          {
+            "name": "page",
+            "parameter_ref": {
+              "name": "page",
+              "in": "query"
+            }
+          }
+        ]
+      },
+      "result": {
+        "kind": "page",
+        "items_field": "items",
+        "page_fields": {
+          "currentPage": "current_page",
+          "lastPage": "last_page",
+          "pageSize": "per_page",
+          "totalItems": "total"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+node_modules/
+dist/
+coverage/
+.nx/
+.angular/
+tmp/
+.env
+.env.*
+*.har
+apps/.*-candidate-*/
+apps/.*-previous-*/
+apps/.*.generation-lock*/
+libs/.*-candidate-*/
+libs/.*-previous-*/
+libs/.*.generation-lock*/

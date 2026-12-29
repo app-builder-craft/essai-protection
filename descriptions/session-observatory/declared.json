@@ -1,0 +1,863 @@
+{
+  "contract": {
+    "id": "observatory-api",
+    "title": "Fixture observatory",
+    "version": "1.0.0",
+    "status": "planned",
+    "description": "Synthetic declared fixture; never a network proof."
+  },
+  "services": [
+    {
+      "id": "observatory-service",
+      "description": "Fixture endpoint.",
+      "base_urls": [
+        {
+          "environment": "test",
+          "url": "https://observatory.example/api/"
+        }
+      ]
+    }
+  ],
+  "security_schemes": [
+    {
+      "id": "observatory-bearer",
+      "kind": "bearer",
+      "description": "Declared fixture bearer."
+    }
+  ],
+  "models": [
+    {
+      "id": "observatory-enter-input",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "identity",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "passphrase",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-token",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "value",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-privacy",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "accepted_at",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "id": "observatory-leaf",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "caption",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "href",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "active",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-group",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "caption",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "href",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true
+        },
+        {
+          "name": "entries",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-leaf"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "statut",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-subject",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "name",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "toString",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "is_admin",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "consent",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-privacy"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "must_rotate",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "sections",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-group"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "paths",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "primitive",
+              "name": "string"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "grants",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "primitive",
+              "name": "string"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "note",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "id": "observatory-session-result",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "credential",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-token"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": false
+        },
+        {
+          "name": "member",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-subject"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": false
+        },
+        {
+          "name": "challenge",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-rotate-input",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "current_secret",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "next_secret",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "confirmation",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-command-result",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "error",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "data",
+          "type": {
+            "kind": "primitive",
+            "name": "null"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true
+        }
+      ]
+    },
+    {
+      "id": "observatory-bad-request",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "error",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "statusCode",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-unauthenticated",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-field-errors",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [],
+      "additional_properties": {
+        "kind": "array",
+        "items": {
+          "kind": "primitive",
+          "name": "string"
+        }
+      }
+    },
+    {
+      "id": "observatory-validation-error",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "errors",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-field-errors"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-item",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "id",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "label",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    },
+    {
+      "id": "observatory-items",
+      "kind": "array",
+      "description": "Declared fixture collection.",
+      "items": {
+        "kind": "model",
+        "model_id": "observatory-item"
+      }
+    },
+    {
+      "id": "observatory-items-page",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "items",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-item"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "current_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "last_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "per_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        },
+        {
+          "name": "total",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "observatory-enter",
+      "service_id": "observatory-service",
+      "method": "POST",
+      "path": "/access",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "public",
+        "security_scheme_ids": [],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [],
+        "body": {
+          "model_id": "observatory-enter-input",
+          "required": true,
+          "media_types": [
+            "application/json"
+          ]
+        }
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-session-result",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "payload"
+            }
+          }
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "observatory-agree",
+      "service_id": "observatory-service",
+      "method": "POST",
+      "path": "/consents",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": []
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-command-result",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "observatory-rotate",
+      "service_id": "observatory-service",
+      "method": "PATCH",
+      "path": "/credentials",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [],
+        "body": {
+          "model_id": "observatory-rotate-input",
+          "required": true,
+          "media_types": [
+            "application/json"
+          ]
+        }
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-command-result",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "observatory-catalogue",
+      "service_id": "observatory-service",
+      "method": "GET",
+      "path": "/items",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "One-based page, optional; page 1 when absent.",
+            "required": false,
+            "type": {
+              "kind": "primitive",
+              "name": "integer"
+            },
+            "constraints": {
+              "minimum": 1
+            }
+          }
+        ]
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-items-page",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "data"
+            }
+          }
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

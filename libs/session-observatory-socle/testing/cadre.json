@@ -1,0 +1,108 @@
+{
+  "session": {
+    "storage": "tab",
+    "producer": {
+      "page_id": "page_c2e42ac0a73b5db1",
+      "action_id": "enter",
+      "response_status": 200,
+      "result_model_id": "observatory-session-result"
+    },
+    "projection": {
+      "token_pointer": "/credential/value",
+      "subject_pointer": "/member",
+      "menu_pointer": "/member/sections",
+      "allowed_paths_pointer": "/member/paths",
+      "permissions_pointer": "/member/grants"
+    },
+    "stages": [
+      {
+        "id": "review",
+        "page_id": "page_1211fe2b352feadb",
+        "predicate": {
+          "pointer": "/member/consent/accepted_at",
+          "operator": "is-null"
+        },
+        "completion": {
+          "producer": {
+            "page_id": "page_1211fe2b352feadb",
+            "action_id": "agree",
+            "response_status": 200,
+            "result_model_id": "observatory-command-result"
+          },
+          "effect": "acknowledge",
+          "result_condition": { "pointer": "/error", "equals": false }
+        }
+      },
+      {
+        "id": "renew",
+        "page_id": "page_22fc70d0f7ccab66",
+        "predicate": {
+          "pointer": "/member/must_rotate",
+          "operator": "is-true"
+        },
+        "completion": {
+          "producer": {
+            "page_id": "page_22fc70d0f7ccab66",
+            "action_id": "rotate",
+            "response_status": 200,
+            "result_model_id": "observatory-command-result"
+          },
+          "effect": "clear-and-reconnect",
+          "result_condition": { "pointer": "/error", "equals": false }
+        }
+      }
+    ],
+    "landing_page_id": "page_db82390051ad327d",
+    "reconnect_page_id": "page_c2e42ac0a73b5db1",
+    "logout_label": "Se déconnecter",
+    "menu": {
+      "label_pointer": "/caption",
+      "path_pointer": "/href",
+      "children_pointer": "/entries"
+    },
+    "protected_operations": [
+      {
+        "contract_id": "observatory-api",
+        "service_id": "observatory-service",
+        "operation_id": "observatory-agree",
+        "method": "POST",
+        "path": "/consents",
+        "security_scheme_id": "observatory-bearer"
+      },
+      {
+        "contract_id": "observatory-api",
+        "service_id": "observatory-service",
+        "operation_id": "observatory-rotate",
+        "method": "PATCH",
+        "path": "/credentials",
+        "security_scheme_id": "observatory-bearer"
+      },
+      {
+        "contract_id": "observatory-api",
+        "service_id": "observatory-service",
+        "operation_id": "observatory-catalogue",
+        "method": "GET",
+        "path": "/items",
+        "security_scheme_id": "observatory-bearer"
+      },
+      {
+        "contract_id": "observatory-api",
+        "service_id": "observatory-service",
+        "operation_id": "observatory-inspect",
+        "method": "GET",
+        "path": "/instruments/{instrument_id}",
+        "security_scheme_id": "observatory-bearer"
+      },
+      {
+        "contract_id": "observatory-api",
+        "service_id": "observatory-service",
+        "operation_id": "observatory-change",
+        "method": "POST",
+        "path": "/changes",
+        "security_scheme_id": "observatory-bearer"
+      }
+    ]
+  },
+  "links": [],
+  "header": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; worker-src 'self'; manifest-src 'self'; frame-src 'none'; object-src 'none'; form-action 'none'; base-uri 'self'; require-trusted-types-for 'script'; trusted-types angular angular#bundler socle-sw; frame-ancestors 'none'"
+}

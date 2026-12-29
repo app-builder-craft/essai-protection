@@ -1,0 +1,1055 @@
+{
+  "schema_version": "1.0.0",
+  "kind": "message-catalog",
+  "source_locale": "fr",
+  "target_locales": [
+    "en"
+  ],
+  "messages": {
+    "socle.document.title": {
+      "description": "Titre du document",
+      "source": "Fixture observatory",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Observatory",
+          "based_on": "Fixture observatory"
+        }
+      }
+    },
+    "socle.access.denied.title": {
+      "description": "Titre du refus d’accès",
+      "source": "Accès refusé",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Access denied",
+          "based_on": "Accès refusé"
+        }
+      }
+    },
+    "socle.access.denied.body": {
+      "description": "Corps du refus d’accès",
+      "source": "Vous ne disposez pas des droits nécessaires pour consulter cette page.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "You do not have permission to view this page.",
+          "based_on": "Vous ne disposez pas des droits nécessaires pour consulter cette page."
+        }
+      }
+    },
+    "socle.error.read": {
+      "description": "Erreur de lecture",
+      "source": "La lecture ne peut pas être effectuée.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "The request could not be read.",
+          "based_on": "La lecture ne peut pas être effectuée."
+        }
+      }
+    },
+    "socle.error.session": {
+      "description": "Erreur de session",
+      "source": "La session ne peut pas être utilisée.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "This session could not be used.",
+          "based_on": "La session ne peut pas être utilisée."
+        }
+      }
+    },
+    "socle.error.establish": {
+      "description": "Échec de l’établissement de la session",
+      "source": "La session ne peut pas être établie.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "The session could not be established.",
+          "based_on": "La session ne peut pas être établie."
+        }
+      }
+    },
+    "socle.error.pending": {
+      "description": "Commande déjà en cours",
+      "source": "Une requête est déjà en cours.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Une requête est déjà en cours.",
+          "based_on": "Une requête est déjà en cours."
+        }
+      }
+    },
+    "socle.error.request": {
+      "description": "Erreur de commande",
+      "source": "La requête ne peut pas être traitée.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "La requête ne peut pas être traitée.",
+          "based_on": "La requête ne peut pas être traitée."
+        }
+      }
+    },
+    "socle.noscript": {
+      "description": "Avertissement JavaScript indisponible",
+      "source": "JavaScript est nécessaire pour utiliser cette application.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "JavaScript is required to use this application.",
+          "based_on": "JavaScript est nécessaire pour utiliser cette application."
+        }
+      }
+    },
+    "socle.page.pending": {
+      "description": "État de réalisation",
+      "source": "Cette page doit être réalisée depuis son contrat validé.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "This page must be built from its approved contract.",
+          "based_on": "Cette page doit être réalisée depuis son contrat validé."
+        }
+      }
+    },
+    "socle.page.failed": {
+      "description": "Page non chargée",
+      "source": "La page n’a pas pu être chargée.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "The page could not be loaded.",
+          "based_on": "La page n’a pas pu être chargée."
+        }
+      }
+    },
+    "socle.page.retry": {
+      "description": "Bouton de rechargement",
+      "source": "Réessayer",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Try again",
+          "based_on": "Réessayer"
+        }
+      }
+    },
+    "socle.language.label": {
+      "description": "Choix de la langue",
+      "source": "Langue",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Language",
+          "based_on": "Langue"
+        }
+      }
+    },
+    "socle.color-scheme.label": {
+      "description": "Choix du schéma",
+      "source": "Couleurs",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Colors",
+          "based_on": "Couleurs"
+        }
+      }
+    },
+    "socle.color-scheme.system": {
+      "description": "Schéma du système",
+      "source": "Automatique",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Automatic",
+          "based_on": "Automatique"
+        }
+      }
+    },
+    "socle.color-scheme.light": {
+      "description": "Schéma clair",
+      "source": "Clair",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Light",
+          "based_on": "Clair"
+        }
+      }
+    },
+    "socle.color-scheme.dark": {
+      "description": "Schéma sombre",
+      "source": "Sombre",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Dark",
+          "based_on": "Sombre"
+        }
+      }
+    },
+    "socle.display.label": {
+      "description": "Bouton des réglages",
+      "source": "Affichage",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Display",
+          "based_on": "Affichage"
+        }
+      }
+    },
+    "socle.spacing.label": {
+      "description": "Choix de l’espacement",
+      "source": "Espacement",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Spacing",
+          "based_on": "Espacement"
+        }
+      }
+    },
+    "socle.spacing.comfortable": {
+      "description": "Espacement courant",
+      "source": "Confortable",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Comfortable",
+          "based_on": "Confortable"
+        }
+      }
+    },
+    "socle.spacing.compact": {
+      "description": "Espacement réduit",
+      "source": "Compact",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Compact",
+          "based_on": "Compact"
+        }
+      }
+    },
+    "socle.navigation.skip": {
+      "description": "Lien d’évitement",
+      "source": "Aller au contenu",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Skip to content",
+          "based_on": "Aller au contenu"
+        }
+      }
+    },
+    "socle.navigation.open": {
+      "description": "Bouton du menu de navigation",
+      "source": "Navigation",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Navigation",
+          "based_on": "Navigation"
+        }
+      }
+    },
+    "socle.navigation.label": {
+      "description": "Nom de la navigation",
+      "source": "Navigation principale",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Main navigation",
+          "based_on": "Navigation principale"
+        }
+      }
+    },
+    "socle.boot.failed": {
+      "description": "Erreur de démarrage",
+      "source": "L’application n’a pas pu démarrer.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "The application could not start.",
+          "based_on": "L’application n’a pas pu démarrer."
+        }
+      }
+    },
+    "socle.session.expired": {
+      "description": "Retour à la connexion après une session expirée",
+      "source": "Votre session a expiré. Reconnectez-vous.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Votre session a expiré. Reconnectez-vous.",
+          "based_on": "Votre session a expiré. Reconnectez-vous."
+        }
+      }
+    },
+    "socle.session.unconfirmed": {
+      "description": "Déconnexion que le service n’a pas confirmée",
+      "source": "Votre session est fermée ici, mais le service n’a pas confirmé la déconnexion.",
+      "origin": "socle",
+      "translations": {
+        "en": {
+          "message": "Votre session est fermée ici, mais le service n’a pas confirmé la déconnexion.",
+          "based_on": "Votre session est fermée ici, mais le service n’a pas confirmé la déconnexion."
+        }
+      }
+    },
+    "app.title": {
+      "description": "Nom visible du produit",
+      "source": "Fixture observatory",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Observatory",
+          "based_on": "Fixture observatory"
+        }
+      }
+    },
+    "app.logout": {
+      "description": "Bouton de déconnexion",
+      "source": "Se déconnecter",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Sign out",
+          "based_on": "Se déconnecter"
+        }
+      }
+    },
+    "page_c2e42ac0a73b5db1.title": {
+      "description": "Titre de page",
+      "source": "observatory enter",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory enter",
+          "based_on": "observatory enter"
+        }
+      }
+    },
+    "page_c2e42ac0a73b5db1.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory enter",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory enter",
+          "based_on": "observatory enter"
+        }
+      }
+    },
+    "page_1211fe2b352feadb.title": {
+      "description": "Titre de page",
+      "source": "observatory agree",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory agree",
+          "based_on": "observatory agree"
+        }
+      }
+    },
+    "page_1211fe2b352feadb.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory agree",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory agree",
+          "based_on": "observatory agree"
+        }
+      }
+    },
+    "page_22fc70d0f7ccab66.title": {
+      "description": "Titre de page",
+      "source": "observatory rotate",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory rotate",
+          "based_on": "observatory rotate"
+        }
+      }
+    },
+    "page_22fc70d0f7ccab66.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory rotate",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory rotate",
+          "based_on": "observatory rotate"
+        }
+      }
+    },
+    "page_db82390051ad327d.title": {
+      "description": "Titre de page",
+      "source": "observatory dashboard",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory dashboard",
+          "based_on": "observatory dashboard"
+        }
+      }
+    },
+    "page_db82390051ad327d.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory dashboard",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory dashboard",
+          "based_on": "observatory dashboard"
+        }
+      }
+    },
+    "page_145498414439dc94.title": {
+      "description": "Titre de page",
+      "source": "observatory catalogue",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory catalogue",
+          "based_on": "observatory catalogue"
+        }
+      }
+    },
+    "page_145498414439dc94.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory catalogue",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory catalogue",
+          "based_on": "observatory catalogue"
+        }
+      }
+    },
+    "page_145498414439dc94.absent.catalogue-rows": {
+      "description": "Texte sans données",
+      "source": "Sans nom",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Sans nom",
+          "based_on": "Sans nom"
+        }
+      }
+    },
+    "page_15a5663879d7332a.title": {
+      "description": "Titre de page",
+      "source": "observatory restricted",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory restricted",
+          "based_on": "observatory restricted"
+        }
+      }
+    },
+    "page_15a5663879d7332a.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory restricted",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory restricted",
+          "based_on": "observatory restricted"
+        }
+      }
+    },
+    "page_bb20e72358232758.title": {
+      "description": "Titre de page",
+      "source": "observatory detail",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory detail",
+          "based_on": "observatory detail"
+        }
+      }
+    },
+    "page_bb20e72358232758.route-title": {
+      "description": "Titre de la route",
+      "source": "observatory detail",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "observatory detail",
+          "based_on": "observatory detail"
+        }
+      }
+    },
+    "page_bb20e72358232758.absent.record-fields": {
+      "description": "Texte sans données",
+      "source": "Non renseigné",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Non renseigné",
+          "based_on": "Non renseigné"
+        }
+      }
+    },
+    "page_766056fafb4b4664.title": {
+      "description": "Titre de page",
+      "source": "Information information",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information information",
+          "based_on": "Information information"
+        }
+      }
+    },
+    "page_766056fafb4b4664.route-title": {
+      "description": "Titre de la route",
+      "source": "Information information",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information information",
+          "based_on": "Information information"
+        }
+      }
+    },
+    "page_5c00569274d183f4.title": {
+      "description": "Titre de page",
+      "source": "Questions fréquentes",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Questions fréquentes",
+          "based_on": "Questions fréquentes"
+        }
+      }
+    },
+    "page_5c00569274d183f4.route-title": {
+      "description": "Titre de la route",
+      "source": "Questions fréquentes",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Questions fréquentes",
+          "based_on": "Questions fréquentes"
+        }
+      }
+    },
+    "page_f0839e259af84d47.title": {
+      "description": "Titre de page",
+      "source": "Information notice-1",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-1",
+          "based_on": "Information notice-1"
+        }
+      }
+    },
+    "page_f0839e259af84d47.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-1",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-1",
+          "based_on": "Information notice-1"
+        }
+      }
+    },
+    "page_15ae385da63550fb.title": {
+      "description": "Titre de page",
+      "source": "Information notice-2",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-2",
+          "based_on": "Information notice-2"
+        }
+      }
+    },
+    "page_15ae385da63550fb.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-2",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-2",
+          "based_on": "Information notice-2"
+        }
+      }
+    },
+    "page_9065dcd141175501.title": {
+      "description": "Titre de page",
+      "source": "Information notice-3",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-3",
+          "based_on": "Information notice-3"
+        }
+      }
+    },
+    "page_9065dcd141175501.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-3",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-3",
+          "based_on": "Information notice-3"
+        }
+      }
+    },
+    "page_468dc5870ea0942b.title": {
+      "description": "Titre de page",
+      "source": "Information notice-4",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-4",
+          "based_on": "Information notice-4"
+        }
+      }
+    },
+    "page_468dc5870ea0942b.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-4",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-4",
+          "based_on": "Information notice-4"
+        }
+      }
+    },
+    "page_c8ebd89319ba1abd.title": {
+      "description": "Titre de page",
+      "source": "Information notice-5",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-5",
+          "based_on": "Information notice-5"
+        }
+      }
+    },
+    "page_c8ebd89319ba1abd.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-5",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-5",
+          "based_on": "Information notice-5"
+        }
+      }
+    },
+    "page_646488491b2eb8ca.title": {
+      "description": "Titre de page",
+      "source": "Information notice-6",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-6",
+          "based_on": "Information notice-6"
+        }
+      }
+    },
+    "page_646488491b2eb8ca.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-6",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-6",
+          "based_on": "Information notice-6"
+        }
+      }
+    },
+    "page_e44e80b80ba66bfe.title": {
+      "description": "Titre de page",
+      "source": "Information notice-7",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-7",
+          "based_on": "Information notice-7"
+        }
+      }
+    },
+    "page_e44e80b80ba66bfe.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-7",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-7",
+          "based_on": "Information notice-7"
+        }
+      }
+    },
+    "page_0ffd67250f4a1ead.title": {
+      "description": "Titre de page",
+      "source": "Information notice-8",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-8",
+          "based_on": "Information notice-8"
+        }
+      }
+    },
+    "page_0ffd67250f4a1ead.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-8",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-8",
+          "based_on": "Information notice-8"
+        }
+      }
+    },
+    "page_efcb70d26f758f94.title": {
+      "description": "Titre de page",
+      "source": "Information notice-9",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-9",
+          "based_on": "Information notice-9"
+        }
+      }
+    },
+    "page_efcb70d26f758f94.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-9",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-9",
+          "based_on": "Information notice-9"
+        }
+      }
+    },
+    "page_e69d36aace3fb186.title": {
+      "description": "Titre de page",
+      "source": "Information notice-10",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-10",
+          "based_on": "Information notice-10"
+        }
+      }
+    },
+    "page_e69d36aace3fb186.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-10",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-10",
+          "based_on": "Information notice-10"
+        }
+      }
+    },
+    "page_f1ddae4cb8754333.title": {
+      "description": "Titre de page",
+      "source": "Information notice-11",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-11",
+          "based_on": "Information notice-11"
+        }
+      }
+    },
+    "page_f1ddae4cb8754333.route-title": {
+      "description": "Titre de la route",
+      "source": "Information notice-11",
+      "origin": "conception",
+      "translations": {
+        "en": {
+          "message": "Information notice-11",
+          "based_on": "Information notice-11"
+        }
+      }
+    },
+    "reference.enter.title": {
+      "source": "Connexion de référence",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Reference sign-in",
+          "based_on": "Connexion de référence"
+        }
+      }
+    },
+    "reference.agree.title": {
+      "source": "Étape à accepter",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Acceptance step",
+          "based_on": "Étape à accepter"
+        }
+      }
+    },
+    "reference.rotate.title": {
+      "source": "Étape à renouveler",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Renewal step",
+          "based_on": "Étape à renouveler"
+        }
+      }
+    },
+    "reference.dashboard.title": {
+      "source": "Accueil de référence",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Reference home",
+          "based_on": "Accueil de référence"
+        }
+      }
+    },
+    "reference.catalogue.title": {
+      "source": "Catalogue de référence",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Reference catalogue",
+          "based_on": "Catalogue de référence"
+        }
+      }
+    },
+    "reference.restricted.title": {
+      "source": "Page réservée de référence",
+      "description": "Titre de la page de référence",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Reference restricted page",
+          "based_on": "Page réservée de référence"
+        }
+      }
+    },
+    "reference.enter.un": {
+      "source": "Utilisateur un",
+      "description": "Bouton de connexion du banc",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Test user un",
+          "based_on": "Utilisateur un"
+        }
+      }
+    },
+    "reference.enter.deux": {
+      "source": "Utilisateur deux",
+      "description": "Bouton de connexion du banc",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Test user deux",
+          "based_on": "Utilisateur deux"
+        }
+      }
+    },
+    "reference.enter.etape": {
+      "source": "Utilisateur étape",
+      "description": "Bouton de connexion du banc",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Test user etape",
+          "based_on": "Utilisateur étape"
+        }
+      }
+    },
+    "reference.agree.validate": {
+      "source": "Valider l’étape",
+      "description": "Action de validation",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Confirm step",
+          "based_on": "Valider l’étape"
+        }
+      }
+    },
+    "reference.rotate.validate": {
+      "source": "Valider l’étape",
+      "description": "Action de validation",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Confirm step",
+          "based_on": "Valider l’étape"
+        }
+      }
+    },
+    "reference.enter.field.identity": {
+      "source": "identity",
+      "description": "Champ de la connexion",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Field identity",
+          "based_on": "identity"
+        }
+      }
+    },
+    "reference.enter.field.passphrase": {
+      "source": "passphrase",
+      "description": "Champ de la connexion",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Field passphrase",
+          "based_on": "passphrase"
+        }
+      }
+    },
+    "reference.enter.submit": {
+      "source": "Submit report",
+      "description": "Envoi de la connexion",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Send",
+          "based_on": "Submit report"
+        }
+      }
+    },
+    "reference.enter.failure": {
+      "source": "Connexion refusée.",
+      "description": "Alerte de connexion",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Sign-in denied.",
+          "based_on": "Connexion refusée."
+        }
+      }
+    },
+    "reference.stage.failure": {
+      "source": "Étape refusée.",
+      "description": "Alerte de validation",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Step denied.",
+          "based_on": "Étape refusée."
+        }
+      }
+    },
+    "pages.fixture.wait": {
+      "source": "Chargement du catalogue",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Loading catalogue",
+          "based_on": "Chargement du catalogue"
+        }
+      }
+    },
+    "pages.fixture.empty": {
+      "source": "Aucun objet",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "No item",
+          "based_on": "Aucun objet"
+        }
+      }
+    },
+    "pages.fixture.error": {
+      "source": "Lecture en panne",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Read unavailable",
+          "based_on": "Lecture en panne"
+        }
+      }
+    },
+    "pages.fixture.choose": {
+      "source": "Choisir le catalogue",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Choose items",
+          "based_on": "Choisir le catalogue"
+        }
+      }
+    },
+    "pages.fixture.modify": {
+      "source": "Modifier",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Edit",
+          "based_on": "Modifier"
+        }
+      }
+    },
+    "pages.fixture.cut": {
+      "source": "Réponse perdue",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Response lost",
+          "based_on": "Réponse perdue"
+        }
+      }
+    },
+    "pages.fixture.question": {
+      "source": "Quels objets sont disponibles ?",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "Which items are available?",
+          "based_on": "Quels objets sont disponibles ?"
+        }
+      }
+    },
+    "pages.fixture.answer": {
+      "source": "Les objets du catalogue.",
+      "description": "Témoin de page fictif",
+      "origin": "catalogue",
+      "translations": {
+        "en": {
+          "message": "The catalogue items.",
+          "based_on": "Les objets du catalogue."
+        }
+      }
+    }
+  }
+}

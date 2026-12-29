@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1.0",
+  "kind": "action-request",
+  "feature": {
+    "id": "observatory-enter-feature",
+    "name": "Fixture action",
+    "description": "Synthetic fixture, not a live API."
+  },
+  "backend_contract": {
+    "uri": "descriptions/session-observatory/backend.json",
+    "id": "observatory-api",
+    "version": "1.0.0",
+    "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+  },
+  "operations": [
+    {
+      "id": "observatory-enter",
+      "operation_ref": {
+        "operation_id": "observatory-enter"
+      },
+      "success_response_status": 200,
+      "request_body": "json",
+      "input": {
+        "fields": [
+          {
+            "name": "identity",
+            "body_field": "identity",
+            "validations": [
+              {
+                "kind": "required"
+              }
+            ]
+          },
+          {
+            "name": "passphrase",
+            "body_field": "passphrase",
+            "validations": [
+              {
+                "kind": "required"
+              }
+            ]
+          }
+        ]
+      },
+      "result_model": {
+        "id": "observatory-enter-projection",
+        "description": "Decoded fixture result.",
+        "fields": [
+          {
+            "name": "credential",
+            "source_field": "credential"
+          },
+          {
+            "name": "member",
+            "source_field": "member"
+          },
+          {
+            "name": "challenge",
+            "source_field": "challenge"
+          }
+        ]
+      },
+      "error_presentations": [
+        {
+          "status": 400,
+          "message_pointer": "/message",
+          "status_pointer": "/statusCode",
+          "error_flag_pointer": "/error"
+        },
+        {
+          "status": 401,
+          "message_pointer": "/message"
+        },
+        {
+          "status": 422,
+          "message_pointer": "/message",
+          "fields_pointer": "/errors"
+        }
+      ],
+      "execution": {
+        "concurrency": "reject-while-pending",
+        "retry": {
+          "mode": "none"
+        },
+        "idempotency": {
+          "mode": "none"
+        },
+        "invalidation": {
+          "mode": "none"
+        },
+        "post_success": {
+          "mode": "none"
+        }
+      }
+    }
+  ]
+}

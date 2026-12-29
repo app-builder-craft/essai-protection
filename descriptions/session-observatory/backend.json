@@ -1,0 +1,2412 @@
+{
+  "contract": {
+    "id": "observatory-api",
+    "title": "Fixture observatory",
+    "version": "1.0.0",
+    "status": "planned",
+    "description": "Synthetic declared fixture; never a network proof."
+  },
+  "services": [
+    {
+      "id": "observatory-service",
+      "description": "Fixture endpoint.",
+      "base_urls": [
+        {
+          "environment": "test",
+          "url": "https://observatory.example/api/"
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/services/0"
+        }
+      ]
+    }
+  ],
+  "security_schemes": [
+    {
+      "id": "observatory-bearer",
+      "kind": "bearer",
+      "description": "Declared fixture bearer.",
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/security_schemes/0"
+        }
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "observatory-enter-input",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "identity",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/0/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "passphrase",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/0/fields/1"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/0"
+        }
+      ]
+    },
+    {
+      "id": "observatory-token",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "value",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/1/fields/0"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/1"
+        }
+      ]
+    },
+    {
+      "id": "observatory-privacy",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "accepted_at",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/2/fields/0"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/2"
+        }
+      ]
+    },
+    {
+      "id": "observatory-leaf",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "caption",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/3/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "href",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/3/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "active",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/3/fields/2"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/3"
+        }
+      ]
+    },
+    {
+      "id": "observatory-group",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "caption",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/4/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "href",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/4/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "entries",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-leaf"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/4/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "statut",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/4/fields/3"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/4"
+        }
+      ]
+    },
+    {
+      "id": "observatory-subject",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "name",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "toString",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "is_admin",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "consent",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-privacy"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/3"
+            }
+          ]
+        },
+        {
+          "name": "must_rotate",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/4"
+            }
+          ]
+        },
+        {
+          "name": "sections",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-group"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/5"
+            }
+          ]
+        },
+        {
+          "name": "paths",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "primitive",
+              "name": "string"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/6"
+            }
+          ]
+        },
+        {
+          "name": "grants",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "primitive",
+              "name": "string"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/7"
+            }
+          ]
+        },
+        {
+          "name": "note",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/5/fields/8"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/5"
+        }
+      ]
+    },
+    {
+      "id": "observatory-session-result",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "credential",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-token"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/6/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "member",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-subject"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/6/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "challenge",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/6/fields/2"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/6"
+        }
+      ]
+    },
+    {
+      "id": "observatory-rotate-input",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "current_secret",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/7/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "next_secret",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/7/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "confirmation",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/7/fields/2"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/7"
+        }
+      ]
+    },
+    {
+      "id": "observatory-command-result",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "error",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/8/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/8/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "data",
+          "type": {
+            "kind": "primitive",
+            "name": "null"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/8/fields/2"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/8"
+        }
+      ]
+    },
+    {
+      "id": "observatory-bad-request",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "error",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/9/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/9/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "statusCode",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/9/fields/2"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/9"
+        }
+      ]
+    },
+    {
+      "id": "observatory-unauthenticated",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/10/fields/0"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/10"
+        }
+      ]
+    },
+    {
+      "id": "observatory-field-errors",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [],
+      "additional_properties": {
+        "kind": "array",
+        "items": {
+          "kind": "primitive",
+          "name": "string"
+        }
+      },
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/11"
+        }
+      ]
+    },
+    {
+      "id": "observatory-validation-error",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/12/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "errors",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-field-errors"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/12/fields/1"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/12"
+        }
+      ]
+    },
+    {
+      "id": "observatory-item",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "id",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/13/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "label",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/13/fields/1"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/13"
+        }
+      ]
+    },
+    {
+      "id": "observatory-items",
+      "kind": "array",
+      "description": "Declared fixture collection.",
+      "items": {
+        "kind": "model",
+        "model_id": "observatory-item"
+      },
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/14"
+        }
+      ]
+    },
+    {
+      "id": "observatory-items-page",
+      "kind": "object",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "items",
+          "type": {
+            "kind": "array",
+            "items": {
+              "kind": "model",
+              "model_id": "observatory-item"
+            }
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/15/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "current_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/15/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "last_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/15/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "per_page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/15/fields/3"
+            }
+          ]
+        },
+        {
+          "name": "total",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/15/fields/4"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/15"
+        }
+      ]
+    },
+    {
+      "id": "observatory-instrument-sheet",
+      "kind": "object",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "id",
+          "type": {
+            "kind": "primitive",
+            "name": "uuid"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "label",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "constraints": {
+            "min_length": 1,
+            "max_length": 64
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "aperture",
+          "type": {
+            "kind": "primitive",
+            "name": "number"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "constraints": {
+            "minimum": 0,
+            "maximum": 1000
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "mode",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "allowed_values": [
+            "survey",
+            "tracking"
+          ],
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/3"
+            }
+          ]
+        },
+        {
+          "name": "calibrated_on",
+          "type": {
+            "kind": "primitive",
+            "name": "date"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/4"
+            }
+          ]
+        },
+        {
+          "name": "commissioned_at",
+          "type": {
+            "kind": "primitive",
+            "name": "datetime"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/5"
+            }
+          ]
+        },
+        {
+          "name": "active",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/6"
+            }
+          ]
+        },
+        {
+          "name": "settings",
+          "type": {
+            "kind": "primitive",
+            "name": "json"
+          },
+          "description": "Declared fixture field.",
+          "required": false,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/7"
+            }
+          ]
+        },
+        {
+          "name": "legacy",
+          "type": {
+            "kind": "primitive",
+            "name": "null"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": true,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/8"
+            }
+          ]
+        },
+        {
+          "name": "revision",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/16/fields/9"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/16"
+        }
+      ]
+    },
+    {
+      "id": "observatory-reading",
+      "kind": "object",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "at",
+          "type": {
+            "kind": "primitive",
+            "name": "datetime"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/17/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "value",
+          "type": {
+            "kind": "primitive",
+            "name": "number"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/17/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "flagged",
+          "type": {
+            "kind": "primitive",
+            "name": "boolean"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/17/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "unit",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "allowed_values": [
+            "lux",
+            "kelvin"
+          ],
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/17/fields/3"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/17"
+        }
+      ]
+    },
+    {
+      "id": "observatory-readings",
+      "kind": "array",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "items": {
+        "kind": "model",
+        "model_id": "observatory-reading"
+      },
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/18"
+        }
+      ]
+    },
+    {
+      "id": "observatory-log-entry",
+      "kind": "object",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "at",
+          "type": {
+            "kind": "primitive",
+            "name": "datetime"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/19/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "message",
+          "type": {
+            "kind": "primitive",
+            "name": "string"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/19/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "level",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "constraints": {
+            "minimum": 0,
+            "maximum": 5
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/19/fields/2"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/19"
+        }
+      ]
+    },
+    {
+      "id": "observatory-log-entries",
+      "kind": "array",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "items": {
+        "kind": "model",
+        "model_id": "observatory-log-entry"
+      },
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/20"
+        }
+      ]
+    },
+    {
+      "id": "observatory-paging",
+      "kind": "object",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "page",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/21/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "pages",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/21/fields/1"
+            }
+          ]
+        },
+        {
+          "name": "size",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/21/fields/2"
+            }
+          ]
+        },
+        {
+          "name": "count",
+          "type": {
+            "kind": "primitive",
+            "name": "integer"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/21/fields/3"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/21"
+        }
+      ]
+    },
+    {
+      "id": "observatory-log-page",
+      "kind": "object",
+      "status": "planned",
+      "description": "Declared fixture model.",
+      "fields": [
+        {
+          "name": "entries",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-log-entries"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/22/fields/0"
+            }
+          ]
+        },
+        {
+          "name": "paging",
+          "type": {
+            "kind": "model",
+            "model_id": "observatory-paging"
+          },
+          "description": "Declared fixture field.",
+          "required": true,
+          "nullable": false,
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/models/22/fields/1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/models/22"
+        }
+      ]
+    }
+  ],
+  "operations": [
+    {
+      "id": "observatory-enter",
+      "service_id": "observatory-service",
+      "method": "POST",
+      "path": "/access",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "public",
+        "security_scheme_ids": [],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [],
+        "body": {
+          "model_id": "observatory-enter-input",
+          "required": true,
+          "media_types": [
+            "application/json"
+          ],
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/0/request/body"
+            }
+          ]
+        }
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-session-result",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "payload"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/0/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/0/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/3/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/3"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/0"
+        }
+      ]
+    },
+    {
+      "id": "observatory-agree",
+      "service_id": "observatory-service",
+      "method": "POST",
+      "path": "/consents",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": []
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-command-result",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/1/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/1/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/3/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/3"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/1"
+        }
+      ]
+    },
+    {
+      "id": "observatory-rotate",
+      "service_id": "observatory-service",
+      "method": "PATCH",
+      "path": "/credentials",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [],
+        "body": {
+          "model_id": "observatory-rotate-input",
+          "required": true,
+          "media_types": [
+            "application/json"
+          ],
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/request/body"
+            }
+          ]
+        }
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-command-result",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/3/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/3"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/2"
+        }
+      ]
+    },
+    {
+      "id": "observatory-catalogue",
+      "service_id": "observatory-service",
+      "method": "GET",
+      "path": "/items",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "description": "One-based page, optional; page 1 when absent.",
+            "required": false,
+            "type": {
+              "kind": "primitive",
+              "name": "integer"
+            },
+            "constraints": {
+              "minimum": 1
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/request/parameters/0"
+              }
+            ]
+          }
+        ]
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-items-page",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "data"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/1"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/3"
+        }
+      ]
+    },
+    {
+      "id": "observatory-inspect",
+      "service_id": "observatory-service",
+      "status": "planned",
+      "description": "Declared fixture read.",
+      "method": "GET",
+      "path": "/instruments/{instrument_id}",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [
+          {
+            "name": "instrument_id",
+            "in": "path",
+            "description": "Declared fixture parameter.",
+            "required": true,
+            "type": {
+              "kind": "primitive",
+              "name": "uuid"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/4/request/parameters/0"
+              }
+            ]
+          }
+        ]
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-instrument-sheet",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/4/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/4/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/4/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/4/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 404,
+          "outcome": "error",
+          "description": "Objet absent.",
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/4/responses/1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/4"
+        }
+      ]
+    },
+    {
+      "id": "observatory-browse",
+      "service_id": "observatory-service",
+      "status": "planned",
+      "description": "Declared fixture read.",
+      "method": "GET",
+      "path": "/sites/{site_code}/readings",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [
+          {
+            "name": "site_code",
+            "in": "path",
+            "description": "Declared fixture parameter.",
+            "required": true,
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "constraints": {
+              "min_length": 1,
+              "max_length": 32
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/5/request/parameters/0"
+              }
+            ]
+          },
+          {
+            "name": "limit",
+            "in": "query",
+            "description": "Declared fixture parameter.",
+            "required": false,
+            "type": {
+              "kind": "primitive",
+              "name": "integer"
+            },
+            "constraints": {
+              "minimum": 1,
+              "maximum": 100
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/5/request/parameters/1"
+              }
+            ]
+          }
+        ]
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-readings",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "data"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/5/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/5/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/5/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/5/responses/1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/5"
+        }
+      ]
+    },
+    {
+      "id": "observatory-history",
+      "service_id": "observatory-service",
+      "status": "planned",
+      "description": "Declared fixture read.",
+      "method": "GET",
+      "path": "/instruments/{instrument_id}/log",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": [
+          {
+            "name": "instrument_id",
+            "in": "path",
+            "description": "Declared fixture parameter.",
+            "required": true,
+            "type": {
+              "kind": "primitive",
+              "name": "uuid"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/6/request/parameters/0"
+              }
+            ]
+          },
+          {
+            "name": "page",
+            "in": "query",
+            "description": "Declared fixture parameter.",
+            "required": false,
+            "type": {
+              "kind": "primitive",
+              "name": "integer"
+            },
+            "constraints": {
+              "minimum": 1
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/6/request/parameters/1"
+              }
+            ]
+          }
+        ]
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-log-page",
+            "envelope": {
+              "kind": "object",
+              "error_field": "error",
+              "message_field": "message",
+              "data_field": "data"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/6/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/6/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/6/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/6/responses/1"
+            }
+          ]
+        }
+      ],
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/6"
+        }
+      ]
+    },
+    {
+      "id": "observatory-change",
+      "service_id": "observatory-service",
+      "method": "POST",
+      "path": "/changes",
+      "description": "Declared fixture operation.",
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": [
+          "observatory-bearer"
+        ],
+        "permissions": []
+      },
+      "request": {
+        "parameters": []
+      },
+      "responses": [
+        {
+          "status": 200,
+          "outcome": "success",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-command-result",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/1/responses/0/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/1/responses/0"
+            }
+          ]
+        },
+        {
+          "status": 400,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-bad-request",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 401,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-unauthenticated",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/3/responses/1/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/3/responses/1"
+            }
+          ]
+        },
+        {
+          "status": 422,
+          "outcome": "error",
+          "description": "Declared fixture response.",
+          "body": {
+            "media_type": "application/json",
+            "model_id": "observatory-validation-error",
+            "envelope": {
+              "kind": "none"
+            },
+            "evidence": [
+              {
+                "source_id": "observatory-fixture-source",
+                "locator": "/operations/2/responses/3/body"
+              }
+            ]
+          },
+          "evidence": [
+            {
+              "source_id": "observatory-fixture-source",
+              "locator": "/operations/2/responses/3"
+            }
+          ]
+        }
+      ],
+      "status": "planned",
+      "evidence": [
+        {
+          "source_id": "observatory-fixture-source",
+          "locator": "/operations/1"
+        }
+      ]
+    }
+  ],
+  "schema_version": "1.1.0",
+  "kind": "backend-contract",
+  "sources": [
+    {
+      "id": "observatory-fixture-source",
+      "kind": "manual",
+      "authority": "declared",
+      "status": "planned",
+      "snapshot_uri": "descriptions/session-observatory/declared.json",
+      "sha256": "179bf17d867ddf7c9459dce5b55e1429832de5af8e272c65a80d0accd7873d46"
+    }
+  ]
+}

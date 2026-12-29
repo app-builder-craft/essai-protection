@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.1.0",
+  "kind": "page-realization-contract",
+  "design_ref": {
+    "path": "descriptions/session-observatory/application-design.json",
+    "sha256": "a14534a8e81a8de4a8d9ece05e66c1592a396ae78b0711a84f42779875a3166d"
+  },
+  "design": {
+    "id": "observatory",
+    "title": "Fixture observatory",
+    "version": "1.0.0"
+  },
+  "experience": {
+    "id": "citizen-web",
+    "channel": "web",
+    "offline_policy": "none",
+    "audience_ids": ["citizen"],
+    "session_ref": {
+      "experience_id": "citizen-web",
+      "configuration_sha256": "843b2636eb946edcde0d8e318ed4949da61f3badb1b65194658bf1eca8670a2b"
+    }
+  },
+  "backend_contracts": [
+    {
+      "id": "observatory-api",
+      "role": "target",
+      "snapshot_uri": "descriptions/session-observatory/backend.json",
+      "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+    }
+  ],
+  "page": {
+    "id": "page_c2e42ac0a73b5db1",
+    "title": "observatory enter",
+    "purpose": "Declared fixture page.",
+    "path": "/enter",
+    "experience_ids": ["citizen-web"],
+    "access": {
+      "mode": "public",
+      "permissions": []
+    },
+    "initial_state_id": "ready",
+    "states": [
+      {
+        "id": "ready",
+        "kind": "ready",
+        "description": "The form is ready.",
+        "announcement": "Report form ready."
+      },
+      {
+        "id": "submitted",
+        "kind": "success",
+        "description": "The report is stored.",
+        "announcement": "Report submitted."
+      },
+      {
+        "id": "failed",
+        "kind": "error",
+        "description": "The report failed.",
+        "announcement": "Submission failed."
+      },
+      {
+        "id": "offline",
+        "kind": "offline",
+        "description": "Network access is unavailable.",
+        "announcement": "You are offline."
+      }
+    ],
+    "controls": [
+      {
+        "id": "identity",
+        "kind": "text",
+        "label": "identity",
+        "description": "Fixture input.",
+        "required": true
+      },
+      {
+        "id": "passphrase",
+        "kind": "password",
+        "label": "passphrase",
+        "description": "Fixture input.",
+        "required": true
+      }
+    ],
+    "actions": [
+      {
+        "id": "enter",
+        "kind": "backend",
+        "label": "Submit report",
+        "description": "Send the report to the target API.",
+        "authorization": {
+          "mode": "none"
+        },
+        "available_in_state_ids": ["ready"],
+        "input_bindings": [
+          {
+            "control_id": "identity",
+            "target_kind": "body-field",
+            "target_name": "identity"
+          },
+          {
+            "control_id": "passphrase",
+            "target_kind": "body-field",
+            "target_name": "passphrase"
+          }
+        ],
+        "operation_ref": {
+          "contract_id": "observatory-api",
+          "operation_id": "observatory-enter"
+        },
+        "success_state_id": "submitted",
+        "error_state_id": "failed"
+      }
+    ],
+    "loads": [],
+    "data_bindings": [],
+    "regions": [
+      {
+        "id": "main",
+        "role": "main",
+        "accessible_name": "Report form",
+        "elements": [
+          {
+            "id": "report-heading",
+            "kind": "heading",
+            "accessible_name": "Report heading",
+            "content": "observatory enter",
+            "control_ids": [],
+            "action_ids": [],
+            "data_binding_ids": []
+          },
+          {
+            "id": "form",
+            "kind": "form",
+            "accessible_name": "Fixture controls",
+            "content": "Declared controls",
+            "control_ids": ["identity", "passphrase"],
+            "action_ids": ["enter"],
+            "data_binding_ids": []
+          }
+        ]
+      }
+    ],
+    "evidence": [
+      {
+        "source_id": "observatory-brief",
+        "locator": "validated-project-sheet"
+      }
+    ]
+  }
+}

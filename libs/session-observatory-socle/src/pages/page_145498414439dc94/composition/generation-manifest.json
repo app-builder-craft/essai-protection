@@ -1,0 +1,103 @@
+{
+  "schema_version": "1.1.0",
+  "generator": {
+    "name": "atelier-generator-platform",
+    "version": "1.2.0"
+  },
+  "input": {
+    "model_id": "plan_960435d40700be7a",
+    "sha256": "eca3bbb44e6d78bf28edc6587ac32a58c2705b0ca2cd92ec94bcd9e6b22656a4"
+  },
+  "plan": {
+    "plan_id": "plan_960435d40700be7a:artifacts",
+    "sha256": "9de9fc81b9498f416fa460dfe008f340e102af696e59bd9f58783384d75371f9"
+  },
+  "target": {
+    "profile_id": "angular-nx",
+    "profile_version": "1.0.0",
+    "profile_sha256": "59c4a50ab91ac1eaee73c11833dfb1a0eba11082542e5b1ef7371cdb17d3c2e6"
+  },
+  "files": [
+    {
+      "path": "pages/page_145498414439dc94/composition/src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 168,
+      "sha256": "868831f8edc1c3abe28ed3188f5a3698ce420f0f1aeda7fac700c0db12abb023"
+    },
+    {
+      "path": "pages/page_145498414439dc94/composition/src/page-composition.api.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3256,
+      "sha256": "6d8fd902dff3e729cefe37c28c46aceee365b23e39011257aed112435022e118"
+    },
+    {
+      "path": "pages/page_145498414439dc94/composition/src/page-composition.providers.ts",
+      "artifact_id": "runtime-binding",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 530,
+      "sha256": "857dc0cb30111cf800eb727e10eb8f1c1c2e0297b17e8db6393d8de5ad8118b0"
+    },
+    {
+      "path": "pages/page_145498414439dc94/composition/src/page-composition.queries.spec.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 16658,
+      "sha256": "7951ceb921b5464d78f8b42031b2294b680472a89d6986c21c65af9207acb4a9"
+    },
+    {
+      "path": "pages/page_145498414439dc94/composition/src/page-composition.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 2033,
+      "sha256": "4b881249a6db1829b421fd10118bf000bfe4ba1d9aa6f1133ffba2746c893c62"
+    },
+    {
+      "path": "queries/observatory-catalogue/src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 171,
+      "sha256": "e017bf93127df5f834bd06bf71641540108b55289d3a850d8c1f7bd2012d0ce7"
+    },
+    {
+      "path": "queries/observatory-catalogue/src/models.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 515,
+      "sha256": "97e056ea9e1856e5c1ace135f67dcf539d3e47f1698f63f340d840213744c3ff"
+    },
+    {
+      "path": "queries/observatory-catalogue/src/observatory-catalogue.decoder.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3296,
+      "sha256": "fd8b2ccbe78addad4bbfd1f6ae35fe0710a0a227cccd7d7fa4e3871df9de289d"
+    },
+    {
+      "path": "queries/observatory-catalogue/src/observatory-catalogue.facade.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 5738,
+      "sha256": "c43a43f87411b4db9fa329929ee97f445cd39d725700be5457951f69caaae508"
+    },
+    {
+      "path": "queries/observatory-catalogue/src/observatory-catalogue.source.ts",
+      "artifact_id": "integration-client",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 2728,
+      "sha256": "658c46bcd140fc429cc30ac0ffb73c0b5fc0d5ab42c6f86264f89e767348ccaa"
+    }
+  ],
+  "tree_sha256": "a260acbf621a73aeeb39f1526ff013bb9efcf59cc27cc87b6da731df832b72ae"
+}

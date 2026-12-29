@@ -1,0 +1,32 @@
+<section>
+    <h1 i18n="Témoin@@page_bb20e72358232758.title">observatory detail</h1>
+    @switch (feed.state()) {
+        @case ('loading') {
+            <p role="status" i18n="Témoin@@pages.fixture.wait">Chargement du catalogue</p>
+        }
+        @case ('empty') {
+            <p role="status" i18n="Témoin@@pages.fixture.empty">Aucun objet</p>
+        }
+        @case ('error') {
+            @if (feed.error() === 404) {
+                <p role="status" i18n="Témoin@@pages.fixture.empty">Aucun objet</p>
+            } @else {
+                <p role="alert" i18n="Témoin@@pages.fixture.error">Lecture en panne</p>
+            }
+        }
+        @case ('success') {
+            <p>{{ feed.record()?.labelRead }}</p>
+        }
+    }
+    @if (feed.record(); as record) {
+        <p>{{ date(record.commissionedAtRead) }}</p>
+    }
+    <button type="button" [disabled]="result() === 'coupure'" (click)="submit()" i18n="Témoin@@pages.fixture.modify">
+        Modifier
+    </button>
+    @if (result() === 'coupure') {
+        <p i18n="Témoin@@pages.fixture.cut">Réponse perdue</p>
+    } @else {
+        <p>{{ result() }}</p>
+    }
+</section>

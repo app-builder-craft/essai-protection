@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+.nx/
+.angular/
+bun.lock
+tmp/
+# Entrées liées par leur empreinte : les remettre en forme casserait le lien.
+descriptions/

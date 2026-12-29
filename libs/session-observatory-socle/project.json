@@ -1,0 +1,45 @@
+{
+  "name": "session-observatory-socle",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/session-observatory-socle/src",
+  "prefix": "app",
+  "tags": ["layer:socle", "app:session-observatory"],
+  "targets": {
+    "lint": {
+      "options": {
+        "config": "eslint.config.mjs",
+        "max-warnings": 0
+      }
+    },
+    "check-socle": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node .atelier/support/check-socle.mjs --app session-observatory"
+      }
+    },
+    "check-messages": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "options": {
+        "command": "node .atelier/support/check-messages.mjs --app session-observatory"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node ../../node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js -p tsconfig.lib.json --noEmit",
+        "cwd": "libs/session-observatory-socle"
+      }
+    },
+    "test": {
+      "executor": "@angular/build:unit-test",
+      "options": {
+        "buildTarget": "session-observatory:bundle:development",
+        "tsConfig": "libs/session-observatory-socle/tsconfig.spec.json",
+        "runnerConfig": ".atelier/support/angular-unit-test.config.mjs",
+        "watch": false
+      }
+    }
+  }
+}

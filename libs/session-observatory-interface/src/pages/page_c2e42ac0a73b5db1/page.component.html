@@ -1,0 +1,30 @@
+<section tabindex="-1">
+    <h1 i18n="Titre ou action de référence@@reference.enter.title">Connexion de référence</h1>
+    <p>
+        <button type="button" (click)="login(userIds[0])" i18n="Titre ou action de référence@@reference.enter.un">
+            Utilisateur un
+        </button>
+    </p>
+    <p>
+        <button type="button" (click)="login(userIds[1])" i18n="Titre ou action de référence@@reference.enter.deux">
+            Utilisateur deux
+        </button>
+    </p>
+    <p>
+        <button type="button" (click)="login(userIds[2])" i18n="Titre ou action de référence@@reference.enter.etape">
+            Utilisateur étape
+        </button>
+    </p>
+    <form (submit)="$event.preventDefault(); send({ identity: identity.value, passphrase: passphrase.value })">
+        <label
+            ><ng-container i18n="Champ de la connexion@@reference.enter.field.identity">identity</ng-container
+            ><input #identity name="identity" /></label
+        ><label
+            ><ng-container i18n="Champ de la connexion@@reference.enter.field.passphrase">passphrase</ng-container
+            ><input #passphrase name="passphrase" /></label
+        ><button type="submit" i18n="Envoi de la connexion@@reference.enter.submit">Submit report</button>
+    </form>
+    @if (failure()) {
+        <p role="alert">{{ failure() }}</p>
+    }
+</section>

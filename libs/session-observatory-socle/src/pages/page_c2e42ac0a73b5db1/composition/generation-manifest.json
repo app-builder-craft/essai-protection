@@ -1,0 +1,231 @@
+{
+  "schema_version": "1.1.0",
+  "generator": {
+    "name": "atelier-generator-platform",
+    "version": "1.2.0"
+  },
+  "input": {
+    "model_id": "plan_1a10837af23fcd74",
+    "sha256": "03fd7c8f62bdf096d9b4207a98f358151f976b5d7dfd11181a2e4153a5d5be9c"
+  },
+  "plan": {
+    "plan_id": "plan_1a10837af23fcd74:artifacts",
+    "sha256": "32462fc09aec6722cb6f5dacfb1fde41f0bc55bdcfabc42d553becdc6b1ad4ee"
+  },
+  "target": {
+    "profile_id": "angular-nx",
+    "profile_version": "1.0.0",
+    "profile_sha256": "59c4a50ab91ac1eaee73c11833dfb1a0eba11082542e5b1ef7371cdb17d3c2e6"
+  },
+  "files": [
+    {
+      "path": "actions/observatory-enter/src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 189,
+      "sha256": "193fda8862301357be4d215160219957d2ae8854c561aeabadd7abdfc9840a1e"
+    },
+    {
+      "path": "actions/observatory-enter/src/models.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 1590,
+      "sha256": "2f969419a215a8f264cfa0e52dbae83eef6e5a43cdb3c8df380b52ee3220ef4c"
+    },
+    {
+      "path": "actions/observatory-enter/src/observatory-enter.decoder.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 6513,
+      "sha256": "b9a9f07caaad17f0ddc937272a228e08ad5c8f6ac90fbdc5167184c039aee3a0"
+    },
+    {
+      "path": "actions/observatory-enter/src/observatory-enter.facade.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3319,
+      "sha256": "6e6a151a32cf23f1053c64c637260cfece58bbe1929640442e441cbddfb551eb"
+    },
+    {
+      "path": "actions/observatory-enter/src/observatory-enter.source.ts",
+      "artifact_id": "integration-client",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3545,
+      "sha256": "d8e5ab28ed158ec8e1b8d00515faf2c8ead8a6d854845468f8e6e812d2d6e5dd"
+    },
+    {
+      "path": "actions/observatory-enter/src/response-runtime.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 5219,
+      "sha256": "97e8d56943ee51273e7961b2c62e92b01500103cb11260dc019e5bdfdd3c97c9"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-bad-request.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 135,
+      "sha256": "5f38f9e6c1b76defc7a109e988a45ff18469377e89245541156485c8988e7354"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-field-errors.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 91,
+      "sha256": "451a2f292a7c503bf55a48d085fe77411315772fc79e96bfcbb04dec17d79ec6"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-group.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 230,
+      "sha256": "93a0292e0b283d579d855aa68a703bf4feb57477622706071336b7ce633d805f"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-leaf.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 124,
+      "sha256": "680c05707c7498c8cc29c94c02e861abbf1fee6e4f66ca1d890bedfb067f39c2"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-privacy.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 81,
+      "sha256": "487bec14a367856a26274ebda1fe8a19c5792c5408b4ac15a4c4fa63e0fe5764"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-session-result.decoder.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 1410,
+      "sha256": "8ae53948cbc042ba84c3f91b8c5aca103486bdbbe3787bc47bcbf85289c5276e"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-session-result.field0.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 245,
+      "sha256": "28e7fde7994894d44c0640a743110b70796c6752a517eb7b20f5bfc35cb9af6e"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-session-result.field1.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 245,
+      "sha256": "32d8a27d91405c2014ae39c9788e5b246c21f5c5b43f67847d9d1a5b6af66f1b"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-session-result.field2.ts",
+      "artifact_id": "response-decoder",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 245,
+      "sha256": "cf99222bcb23a83ed0e9b0513dd2a5d58a98eda017b256f98a7698ede30ff602"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-session-result.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 146,
+      "sha256": "f0d7f22c76e95887ecfe9cdd7d9bd9687dddce81955b91b9836fabdf3e17c2b3"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-subject.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 443,
+      "sha256": "248cd95d3469abcb151e757c3141f467b74d738de01297193f75894656e50828"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-token.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 66,
+      "sha256": "6c23bf7441bacffb2a0d60f0491881c6111b09d0110803b4a218b065d590f126"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-unauthenticated.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 78,
+      "sha256": "372be893f8f5f1ff9684b38556cef3bf298b9b868a9a9520f23abdc6e2fa2b86"
+    },
+    {
+      "path": "actions/observatory-enter/src/response.observatory-validation-error.types.ts",
+      "artifact_id": "domain-model",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 179,
+      "sha256": "f20feb95b445e06624ee1639ebf9316adbd3edb9449479b47e85a98c194d2d68"
+    },
+    {
+      "path": "actions/observatory-enter/src/validation.ts",
+      "artifact_id": "input-validator",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 2260,
+      "sha256": "87cfebb1a47f649d42818de047ce333fb4be3df6779258443b2be28c9d7a45fb"
+    },
+    {
+      "path": "pages/page_c2e42ac0a73b5db1/composition/src/index.ts",
+      "artifact_id": "public-api",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 160,
+      "sha256": "fd1641bab249555b24e213fb72f26f451227d8af182e2b7d63ac9b4fb7e67596"
+    },
+    {
+      "path": "pages/page_c2e42ac0a73b5db1/composition/src/page-composition.api.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 3097,
+      "sha256": "cf9924652f0b000d00c68a54fc6396b29557f62e9643607458835c00e6353829"
+    },
+    {
+      "path": "pages/page_c2e42ac0a73b5db1/composition/src/page-composition.contract.spec.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 11771,
+      "sha256": "8fd1d85c613a81ff921b7ef0e1cae0cfd8088d057ca5ac0dada0747ad78a0bec"
+    },
+    {
+      "path": "pages/page_c2e42ac0a73b5db1/composition/src/page-composition.providers.ts",
+      "artifact_id": "runtime-binding",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 490,
+      "sha256": "c2a888cf0d36089e05aa69a21cf808ed0cbb48a180c0dae130e220aa79687c71"
+    },
+    {
+      "path": "pages/page_c2e42ac0a73b5db1/composition/src/page-composition.ts",
+      "artifact_id": "execution-controller",
+      "owner": "generator-owned",
+      "write_policy": "replace",
+      "bytes": 5178,
+      "sha256": "1aeba604c863cf87db97790b941f5867d2ebedd2372a0c17e70522206c0aa395"
+    }
+  ],
+  "tree_sha256": "cdf65e85733cd642c667adff9f48d82269c4792f5f8dad148c8a53269d674845"
+}

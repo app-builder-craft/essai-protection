@@ -1,0 +1,9 @@
+<section tabindex="-1">
+    <h1 i18n="Titre ou action de référence@@reference.agree.title">Étape à accepter</h1>
+    <button type="button" (click)="validate()" i18n="Titre ou action de référence@@reference.agree.validate">
+        Valider l’étape
+    </button>
+    @if (failure()) {
+        <p role="alert">{{ failure() }}</p>
+    }
+</section>

@@ -1,0 +1,146 @@
+{
+  "name": "session-observatory",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "application",
+  "prefix": "app",
+  "sourceRoot": "apps/session-observatory/src",
+  "i18n": {
+    "sourceLocale": "fr",
+    "locales": {
+      "en": {
+        "translation": "libs/session-observatory-socle/src/i18n/messages.en.json"
+      }
+    }
+  },
+  "tags": ["type:app", "experience:citizen-web", "app:session-observatory"],
+  "targets": {
+    "build": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "dependsOn": ["bundle", "^typecheck"],
+      "defaultConfiguration": "production",
+      "configurations": {
+        "production": {},
+        "development": {
+          "command": "node .atelier/support/document-title.mjs --app session-observatory --dist dist/apps/session-observatory/browser --locale fr"
+        }
+      },
+      "options": {
+        "command": "node .atelier/support/document-title.mjs --app session-observatory --dist dist/apps/session-observatory/browser",
+        "forwardAllArgs": false
+      }
+    },
+    "serve": {
+      "continuous": true,
+      "executor": "@angular/build:dev-server",
+      "defaultConfiguration": "development",
+      "readyWhen": {
+        "signal": true
+      },
+      "configurations": {
+        "production": {
+          "buildTarget": "session-observatory:bundle:production"
+        },
+        "development": {
+          "buildTarget": "session-observatory:bundle:development"
+        }
+      },
+      "options": {
+        "proxyConfig": "apps/session-observatory/proxy.conf.mjs"
+      }
+    },
+    "lint": {
+      "options": {
+        "config": "eslint.config.mjs",
+        "max-warnings": 0
+      },
+      "dependsOn": [
+        {
+          "target": "check-socle",
+          "projects": ["session-observatory-socle"]
+        }
+      ]
+    },
+    "serve-static": {
+      "continuous": true,
+      "executor": "@nx/web:file-server",
+      "options": {
+        "buildTarget": "session-observatory:build",
+        "staticFilePath": "dist/apps/session-observatory/browser",
+        "spa": true
+      },
+      "readyWhen": {
+        "signal": true
+      },
+      "dependsOn": ["build"]
+    },
+    "extract-i18n": {
+      "executor": "@angular/build:extract-i18n",
+      "options": {
+        "buildTarget": "session-observatory:bundle",
+        "format": "arb",
+        "outputPath": "tmp/messages/session-observatory",
+        "i18nDuplicateTranslation": "error"
+      }
+    },
+    "bundle": {
+      "executor": "@angular/build:application",
+      "outputs": ["{options.outputPath}"],
+      "defaultConfiguration": "production",
+      "options": {
+        "outputPath": "dist/apps/session-observatory",
+        "browser": "apps/session-observatory/src/main.ts",
+        "polyfills": ["@angular/localize/init"],
+        "tsConfig": "apps/session-observatory/tsconfig.app.json",
+        "inlineStyleLanguage": "scss",
+        "assets": [
+          {
+            "glob": "**/*",
+            "input": "apps/session-observatory/public"
+          }
+        ],
+        "styles": [
+          "libs/session-observatory-socle/src/theme/theme.css",
+          "apps/session-observatory/src/boot-screen.css",
+          "apps/session-observatory/src/styles.scss"
+        ],
+        "localize": true,
+        "i18nMissingTranslation": "error",
+        "i18nDuplicateTranslation": "error"
+      },
+      "configurations": {
+        "production": {
+          "budgets": [
+            {
+              "type": "initial",
+              "maximumWarning": "500kb",
+              "maximumError": "750kb"
+            },
+            {
+              "type": "anyComponentStyle",
+              "maximumWarning": "4kb",
+              "maximumError": "8kb"
+            }
+          ],
+          "outputHashing": "all",
+          "optimization": {
+            "scripts": true,
+            "styles": {
+              "minify": true,
+              "inlineCritical": false
+            },
+            "fonts": false
+          }
+        },
+        "development": {
+          "optimization": false,
+          "extractLicenses": false,
+          "sourceMap": true,
+          "localize": ["fr"]
+        }
+      },
+      "dependsOn": ["^typecheck"]
+    }
+  },
+  "implicitDependencies": ["session-observatory-socle"]
+}

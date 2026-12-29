@@ -1,0 +1,212 @@
+{
+  "schema_version": "1.2.0",
+  "kind": "list-query-execution-model",
+  "model_id": "observatory-catalogue-feature-list-query-execution",
+  "domain": {
+    "id": "observatory-catalogue-feature",
+    "name": "Fixture catalogue",
+    "description": "Synthetic fixture."
+  },
+  "backend_contract": {
+    "uri": "descriptions/session-observatory/backend.json",
+    "id": "observatory-api",
+    "version": "1.0.0",
+    "sha256": "800e11c0ee9444905e6bd0213c862b43a4fb4e60b22e19edc734dfc95995e032"
+  },
+  "queries": [
+    {
+      "id": "observatory-catalogue",
+      "description": "Declared fixture operation.",
+      "port": {
+        "input": {
+          "kind": "object",
+          "fields": [
+            {
+              "name": "page",
+              "type": {
+                "kind": "primitive",
+                "name": "integer"
+              },
+              "required": false,
+              "constraints": {
+                "minimum": 1
+              }
+            }
+          ]
+        },
+        "output": {
+          "kind": "page",
+          "item_model_id": "observatory-item-projection",
+          "page_model_id": "observatory-items-page"
+        }
+      },
+      "access": {
+        "mode": "authenticated",
+        "security_scheme_ids": ["observatory-bearer"],
+        "permissions": []
+      },
+      "request_policy": {
+        "authentication": {
+          "mode": "host",
+          "schemes": [
+            {
+              "id": "observatory-bearer",
+              "kind": "bearer"
+            }
+          ]
+        },
+        "cache": {
+          "mode": "bypass"
+        }
+      },
+      "transport": {
+        "operation_id": "observatory-catalogue",
+        "service_id": "observatory-service",
+        "method": "GET",
+        "path": "/items",
+        "success_response_status": 200,
+        "media_type": "application/json",
+        "collection_model_id": "observatory-item",
+        "envelope": {
+          "kind": "object",
+          "error_field": "error",
+          "message_field": "message",
+          "data_field": "data"
+        },
+        "parameters": [
+          {
+            "name": "page",
+            "in": "query",
+            "source_field": "page",
+            "type": {
+              "kind": "primitive",
+              "name": "integer"
+            },
+            "required": false,
+            "constraints": {
+              "minimum": 1
+            }
+          }
+        ],
+        "result": {
+          "kind": "page",
+          "page_model_id": "observatory-items-page",
+          "items_field": "items",
+          "page_fields": {
+            "currentPage": {
+              "source_field": "current_page",
+              "type": "integer"
+            },
+            "lastPage": {
+              "source_field": "last_page",
+              "type": "integer"
+            },
+            "pageSize": {
+              "source_field": "per_page",
+              "type": "integer"
+            },
+            "totalItems": {
+              "source_field": "total",
+              "type": "integer"
+            }
+          }
+        }
+      },
+      "wire_model": {
+        "id": "observatory-item",
+        "unknown_fields": "ignore",
+        "fields": [
+          {
+            "name": "id",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "label",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "read_model": {
+        "id": "observatory-item-projection",
+        "description": "Fixture row.",
+        "fields": [
+          {
+            "name": "id",
+            "source_field": "id",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": false
+          },
+          {
+            "name": "label",
+            "source_field": "label",
+            "type": {
+              "kind": "primitive",
+              "name": "string"
+            },
+            "required": true,
+            "nullable": true
+          }
+        ]
+      },
+      "controller": {
+        "initial_state": "idle",
+        "states": ["idle", "loading", "success", "empty", "error", "reloading"],
+        "commands": ["load", "reload"],
+        "state_rules": {
+          "load": "loading",
+          "reload": "reloading",
+          "non_empty_result": "success",
+          "empty_result": "empty",
+          "failure": "error"
+        },
+        "execution": {
+          "cache": {
+            "mode": "bypass"
+          },
+          "concurrency": "latest-wins",
+          "cancellation": {
+            "on_superseded": true,
+            "on_destroy": true
+          },
+          "retry": {
+            "mode": "none"
+          },
+          "stale_data": {
+            "on_reload": "preserve",
+            "on_error": "clear"
+          }
+        }
+      },
+      "failures": {
+        "invalid_payload": "invalid-payload",
+        "backend_declared": {
+          "kind": "envelope-flag",
+          "error_field": "error",
+          "message_field": "message"
+        },
+        "http_responses": [
+          {
+            "status": 401,
+            "body_model_id": "observatory-unauthenticated",
+            "body_model_kind": "object"
+          }
+        ],
+        "transport": "host-propagated"
+      }
+    }
+  ]
+}

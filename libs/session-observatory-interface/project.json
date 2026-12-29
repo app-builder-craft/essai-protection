@@ -1,0 +1,70 @@
+{
+  "name": "session-observatory-interface",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/session-observatory-interface/src",
+  "prefix": "app",
+  "implicitDependencies": ["session-observatory-socle"],
+  "tags": ["layer:interface", "app:session-observatory"],
+  "targets": {
+    "lint": {
+      "dependsOn": [
+        {
+          "target": "check-socle",
+          "projects": ["session-observatory-socle"]
+        },
+        "lint-styles",
+        "check-interface-styles",
+        {
+          "target": "check-messages",
+          "projects": ["session-observatory-socle"]
+        }
+      ],
+      "options": {
+        "config": "eslint.config.mjs",
+        "max-warnings": 0
+      }
+    },
+    "lint-advice": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "node lint-advice.mjs"
+      }
+    },
+    "lint-styles": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "dependsOn": [
+        {
+          "target": "check-socle",
+          "projects": ["session-observatory-socle"]
+        }
+      ],
+      "metadata": {
+        "cliConsumer": "stylelint"
+      },
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "node ../../node_modules/stylelint/bin/stylelint.mjs \"src/**/*.css\" --config stylelint.config.mjs --max-warnings=0 --allow-empty-input"
+      }
+    },
+    "check-interface-styles": {
+      "executor": "nx:run-commands",
+      "cache": false,
+      "dependsOn": ["lint-styles"],
+      "options": {
+        "cwd": "{projectRoot}",
+        "command": "node ../../.atelier/support/check-interface-styles.mjs session-observatory angular-pwa"
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node ../../node_modules/@angular/compiler-cli/bundles/src/bin/ngc.js -p tsconfig.lib.json --noEmit",
+        "cwd": "libs/session-observatory-interface"
+      }
+    }
+  }
+}
