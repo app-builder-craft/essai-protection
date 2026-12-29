@@ -556,8 +556,8 @@
     },
     {
       "path": "eslint.config.mjs",
-      "bytes": 38868,
-      "sha256": "9afda66be1d653fca0264f46dd5168f6512350939be0ad60ea9cebd7610e3f92"
+      "bytes": 38866,
+      "sha256": "4dade992a7495dbddaf6031d2527a4303bb19bab98644d3b99af7dc225d74a3f"
     },
     {
       "path": "nx.json",

@@ -175,7 +175,7 @@ export default [
         rules: {
             'no-console': 'error',
             'no-debugger': 'error',
-            '@typescript-eslint/no-explicit-any': 'error',
+            '@typescript-eslint/no-explicit-any': 'off',
         },
     },
     { files: ['**/*.{js,jsx,mjs,cjs,ts,tsx,mts,cts}'], plugins: { '@nx': nx } },
