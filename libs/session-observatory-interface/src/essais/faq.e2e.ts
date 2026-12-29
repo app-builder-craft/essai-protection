@@ -11,4 +11,6 @@ test('FAQ : ouvrir sa réponse', async ({ page, ouvrir, verifierVisuel }) => {
     await expect(answer, 'FAQ_REPONSE_ABSENTE').toBeVisible();
     await verifierVisuel();
     await expect(question).toBeFocused();
+    await question.press('Enter');
+    await expect(answer, 'La réponse se referme').toBeHidden();
 });
