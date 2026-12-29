@@ -2,7 +2,7 @@
 
 Profils natifs : angular-pwa.
 
-Dépôt : fixture-laboratory/native-shells. Relecture : @fixture-reviewer.
+Dépôt : app-builder-craft/essai-protection. Relecture : @soumailakouda.
 
 Installer les dépendances avec bun install --frozen-lockfile --ignore-scripts
 depuis cette racine ; le verrou candidat attend sa qualification native. Les

@@ -2,8 +2,8 @@
   "schema_version": "1.1.0",
   "kind": "application-workspace-manifest",
   "profiles": ["angular-pwa"],
-  "github_repository": "fixture-laboratory/native-shells",
-  "review_owner": "fixture-reviewer",
+  "github_repository": "app-builder-craft/essai-protection",
+  "review_owner": "soumailakouda",
   "identity": {
     "prefix": "ns"
   },
@@ -511,8 +511,8 @@
     },
     {
       "path": ".github/CODEOWNERS",
-      "bytes": 20,
-      "sha256": "cc89dee9b24b5b99cba6ee1101fdac1708c995d503bece5b2ebeb884eb5798e4"
+      "bytes": 17,
+      "sha256": "f9eefe776408a8ed3d063150e4e415f1439bd807b0d0f0042996ecf2392e3599"
     },
     {
       "path": ".github/workflows/verify.yml",
@@ -550,6 +550,11 @@
       "sha256": "75046994dc40efa9b3bb19076a26ba37b2c9c4c08784556d9e3ed189c9591190"
     },
     {
+      "path": "bun.lock",
+      "bytes": 398970,
+      "sha256": "814e6ecb5de3bebe3e5d4182b569b5c2b0d52b1bd437e6d5752dec3efe2e59e7"
+    },
+    {
       "path": "eslint.config.mjs",
       "bytes": 38868,
       "sha256": "9afda66be1d653fca0264f46dd5168f6512350939be0ad60ea9cebd7610e3f92"
@@ -561,8 +566,8 @@
     },
     {
       "path": "package.json",
-      "bytes": 2060,
-      "sha256": "822ca3b72df926dc7b5bcad4b933f52395e39d1f4b1dc3a9fcd35d625a65ba07"
+      "bytes": 2062,
+      "sha256": "6aa3d03ec62451e2869ecc4af6efb51f20a3b78bd32245fbe63d6c64c4649439"
     },
     {
       "path": "playwright.config.ts",
@@ -571,8 +576,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 493,
-      "sha256": "ee12d5c0e114fbec2b7da9bc68bc14957ad36de0afed54643227fb8c3ec2bc31"
+      "bytes": 492,
+      "sha256": "4f8e817c23b83cb160313e46397da48904d91bdc474b8744357f56463402998e"
     },
     {
       "path": "tsconfig.base.json",
@@ -624,5 +629,5 @@
     }
   ],
   "directories": ["apps", "descriptions"],
-  "workspace_id": "52a9f56a3716e430618f185cf12183d86c801d4a567f4afbc0895992e8e7e8b6"
+  "workspace_id": "93aee393d4ec652b46e7bcace3ad50b7f18bb9f83f76e1e102d218a0a23e138b"
 }
